@@ -1,5 +1,6 @@
-# Python Virtual Environments
+# Python Virtual Environments (any name; qlib/ is the one on the original dev PC)
 venv/
+.venv/
 qlib/
 
 # Python
@@ -40,3 +41,6 @@ build/
 corpus/original/
 corpus/temp/
 corpus/cache/
+
+# Release bundles (database dump + models), built by scripts/release_bundle.sh
+release/
