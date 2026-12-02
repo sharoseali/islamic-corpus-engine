@@ -6,13 +6,21 @@ Interim data comes from a pinned mirror; every row carries provenance and
 nothing is invented - numbers and texts are stored exactly as served.
 
 Numbering notes:
-- `hadith_number`  - the source's primary number (Bukhari: canonical
-  Fath al-Bari 1–7563; Muslim: sequential entry number). Stored as text
-  because variants like "402.2" exist.
-- `arabic_number`  - the source's secondary/canonical Arabic numbering
-  (Muslim: Abd al-Baqi base number with variant decimals). Nullable.
-- `position`       - 1-based order of the entry in the source file; the
+- `hadith_number`  - the source's primary number exactly as served
+  (sunnah.com: Bukhari 1 to 7563, Muslim "8 a", "8 b", ...; the interim
+  mirror: its own sequence). Text, because of the letter and decimal variants.
+- `arabic_number`  - a secondary numbering when the source gives one
+  (mirror Muslim: Abd al-Baqi number with variant decimals). Nullable.
+- `position`       - 1-based order of the entry in the source; the
   guaranteed-unique key within a collection.
+- `chapter_id`     - the bab (chapter heading) the hadith sits under, when
+  the source provides chapters (sunnah.com does, the mirror does not).
+
+Texts carry `urn` (sunnah.com's per-language identifier) and `alignment`,
+which records how a text from a second source was attached to the row
+(Urdu from the mirror: "number" when the numbering coincided and the Arabic
+texts matched, "text" when the match was found by Arabic text). Official
+texts have no alignment value.
 """
 
 from sqlalchemy import (
@@ -47,6 +55,7 @@ class HadithCollection(Base):
     )
 
     books: Mapped[list["HadithBook"]] = relationship(back_populates="collection")
+    chapters: Mapped[list["HadithChapter"]] = relationship(back_populates="collection")
     hadiths: Mapped[list["Hadith"]] = relationship(back_populates="collection")
 
 
@@ -55,7 +64,7 @@ class HadithBook(Base):
 
     __tablename__ = "books"
     __table_args__ = (
-        UniqueConstraint("collection_id", "number", name="collection_book_number"),
+        UniqueConstraint("collection_id", "source_number", name="collection_book_source"),
         {"schema": SCHEMA_HADITH},
     )
 
@@ -63,7 +72,11 @@ class HadithBook(Base):
     collection_id: Mapped[int] = mapped_column(
         SmallInteger, ForeignKey(f"{SCHEMA_HADITH}.collections.id")
     )
-    number: Mapped[int] = mapped_column(SmallInteger)  # 0 = introduction
+    # Ordering number (0 = introduction); "35b" shares 35 with book 35.
+    number: Mapped[int] = mapped_column(SmallInteger)
+    # The source's own identifier, verbatim: "1", "35b", "introduction".
+    # Used in URLs and when asking the source for the book again.
+    source_number: Mapped[str] = mapped_column(String(16))
     name: Mapped[str | None] = mapped_column(String(512))  # English, as served
     name_arabic: Mapped[str | None] = mapped_column(String(512))
     name_urdu: Mapped[str | None] = mapped_column(String(512))
@@ -72,7 +85,37 @@ class HadithBook(Base):
     )
 
     collection: Mapped[HadithCollection] = relationship(back_populates="books")
+    chapters: Mapped[list["HadithChapter"]] = relationship(back_populates="book")
     hadiths: Mapped[list["Hadith"]] = relationship(back_populates="book")
+
+
+class HadithChapter(Base):
+    """A chapter heading (bab) inside a book, e.g. 'What to say when in
+    distress'. Headings are strong topical signals and are indexed for
+    search, but shown only as the heading they are."""
+
+    __tablename__ = "chapters"
+    __table_args__ = (
+        UniqueConstraint("book_id", "source_id", name="book_chapter_source"),
+        {"schema": SCHEMA_HADITH},
+    )
+
+    id: Mapped[int] = mapped_column(Integer, primary_key=True)
+    collection_id: Mapped[int] = mapped_column(
+        SmallInteger, ForeignKey(f"{SCHEMA_HADITH}.collections.id")
+    )
+    book_id: Mapped[int] = mapped_column(ForeignKey(f"{SCHEMA_HADITH}.books.id"), index=True)
+    source_id: Mapped[str] = mapped_column(String(16))  # sunnah.com chapterId, "1.10"
+    number: Mapped[int | None] = mapped_column(Integer)  # chapterNumber when numeric
+    title: Mapped[str | None] = mapped_column(Text)  # English, as served
+    title_arabic: Mapped[str | None] = mapped_column(Text)
+    raw_artifact_id: Mapped[int] = mapped_column(
+        BigInteger, ForeignKey(f"{SCHEMA_METADATA}.raw_artifacts.id")
+    )
+
+    collection: Mapped[HadithCollection] = relationship(back_populates="chapters")
+    book: Mapped[HadithBook] = relationship(back_populates="chapters")
+    hadiths: Mapped[list["Hadith"]] = relationship(back_populates="chapter")
 
 
 class Hadith(Base):
@@ -91,14 +134,18 @@ class Hadith(Base):
     book_id: Mapped[int | None] = mapped_column(
         ForeignKey(f"{SCHEMA_HADITH}.books.id"), index=True
     )
+    chapter_id: Mapped[int | None] = mapped_column(
+        ForeignKey(f"{SCHEMA_HADITH}.chapters.id"), index=True
+    )
     position: Mapped[int] = mapped_column(Integer)  # 1-based order in source
-    hadith_number: Mapped[str] = mapped_column(String(16), index=True)
-    arabic_number: Mapped[str | None] = mapped_column(String(16), index=True)
+    hadith_number: Mapped[str] = mapped_column(String(64), index=True)
+    arabic_number: Mapped[str | None] = mapped_column(String(32), index=True)
     hadith_in_book: Mapped[int | None] = mapped_column(Integer)
     grades: Mapped[list | None] = mapped_column(JSONB)  # source gradings, verbatim
 
     collection: Mapped[HadithCollection] = relationship(back_populates="hadiths")
     book: Mapped[HadithBook | None] = relationship(back_populates="hadiths")
+    chapter: Mapped[HadithChapter | None] = relationship(back_populates="hadiths")
     texts: Mapped[list["HadithText"]] = relationship(back_populates="hadith")
 
 
@@ -117,6 +164,9 @@ class HadithText(Base):
     )
     language_code: Mapped[str] = mapped_column(String(8))  # "ar", "ur", "en"
     text: Mapped[str] = mapped_column(Text)
+    urn: Mapped[int | None] = mapped_column(BigInteger)  # sunnah.com URN
+    # How a text from a second source was attached: "number" | "text" | None.
+    alignment: Mapped[str | None] = mapped_column(String(16))
     raw_artifact_id: Mapped[int] = mapped_column(
         BigInteger, ForeignKey(f"{SCHEMA_METADATA}.raw_artifacts.id")
     )

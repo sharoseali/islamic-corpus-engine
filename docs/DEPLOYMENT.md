@@ -28,8 +28,10 @@ CPU server.
 - **RAM: 16 GB recommended, 8 GB minimum.** The API holds the embedding
   model (2.2 GB) and the reranker (2.2 GB full precision, 0.6 GB int8) in
   memory; PostgreSQL wants 2 GB of shared buffers plus file cache for the
-  1.5 GB vector index. With 8 GB use `RERANK_CANDIDATES=0` or the int8
-  reranker and `PG_SHARED_BUFFERS=1GB`.
+  1.5 GB vector index; the Ask Elaaj model server (`llm`) takes about
+  3.5 GB with the 4B model (2 GB with the 1.7B model). With 8 GB use
+  `RERANK_CANDIDATES=0` or the int8 reranker, `PG_SHARED_BUFFERS=1GB` and
+  the 1.7B model.
 - **Disk: 60 GB.** Database 4 GB, models 6 GB, images 3 GB, one bundle
   8 GB, logs and room to grow.
 - **CPU: 4 cores minimum.** Search without the reranker takes about 0.1 s.
@@ -67,6 +69,17 @@ CPU server.
   4. **CPU only, int8** (`RERANKER_MODEL=BAAI/bge-reranker-v2-m3-int8`,
      `RERANKER_MODEL_DIR=bge-reranker-v2-m3-int8`): about 3 s, slightly
      different rankings.
+
+- **Ask Elaaj on the CPU.** The `llm` service runs llama.cpp with
+  `LLM_THREADS` threads (3 on a 4-core server, leaving one core to the API
+  and the database). Generation speed is the limit: on four laptop cores
+  the 4B model (Qwen3-4B-Instruct-2507, Q4_K_M) processes the prompt at
+  about 45 tokens per second and writes at about 3 tokens per second; the
+  1.7B model is about 2.5 times faster with weaker Urdu. A Zen 4 server
+  with AVX-512 is expected to be faster; measure with
+  `scripts/ask_eval.py --model` after the first deployment and switch
+  `LLM_FILE` if answers take too long. The passages appear within a second
+  in any case; only the written summary waits for the model.
 
 - A **domain name** pointed at the server (DNS A record) gives automatic
   HTTPS. Without one, `SITE_ADDRESS=:80` serves plain HTTP on the IP
@@ -191,6 +204,13 @@ docker compose -f docker-compose.prod.yml exec -T db pg_dump -U ice_admin -d isl
 
 - `GET /api/v1/health` answers 200 with `"db": "ok"` when the database
   responds and 503 otherwise; the compose health checks use it.
+- The release bundle carries every file in `corpus/cache/models/llm`;
+  move the models you do not deploy out of that directory before running
+  `scripts/release_bundle.sh`, or the bundle grows by 2.5 GB per model.
+- The `llm` container answers `GET /health` on its internal port; the API
+  falls back to evidence-only answers when it is down and says so on the
+  page. `docker compose -f docker-compose.prod.yml logs -f llm` shows the
+  model's load time and per-request timings.
 - `API_WORKERS` adds uvicorn processes; each loads its own models
   (about 4.5 GB each with the full-precision reranker), so raise it only
   on a large server.
@@ -211,3 +231,7 @@ docker compose -f docker-compose.prod.yml exec -T db pg_dump -U ice_admin -d isl
 - Voice search accepts uploads (25 MB cap in the Caddyfile) and spends CPU
   on them; if it is abused, add a rate limit at Caddy or set a firewall
   rule for `/api/v1/speech`.
+- Ask Elaaj answers one question at a time (the model server has one slot);
+  further questions wait and are told so. Questions are capped at 600
+  characters. The sunnah.com API key is not part of the deployment: imports
+  run on the development PC and reach the server as data.

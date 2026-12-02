@@ -1,13 +1,15 @@
 """Hadith endpoints: collections, books, hadith listing + detail."""
 
 from fastapi import APIRouter, Depends, HTTPException, Query
-from sqlalchemy import func, select
+from sqlalchemy import func, select, text
 from sqlalchemy.orm import Session
 
 from app.api.deps import get_db
-from app.models.hadith import Hadith, HadithBook, HadithCollection, HadithText
+from app.utils.hadith_numbers import display_number, first_number, lookup_key, number_parts
+from app.models.hadith import Hadith, HadithBook, HadithChapter, HadithCollection, HadithText
 from app.schemas.hadith import (
     HadithBookOut,
+    HadithChapterOut,
     HadithCollectionOut,
     HadithDetailOut,
     HadithListItemOut,
@@ -16,12 +18,26 @@ from app.schemas.hadith import (
 
 router = APIRouter(prefix="/hadith", tags=["hadith"])
 
+# Display order of the collections: the Sihah Sittah as usually listed.
+CANONICAL_ORDER = ["bukhari", "muslim", "nasai", "abudawud", "tirmidhi", "ibnmajah"]
+
+# Collections whose source of record is sunnah.com; their hadith have a
+# canonical page there (https://sunnah.com/<collection>:<number>).
+SUNNAH_COLLECTIONS = set(CANONICAL_ORDER)
+
+
+def sunnah_url(collection_key: str, hadith_number: str) -> str | None:
+    if collection_key not in SUNNAH_COLLECTIONS:
+        return None
+    return f"https://sunnah.com/{collection_key}:{first_number(hadith_number)}"
+
 
 @router.get("/collections", response_model=list[HadithCollectionOut])
 def list_collections(db: Session = Depends(get_db)) -> list[HadithCollectionOut]:
-    collections = db.scalars(
-        select(HadithCollection).order_by(HadithCollection.id)
-    ).all()
+    collections = db.scalars(select(HadithCollection)).all()
+    collections.sort(
+        key=lambda c: (CANONICAL_ORDER.index(c.key) if c.key in CANONICAL_ORDER else 99, c.id)
+    )
     out = []
     for c in collections:
         hadith_count = db.scalar(
@@ -51,7 +67,7 @@ def list_books(key: str, db: Session = Depends(get_db)) -> list[HadithBookOut]:
     books = db.scalars(
         select(HadithBook)
         .where(HadithBook.collection_id == collection.id)
-        .order_by(HadithBook.number)
+        .order_by(HadithBook.number, HadithBook.source_number)
     ).all()
     out = []
     for b in books:
@@ -62,6 +78,7 @@ def list_books(key: str, db: Session = Depends(get_db)) -> list[HadithBookOut]:
             HadithBookOut(
                 id=b.id,
                 number=b.number,
+                source_number=b.source_number,
                 name=b.name,
                 name_arabic=b.name_arabic,
                 name_urdu=b.name_urdu,
@@ -77,19 +94,28 @@ def list_books(key: str, db: Session = Depends(get_db)) -> list[HadithBookOut]:
 )
 def list_hadiths_in_book(
     key: str,
-    book_number: int,
+    book_number: str,
     langs: str = Query("ar,ur,en"),
     db: Session = Depends(get_db),
 ) -> list[HadithListItemOut]:
+    """`book_number` is the source identifier ("1", "35b", "introduction");
+    a plain number also matches the book with that ordering number."""
     collection = db.scalar(select(HadithCollection).where(HadithCollection.key == key))
     if collection is None:
         raise HTTPException(404, "Collection not found")
     book = db.scalar(
         select(HadithBook).where(
             HadithBook.collection_id == collection.id,
-            HadithBook.number == book_number,
+            HadithBook.source_number == book_number.strip(),
         )
     )
+    if book is None and book_number.strip().isdigit():
+        book = db.scalar(
+            select(HadithBook).where(
+                HadithBook.collection_id == collection.id,
+                HadithBook.number == int(book_number),
+            ).order_by(HadithBook.source_number)
+        )
     if book is None:
         raise HTTPException(404, "Book not found")
 
@@ -112,10 +138,14 @@ def get_hadith(
     collection = db.scalar(select(HadithCollection).where(HadithCollection.key == key))
     if collection is None:
         raise HTTPException(404, "Collection not found")
+    # Numbers are stored as served ("8 a", "958, 959, 960"); a URL carries
+    # one number without spaces, which may be any number of a grouped entry.
+    wanted = lookup_key(number)
     hadith = db.scalar(
         select(Hadith).where(
-            Hadith.collection_id == collection.id, Hadith.hadith_number == number
-        )
+            Hadith.collection_id == collection.id,
+            text(":wanted = ANY(string_to_array(replace(hadith_number, ' ', ''), ','))").bindparams(wanted=wanted),
+        ).order_by(Hadith.position)
     )
     if hadith is None:
         raise HTTPException(404, "Hadith not found")
@@ -140,15 +170,26 @@ def _hadith_item(
     ).all()
     order = {lang: i for i, lang in enumerate(langs)}
     texts_sorted = sorted(texts, key=lambda t: order.get(t.language_code, 99))
+    chapter = db.get(HadithChapter, hadith.chapter_id) if hadith.chapter_id else None
+    collection_key = hadith.collection.key
     return HadithListItemOut(
         id=hadith.id,
-        hadith_number=hadith.hadith_number,
+        hadith_number=display_number(hadith.hadith_number),
         arabic_number=hadith.arabic_number,
         book_number=book.number if book else None,
+        book_source_number=book.source_number if book else None,
         book_name=book.name if book else None,
         grades=hadith.grades,
+        chapter=(
+            HadithChapterOut(number=chapter.number, title=chapter.title, title_arabic=chapter.title_arabic)
+            if chapter
+            else None
+        ),
+        sunnah_url=sunnah_url(collection_key, hadith.hadith_number),
         texts=[
-            HadithTextOut(language_code=t.language_code, text=t.text)
+            HadithTextOut(
+                language_code=t.language_code, text=t.text, urn=t.urn, alignment=t.alignment
+            )
             for t in texts_sorted
         ],
     )

@@ -15,21 +15,20 @@ export default async function HadithListPage({
   const { locale, collection, book } = await params;
   if (!isLocale(locale)) notFound();
   const dict = getDictionary(locale);
-  const bookNumber = Number(book);
+  const bookId = decodeURIComponent(book);
 
-  const [collections, books, hadiths] = await Promise.all([
-    api.listCollections(),
+  const [books, hadiths] = await Promise.all([
     api.listBooks(collection).catch(() => []),
-    api.listHadiths(collection, bookNumber, hadithLangsFor(locale)).catch(() => null),
+    api.listHadiths(collection, bookId, hadithLangsFor(locale)).catch(() => null),
   ]);
   if (!hadiths) notFound();
 
-  const meta = collections.find((c) => c.key === collection);
-  const bookMeta = books.find((b) => b.number === bookNumber);
+  const bookMeta =
+    books.find((b) => b.source_number === bookId) ?? books.find((b) => String(b.number) === bookId);
   const collName = collectionName(collection, locale);
   const displayBookName = bookMeta
     ? bookName(bookMeta, locale)
-    : `${dict.hadith.book} ${bookNumber}`;
+    : `${dict.hadith.book} ${bookId}`;
   const isArabicScript = locale === "ar" || locale === "ur";
 
   return (

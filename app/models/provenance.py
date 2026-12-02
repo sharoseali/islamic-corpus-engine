@@ -101,3 +101,27 @@ class RawArtifact(Base):
     fetched_at: Mapped[datetime] = mapped_column(DateTime(timezone=True))
 
     import_run: Mapped[ImportRun] = relationship(back_populates="artifacts")
+
+
+class AskLog(Base):
+    """One Ask Elaaj question: what was retrieved, what was decided, how
+    long it took, and what the reader thought of it. Quality work reads
+    this table; nothing in it is shown to other readers."""
+
+    __tablename__ = "ask_log"
+    __table_args__ = {"schema": SCHEMA_METADATA}
+
+    id: Mapped[int] = mapped_column(BigInteger, primary_key=True)
+    asked_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
+    ui_language: Mapped[str] = mapped_column(String(8))
+    question_language: Mapped[str] = mapped_column(String(8))
+    question: Mapped[str] = mapped_column(Text)
+    # "answered" | "evidence_only" | "not_found" | "model_none" | "error"
+    decision: Mapped[str] = mapped_column(String(32))
+    evidence: Mapped[list | None] = mapped_column(JSONB)  # [{unit_key, score, cited}]
+    answer: Mapped[str | None] = mapped_column(Text)
+    dropped_sentences: Mapped[int | None] = mapped_column(SmallInteger)
+    timings: Mapped[dict | None] = mapped_column(JSONB)
+    model: Mapped[str | None] = mapped_column(String(128))
+    feedback: Mapped[int | None] = mapped_column(SmallInteger)  # 1 helpful, -1 not
+    feedback_note: Mapped[str | None] = mapped_column(Text)

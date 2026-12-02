@@ -8,7 +8,7 @@ from fastapi import FastAPI, Response
 from fastapi.middleware.cors import CORSMiddleware
 from sqlalchemy import text
 
-from app.api.routers import hadith, quran, search, speech
+from app.api.routers import ask, hadith, quran, search, speech
 from app.core.config import get_settings
 from app.db.session import engine
 
@@ -32,6 +32,7 @@ app.include_router(search.router, prefix="/api/v1")
 app.include_router(quran.router, prefix="/api/v1")
 app.include_router(hadith.router, prefix="/api/v1")
 app.include_router(speech.router, prefix="/api/v1")
+app.include_router(ask.router, prefix="/api/v1")
 
 
 @app.get("/api/v1/health", tags=["meta"])

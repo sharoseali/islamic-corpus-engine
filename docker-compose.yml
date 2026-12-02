@@ -44,5 +44,36 @@ services:
       timeout: 3s
       retries: 10
 
+  # Ask Elaaj model server for development (optional):
+  #   docker compose --profile ask up -d
+  # Serves the GGUF under corpus/cache/models/llm on 127.0.0.1:8480; set
+  # LLM_BASE_URL=http://127.0.0.1:8480 in .env.
+  llm:
+    profiles: ["ask"]
+    image: ghcr.io/ggml-org/llama.cpp:server
+    container_name: ikc_llm
+    restart: unless-stopped
+    command:
+      - -m
+      - /models/${LLM_FILE:-Qwen3-4B-Instruct-2507-Q4_K_M.gguf}
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8080"
+      - -c
+      - "${LLM_CONTEXT:-6144}"
+      - -t
+      - "${LLM_THREADS:-4}"
+      - -np
+      - "1"
+      - --cache-reuse
+      - "256"
+      - --jinja
+      - --no-warmup
+    ports:
+      - "127.0.0.1:8480:8080"
+    volumes:
+      - ./corpus/cache/models/llm:/models:ro
+
 volumes:
   ikc_pgdata:

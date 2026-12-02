@@ -1,7 +1,7 @@
 """ORM models. Importing this package registers all tables on Base.metadata."""
 
-from app.models.hadith import Hadith, HadithBook, HadithCollection, HadithText
-from app.models.provenance import ImportRun, RawArtifact, Source
+from app.models.hadith import Hadith, HadithBook, HadithChapter, HadithCollection, HadithText
+from app.models.provenance import AskLog, ImportRun, RawArtifact, Source
 from app.models.quran import (
     AyahTheme,
     Chapter,

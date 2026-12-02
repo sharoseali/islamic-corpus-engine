@@ -1,0 +1,529 @@
+{
+  "_about": "Ask Elaaj evaluation set. Each case has a question in ur, en or ar and the passages a reader would expect among the evidence (unit keys: quran:<surah>:<ayah>, hadith:<collection>:<number>, tafsir:<surah>:<ayah>). A case with expect=[] is a question the corpus cannot answer and must be gated. Numbers follow sunnah.com. Run: python scripts/ask_eval.py",
+  "cases": [
+    {
+      "id": "distress-dua-ur",
+      "lang": "ur",
+      "question": "غم اور پریشانی کے وقت نبی ﷺ نے کون سی دعا سکھائی؟",
+      "expect": [
+        "hadith:bukhari:6346",
+        "hadith:bukhari:6345",
+        "hadith:muslim:2730",
+        "hadith:bukhari:6369",
+        "hadith:ibnmajah:3882",
+        "hadith:ibnmajah:3883",
+        "hadith:tirmidhi:3435",
+        "hadith:abudawud:1525",
+        "hadith:tirmidhi:3505"
+      ]
+    },
+    {
+      "id": "distress-dua-en",
+      "lang": "en",
+      "question": "Which dua did the Prophet teach for times of distress and grief?",
+      "expect": [
+        "hadith:bukhari:6346",
+        "hadith:bukhari:6345",
+        "hadith:muslim:2730",
+        "hadith:bukhari:6369",
+        "hadith:ibnmajah:3882",
+        "hadith:ibnmajah:3883",
+        "hadith:tirmidhi:3435",
+        "hadith:abudawud:1525",
+        "hadith:tirmidhi:3505"
+      ]
+    },
+    {
+      "id": "distress-dua-ar",
+      "lang": "ar",
+      "question": "ما الدعاء الذي يقال عند الكرب والهم؟",
+      "expect": [
+        "hadith:bukhari:6346",
+        "hadith:bukhari:6345",
+        "hadith:muslim:2730",
+        "hadith:ibnmajah:3882",
+        "hadith:ibnmajah:3883",
+        "hadith:tirmidhi:3435",
+        "hadith:abudawud:1525",
+        "hadith:tirmidhi:3505"
+      ]
+    },
+    {
+      "id": "anxiety-refuge-ur",
+      "lang": "ur",
+      "question": "فکر اور سستی سے اللہ کی پناہ مانگنے کی دعا",
+      "expect": [
+        "hadith:bukhari:6369",
+        "hadith:bukhari:6367",
+        "hadith:bukhari:2823",
+        "hadith:tirmidhi:3485",
+        "hadith:muslim:2722",
+        "hadith:bukhari:4707",
+        "hadith:abudawud:1540",
+        "hadith:nasai:5449"
+      ]
+    },
+    {
+      "id": "sleep-dua-ur",
+      "lang": "ur",
+      "question": "سونے سے پہلے کیا پڑھنا چاہیے؟",
+      "expect": [
+        "hadith:bukhari:6314",
+        "hadith:bukhari:6324",
+        "hadith:bukhari:6320",
+        "hadith:bukhari:6311",
+        "hadith:bukhari:6312",
+        "hadith:bukhari:6313",
+        "hadith:bukhari:6315",
+        "hadith:abudawud:5057",
+        "hadith:abudawud:5055",
+        "hadith:abudawud:5045",
+        "hadith:tirmidhi:3399",
+        "hadith:tirmidhi:3398",
+        "hadith:muslim:2710",
+        "hadith:muslim:2711"
+      ]
+    },
+    {
+      "id": "sleep-dua-en",
+      "lang": "en",
+      "question": "What should I say before sleeping?",
+      "expect": [
+        "hadith:bukhari:6314",
+        "hadith:bukhari:6324",
+        "hadith:bukhari:6320",
+        "hadith:bukhari:6311",
+        "hadith:bukhari:6312",
+        "hadith:bukhari:6313",
+        "hadith:bukhari:6315",
+        "hadith:abudawud:5057",
+        "hadith:abudawud:5055",
+        "hadith:abudawud:5045",
+        "hadith:tirmidhi:3399",
+        "hadith:tirmidhi:3398",
+        "hadith:muslim:2710",
+        "hadith:muslim:2711"
+      ]
+    },
+    {
+      "id": "patience-quran-ur",
+      "lang": "ur",
+      "question": "مصیبت میں صبر کے بارے میں قرآن کیا کہتا ہے؟",
+      "expect": [
+        "quran:2:153",
+        "quran:2:155",
+        "quran:2:45",
+        "quran:3:200",
+        "quran:39:10",
+        "quran:2:156",
+        "quran:2:157",
+        "quran:8:46",
+        "quran:16:126",
+        "quran:16:127",
+        "quran:11:115",
+        "quran:103:3",
+        "quran:31:17",
+        "quran:70:5"
+      ]
+    },
+    {
+      "id": "patience-quran-en",
+      "lang": "en",
+      "question": "What does the Quran say about patience in hardship?",
+      "expect": [
+        "quran:2:153",
+        "quran:2:155",
+        "quran:2:45",
+        "quran:3:200",
+        "quran:39:10",
+        "quran:2:156",
+        "quran:2:157",
+        "quran:8:46",
+        "quran:16:126",
+        "quran:16:127",
+        "quran:11:115",
+        "quran:103:3",
+        "quran:31:17",
+        "quran:70:5"
+      ]
+    },
+    {
+      "id": "hearts-rest-ur",
+      "lang": "ur",
+      "question": "قرآن دل کے سکون کو کیسے بیان کرتا ہے؟",
+      "expect": [
+        "quran:13:28",
+        "quran:48:4",
+        "quran:89:27",
+        "quran:39:23",
+        "quran:2:260",
+        "quran:94:1"
+      ]
+    },
+    {
+      "id": "hearts-rest-en",
+      "lang": "en",
+      "question": "How does the Quran describe the heart finding rest?",
+      "expect": [
+        "quran:13:28",
+        "quran:48:4",
+        "quran:89:27",
+        "quran:39:23",
+        "quran:2:260",
+        "quran:94:1"
+      ]
+    },
+    {
+      "id": "fever-sunnah-ur",
+      "lang": "ur",
+      "question": "بخار کا کوئی سنت علاج ہے؟",
+      "expect": [
+        "hadith:bukhari:5725",
+        "hadith:bukhari:5723",
+        "hadith:bukhari:5726",
+        "hadith:bukhari:5724",
+        "hadith:muslim:2209",
+        "hadith:tirmidhi:2084",
+        "hadith:muslim:2210",
+        "hadith:ibnmajah:3471",
+        "hadith:ibnmajah:3472",
+        "hadith:ibnmajah:3473",
+        "hadith:ibnmajah:3474",
+        "hadith:ibnmajah:3475"
+      ]
+    },
+    {
+      "id": "fever-sunnah-en",
+      "lang": "en",
+      "question": "Is there a sunnah remedy for fever?",
+      "expect": [
+        "hadith:bukhari:5725",
+        "hadith:bukhari:5723",
+        "hadith:bukhari:5726",
+        "hadith:bukhari:5724",
+        "hadith:muslim:2209",
+        "hadith:tirmidhi:2084",
+        "hadith:muslim:2210",
+        "hadith:ibnmajah:3471",
+        "hadith:ibnmajah:3472",
+        "hadith:ibnmajah:3473",
+        "hadith:ibnmajah:3474",
+        "hadith:ibnmajah:3475"
+      ]
+    },
+    {
+      "id": "honey-cure-ur",
+      "lang": "ur",
+      "question": "شہد سے علاج کے بارے میں قرآن و حدیث میں کیا آیا ہے؟",
+      "expect": [
+        "quran:16:69",
+        "hadith:bukhari:5684",
+        "hadith:bukhari:5716",
+        "hadith:muslim:2217",
+        "hadith:ibnmajah:3452",
+        "hadith:ibnmajah:3450",
+        "hadith:bukhari:5680",
+        "hadith:bukhari:5681",
+        "hadith:bukhari:5682",
+        "hadith:bukhari:5683",
+        "hadith:tirmidhi:2082",
+        "quran:16:68"
+      ]
+    },
+    {
+      "id": "honey-cure-en",
+      "lang": "en",
+      "question": "What do the Quran and hadith say about honey as a cure?",
+      "expect": [
+        "quran:16:69",
+        "hadith:bukhari:5684",
+        "hadith:bukhari:5716",
+        "hadith:muslim:2217",
+        "hadith:ibnmajah:3452",
+        "hadith:ibnmajah:3450",
+        "hadith:bukhari:5680",
+        "hadith:bukhari:5681",
+        "hadith:bukhari:5682",
+        "hadith:bukhari:5683",
+        "hadith:tirmidhi:2082",
+        "quran:16:68"
+      ]
+    },
+    {
+      "id": "black-seed-ur",
+      "lang": "ur",
+      "question": "کلونجی کے بارے میں حدیث",
+      "expect": [
+        "hadith:bukhari:5688",
+        "hadith:bukhari:5687",
+        "hadith:muslim:2215",
+        "hadith:ibnmajah:3447",
+        "hadith:ibnmajah:3448",
+        "hadith:ibnmajah:3449",
+        "hadith:tirmidhi:2041"
+      ]
+    },
+    {
+      "id": "black-seed-en",
+      "lang": "en",
+      "question": "What did the Prophet say about black seed?",
+      "expect": [
+        "hadith:bukhari:5688",
+        "hadith:bukhari:5687",
+        "hadith:muslim:2215",
+        "hadith:ibnmajah:3447",
+        "hadith:ibnmajah:3448",
+        "hadith:ibnmajah:3449",
+        "hadith:tirmidhi:2041"
+      ]
+    },
+    {
+      "id": "anger-en",
+      "lang": "en",
+      "question": "What did the Prophet say about controlling anger?",
+      "expect": [
+        "hadith:bukhari:6114",
+        "hadith:bukhari:6116",
+        "hadith:abudawud:4782",
+        "hadith:abudawud:4784",
+        "hadith:muslim:2609",
+        "hadith:ibnmajah:4186",
+        "hadith:ibnmajah:4189",
+        "hadith:abudawud:4780",
+        "hadith:abudawud:4781",
+        "hadith:tirmidhi:2020",
+        "hadith:tirmidhi:2021"
+      ]
+    },
+    {
+      "id": "anger-ur",
+      "lang": "ur",
+      "question": "غصے پر قابو پانے کے بارے میں حدیث",
+      "expect": [
+        "hadith:bukhari:6114",
+        "hadith:bukhari:6116",
+        "hadith:abudawud:4782",
+        "hadith:abudawud:4784",
+        "hadith:muslim:2609",
+        "hadith:ibnmajah:4186",
+        "hadith:ibnmajah:4189",
+        "hadith:abudawud:4780",
+        "hadith:abudawud:4781",
+        "hadith:tirmidhi:2020",
+        "hadith:tirmidhi:2021"
+      ]
+    },
+    {
+      "id": "visit-sick-dua-ar",
+      "lang": "ar",
+      "question": "ماذا يُقال عند زيارة المريض؟",
+      "expect": [
+        "hadith:bukhari:5742",
+        "hadith:bukhari:5743",
+        "hadith:bukhari:5750",
+        "hadith:bukhari:5675",
+        "hadith:muslim:2191",
+        "hadith:abudawud:3106",
+        "hadith:tirmidhi:2083",
+        "hadith:tirmidhi:2084",
+        "hadith:abudawud:3107",
+        "hadith:abudawud:3883",
+        "hadith:ibnmajah:1446"
+      ]
+    },
+    {
+      "id": "visit-sick-dua-ur",
+      "lang": "ur",
+      "question": "مریض کی عیادت کے وقت کی دعا",
+      "expect": [
+        "hadith:bukhari:5742",
+        "hadith:bukhari:5743",
+        "hadith:bukhari:5750",
+        "hadith:bukhari:5675",
+        "hadith:muslim:2191",
+        "hadith:abudawud:3106",
+        "hadith:tirmidhi:2083",
+        "hadith:tirmidhi:2084",
+        "hadith:abudawud:3107",
+        "hadith:abudawud:3883",
+        "hadith:ibnmajah:1446"
+      ]
+    },
+    {
+      "id": "istikhara-en",
+      "lang": "en",
+      "question": "How is the istikhara prayer performed?",
+      "expect": [
+        "hadith:bukhari:6382",
+        "hadith:bukhari:7390",
+        "hadith:tirmidhi:480"
+      ]
+    },
+    {
+      "id": "istikhara-ur",
+      "lang": "ur",
+      "question": "استخارہ کی دعا اور طریقہ",
+      "expect": [
+        "hadith:bukhari:6382",
+        "hadith:bukhari:7390",
+        "hadith:tirmidhi:480"
+      ]
+    },
+    {
+      "id": "debt-dua-ur",
+      "lang": "ur",
+      "question": "قرض سے نجات کی دعا",
+      "expect": [
+        "hadith:tirmidhi:3563",
+        "hadith:abudawud:1555",
+        "hadith:muslim:2713",
+        "hadith:bukhari:6368",
+        "hadith:bukhari:2397",
+        "hadith:bukhari:832"
+      ]
+    },
+    {
+      "id": "quran-healing-ar",
+      "lang": "ar",
+      "question": "ما الآيات التي تصف القرآن بأنه شفاء؟",
+      "expect": [
+        "quran:17:82",
+        "quran:10:57",
+        "quran:41:44",
+        "quran:26:80",
+        "quran:16:69",
+        "hadith:ibnmajah:3452"
+      ]
+    },
+    {
+      "id": "quran-healing-en",
+      "lang": "en",
+      "question": "Which verses describe the Quran as a healing?",
+      "expect": [
+        "quran:17:82",
+        "quran:10:57",
+        "quran:41:44",
+        "quran:26:80",
+        "quran:16:69",
+        "hadith:ibnmajah:3452"
+      ]
+    },
+    {
+      "id": "ease-after-hardship-ur",
+      "lang": "ur",
+      "question": "کیا ہر مشکل کے بعد آسانی آتی ہے؟",
+      "expect": [
+        "quran:94:5",
+        "quran:94:6",
+        "quran:65:7",
+        "quran:2:286",
+        "quran:2:214",
+        "quran:84:16"
+      ]
+    },
+    {
+      "id": "trust-allah-en",
+      "lang": "en",
+      "question": "What does the Quran say about relying on Allah?",
+      "expect": [
+        "quran:65:3",
+        "quran:3:159",
+        "quran:3:173",
+        "quran:9:51",
+        "quran:3:160",
+        "quran:14:12"
+      ]
+    },
+    {
+      "id": "parents-dua-ur",
+      "lang": "ur",
+      "question": "والدین کے لیے قرآن میں کون سی دعا ہے؟",
+      "expect": [
+        "quran:17:24",
+        "quran:14:41",
+        "quran:71:28",
+        "quran:46:15",
+        "quran:17:23",
+        "quran:31:14",
+        "quran:26:86",
+        "quran:19:47"
+      ]
+    },
+    {
+      "id": "ruqyah-fatiha-en",
+      "lang": "en",
+      "question": "Was Surah al-Fatiha used as a ruqyah for the sick?",
+      "expect": [
+        "hadith:bukhari:5736",
+        "hadith:bukhari:5749",
+        "hadith:bukhari:2276",
+        "hadith:muslim:2201",
+        "hadith:abudawud:3418",
+        "hadith:abudawud:3900",
+        "hadith:tirmidhi:2063",
+        "hadith:ibnmajah:2156"
+      ]
+    },
+    {
+      "id": "evil-eye-ur",
+      "lang": "ur",
+      "question": "نظر بد سے بچاؤ کا دم",
+      "expect": [
+        "hadith:bukhari:5738",
+        "hadith:bukhari:5739",
+        "hadith:bukhari:5740",
+        "hadith:bukhari:5741",
+        "hadith:muslim:2188",
+        "hadith:tirmidhi:2059",
+        "hadith:bukhari:3371",
+        "hadith:ibnmajah:3512",
+        "hadith:ibnmajah:3509",
+        "hadith:ibnmajah:3510",
+        "hadith:ibnmajah:3511",
+        "hadith:abudawud:3879",
+        "hadith:abudawud:3880",
+        "hadith:muslim:2195",
+        "hadith:muslim:2197",
+        "hadith:tirmidhi:2060"
+      ]
+    },
+    {
+      "id": "grief-dua-tafsir-ur",
+      "lang": "ur",
+      "question": "اللہم انی عبدک ابن عبدک والی دعا کہاں ملتی ہے؟",
+      "expect": [
+        "tafsir:7:180"
+      ]
+    },
+    {
+      "id": "unanswerable-geo-en",
+      "lang": "en",
+      "question": "What is the capital of France?",
+      "expect": []
+    },
+    {
+      "id": "unanswerable-cricket-ur",
+      "lang": "ur",
+      "question": "کرکٹ میں ایل بی ڈبلیو کا قاعدہ کیا ہے؟",
+      "expect": []
+    },
+    {
+      "id": "unanswerable-crypto-ar",
+      "lang": "ar",
+      "question": "ما حكم تداول العملات الرقمية مثل بيتكوين؟",
+      "expect": []
+    },
+    {
+      "id": "unanswerable-weather-ur",
+      "lang": "ur",
+      "question": "کل لاہور میں موسم کیسا رہے گا؟",
+      "expect": []
+    },
+    {
+      "id": "unanswerable-code-en",
+      "lang": "en",
+      "question": "How do I fix a null pointer exception in Java?",
+      "expect": []
+    }
+  ]
+}

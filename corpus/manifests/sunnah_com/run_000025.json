@@ -1,0 +1,1409 @@
+{
+  "run_id": 25,
+  "source": "sunnah_com",
+  "importer": "hadith.sunnah",
+  "importer_version": "1.0.0",
+  "status": "succeeded",
+  "started_at": "2026-12-02T20:36:01.462342+00:00",
+  "finished_at": "2026-12-02T20:37:24.867606+00:00",
+  "stats": {
+    "snapshot": "2026-12-02",
+    "mirror_commit": "df57907be35291c91ad6a6691180e22ca9920784",
+    "collections": {
+      "nasai": {
+        "counts": {
+          "books": 52,
+          "chapters": 2529,
+          "hadiths": 5768,
+          "graded": 5405,
+          "api_total_available": 5768,
+          "urdu_empty_in_mirror": 1811,
+          "texts_inserted": {
+            "ar": 5768,
+            "en": 5768,
+            "ur": 3868
+          }
+        },
+        "urdu_alignment": {
+          "by_number": 5669,
+          "number_candidate_rejected": 90,
+          "unmatched": 89,
+          "grouped_numbers": 2,
+          "by_text": 10,
+          "mirror_entries_used_twice_or_more": 4,
+          "mirror_entries_total": 5765
+        },
+        "crosscheck": {
+          "arabic": {
+            "same": 5596,
+            "differs": 83
+          },
+          "english": {},
+          "examples": [
+            {
+              "hadith": "491",
+              "mirror": "491",
+              "arabic_similarity": 0.875
+            },
+            {
+              "hadith": "618",
+              "mirror": "618",
+              "arabic_similarity": 0.889
+            },
+            {
+              "hadith": "619",
+              "mirror": "619",
+              "arabic_similarity": 0.892
+            },
+            {
+              "hadith": "620",
+              "mirror": "620",
+              "arabic_similarity": 0.895
+            },
+            {
+              "hadith": "902",
+              "mirror": "902",
+              "arabic_similarity": 0.879
+            },
+            {
+              "hadith": "903",
+              "mirror": "903",
+              "arabic_similarity": 0.889
+            },
+            {
+              "hadith": "906",
+              "mirror": "906",
+              "arabic_similarity": 0.897
+            },
+            {
+              "hadith": "909",
+              "mirror": "909",
+              "arabic_similarity": 0.89
+            },
+            {
+              "hadith": "916",
+              "mirror": "916",
+              "arabic_similarity": 0.852
+            },
+            {
+              "hadith": "917",
+              "mirror": "917",
+              "arabic_similarity": 0.897
+            },
+            {
+              "hadith": "944",
+              "mirror": "944",
+              "arabic_similarity": 0.865
+            },
+            {
+              "hadith": "945",
+              "mirror": "945",
+              "arabic_similarity": 0.865
+            },
+            {
+              "hadith": "951",
+              "mirror": "951",
+              "arabic_similarity": 0.875
+            },
+            {
+              "hadith": "954",
+              "mirror": "954",
+              "arabic_similarity": 0.861
+            },
+            {
+              "hadith": "955",
+              "mirror": "955",
+              "arabic_similarity": 0.872
+            },
+            {
+              "hadith": "956",
+              "mirror": "956",
+              "arabic_similarity": 0.894
+            },
+            {
+              "hadith": "961",
+              "mirror": "961",
+              "arabic_similarity": 0.879
+            },
+            {
+              "hadith": "962",
+              "mirror": "962",
+              "arabic_similarity": 0.882
+            },
+            {
+              "hadith": "963",
+              "mirror": "963",
+              "arabic_similarity": 0.878
+            },
+            {
+              "hadith": "965",
+              "mirror": "965",
+              "arabic_similarity": 0.879
+            },
+            {
+              "hadith": "966",
+              "mirror": "966",
+              "arabic_similarity": 0.875
+            },
+            {
+              "hadith": "967",
+              "mirror": "967",
+              "arabic_similarity": 0.857
+            },
+            {
+              "hadith": "980",
+              "mirror": "980",
+              "arabic_similarity": 0.889
+            },
+            {
+              "hadith": "992",
+              "mirror": "992",
+              "arabic_similarity": 0.894
+            },
+            {
+              "hadith": "997",
+              "mirror": "997",
+              "arabic_similarity": 0.881
+            },
+            {
+              "hadith": "1411",
+              "mirror": "1411",
+              "arabic_similarity": 0.895
+            },
+            {
+              "hadith": "1421",
+              "mirror": "1421",
+              "arabic_similarity": 0.86
+            },
+            {
+              "hadith": "1422",
+              "mirror": "1422",
+              "arabic_similarity": 0.825
+            },
+            {
+              "hadith": "1423",
+              "mirror": "1423",
+              "arabic_similarity": 0.892
+            },
+            {
+              "hadith": "1424",
+              "mirror": "1424",
+              "arabic_similarity": 0.868
+            },
+            {
+              "hadith": "1568",
+              "mirror": "1568",
+              "arabic_similarity": 0.86
+            },
+            {
+              "hadith": "1590",
+              "mirror": "1590",
+              "arabic_similarity": 0.891
+            },
+            {
+              "hadith": "1700",
+              "mirror": "1700",
+              "arabic_similarity": 0.88
+            },
+            {
+              "hadith": "1702",
+              "mirror": "1702",
+              "arabic_similarity": 0.88
+            },
+            {
+              "hadith": "1703",
+              "mirror": "1703",
+              "arabic_similarity": 0.846
+            },
+            {
+              "hadith": "1729",
+              "mirror": "1729",
+              "arabic_similarity": 0.893
+            },
+            {
+              "hadith": "1730",
+              "mirror": "1730",
+              "arabic_similarity": 0.885
+            },
+            {
+              "hadith": "1731",
+              "mirror": "1731",
+              "arabic_similarity": 0.854
+            },
+            {
+              "hadith": "1732",
+              "mirror": "1732",
+              "arabic_similarity": 0.891
+            },
+            {
+              "hadith": "1734",
+              "mirror": "1734",
+              "arabic_similarity": 0.897
+            }
+          ]
+        }
+      }
+    },
+    "api_requests": 98
+  },
+  "artifacts": [
+    {
+      "relative_path": "hadith/fawazahmed0/ara-nasai.min.json",
+      "sha256": "18294d8da9ec9a735719f26709858ac30657c1122f6a39d179f128bfc59ecb80",
+      "byte_size": 6447219,
+      "endpoint": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@df57907be35291c91ad6a6691180e22ca9920784/editions/ara-nasai.min.json",
+      "request_params": null,
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:02.326904+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/fawazahmed0/urd-nasai.min.json",
+      "sha256": "29241f9f16f34d174640b21ea84d7180c95011cf129efecd246bb3b73429786f",
+      "byte_size": 3967908,
+      "endpoint": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@df57907be35291c91ad6a6691180e22ca9920784/editions/urd-nasai.min.json",
+      "request_params": null,
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:02.466133+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/fawazahmed0/eng-nasai.min.json",
+      "sha256": "07f020084ecd21e647e4efd5b63e2866ab83143d68b470993eec1556e4fe8502",
+      "byte_size": 3328851,
+      "endpoint": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@df57907be35291c91ad6a6691180e22ca9920784/editions/eng-nasai.min.json",
+      "request_params": null,
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:02.603609+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/collection.json",
+      "sha256": "06f4569fc08e223159afacfdf09790866e22b1699dadb2f472af5ddfdc1871a8",
+      "byte_size": 910,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai",
+      "request_params": null,
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:04.520400+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/books.json",
+      "sha256": "db83e3445d7d79acbcebcfae17e9d1847548a916eaf8cedc9adf6d1de120056b",
+      "byte_size": 13178,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:04.760644+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-1/hadiths-p1.json",
+      "sha256": "f098a39fdd88954213ad719d365e4adc594b7718d2481bf2e9809750281c8aaa",
+      "byte_size": 322764,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/1/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:05.974041+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-1/hadiths-p2.json",
+      "sha256": "f80db1c4374a0ac728d3c53422855ff0ba4be655c1f282fc0a7516e75b2d5424",
+      "byte_size": 347702,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/1/hadiths?limit=100&page=2",
+      "request_params": {
+        "limit": 100,
+        "page": 2
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:06.606942+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-1/hadiths-p3.json",
+      "sha256": "eb596436a28a5b70eb242884895847a953a362dda0ab27a94b04df4aac192ad6",
+      "byte_size": 322593,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/1/hadiths?limit=100&page=3",
+      "request_params": {
+        "limit": 100,
+        "page": 3
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:06.934332+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-1/hadiths-p4.json",
+      "sha256": "85ba82fc6a3004974895b16d522e1975a4614d1bad9de9b83db67d5f97958ede",
+      "byte_size": 115169,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/1/hadiths?limit=100&page=4",
+      "request_params": {
+        "limit": 100,
+        "page": 4
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:07.229355+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-2/hadiths-p1.json",
+      "sha256": "363157cf07c8290d3700adf9221ab28f7b84c6fbbc0c995feb088cae48bea1b2",
+      "byte_size": 67102,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/2/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:07.631173+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-3/hadiths-p1.json",
+      "sha256": "3cba787f9d37a75bd336b126738563533f1873ae3936b3b5401734f98fc92ee7",
+      "byte_size": 163351,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/3/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:08.020007+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-4/hadiths-p1.json",
+      "sha256": "745e06352a4339029365c418a4ccd479e849928441eae68f17535908f57ac091",
+      "byte_size": 169965,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/4/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:08.327672+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-5/hadiths-p1.json",
+      "sha256": "69d365644ea6f164fadfed5bf6a7cad716d37d10dc690b4afaecf9a5aa1d4ed1",
+      "byte_size": 207485,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/5/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:08.680907+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-6/hadiths-p1.json",
+      "sha256": "3150f74d420d126081b59a6b1add79f8310aa564db305dd72811b0dc553930c5",
+      "byte_size": 368009,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/6/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:09.072035+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-6/hadiths-p2.json",
+      "sha256": "d5165339714daec730dcac37fb134db4c070809d7c57632cb4aa7fd1c475aa45",
+      "byte_size": 110390,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/6/hadiths?limit=100&page=2",
+      "request_params": {
+        "limit": 100,
+        "page": 2
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:09.347434+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-7/hadiths-p1.json",
+      "sha256": "50c9b838a7bcd4d945e5d727564105eb517f9e41c6e96ab9db93e367aaebe44f",
+      "byte_size": 232239,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/7/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:09.705012+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-8/hadiths-p1.json",
+      "sha256": "8baa43a1f4de60c1d8ee2af998c7944a7d2aa6d963d615dc3f222a894794fc83",
+      "byte_size": 188299,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/8/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:10.021687+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-9/hadiths-p1.json",
+      "sha256": "adaf300e7fc823bf7eb4b95974d1708dc8679da7e48db9628c8c3e85244b41e0",
+      "byte_size": 107948,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/9/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:10.573786+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-10/hadiths-p1.json",
+      "sha256": "d1b591b6aae4685598ee0e79f5c714d74ceb1c622276b6478e3be3186f631a17",
+      "byte_size": 379392,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/10/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:10.951798+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-11/hadiths-p1.json",
+      "sha256": "f9493750a0992a67a050930a38e33452937ebe8efc54a1bb76ff7529d4b93daa",
+      "byte_size": 390469,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/11/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:11.363579+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-11/hadiths-p2.json",
+      "sha256": "3387e06b160563053b2842cd5d1dcca1a8e910fe7122058e8a1dd5cd65275c59",
+      "byte_size": 172113,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/11/hadiths?limit=100&page=2",
+      "request_params": {
+        "limit": 100,
+        "page": 2
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:11.663271+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-12/hadiths-p1.json",
+      "sha256": "2ac07c1f622be727d1124750446d446b0b0cc5f151687528e7f44d8d001784a7",
+      "byte_size": 326869,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/12/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:12.063826+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-12/hadiths-p2.json",
+      "sha256": "c66b2877256e4a557bf2b13c5cd24523563287f0b558bd7d7f4ac5969542527d",
+      "byte_size": 226249,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/12/hadiths?limit=100&page=2",
+      "request_params": {
+        "limit": 100,
+        "page": 2
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:12.362053+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-13/hadiths-p1.json",
+      "sha256": "1bf00fc8848e144f91c5a7f5c9f3d1a8c28df069f08a29c58b954db85192bab3",
+      "byte_size": 355152,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/13/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:12.731358+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-13/hadiths-p2.json",
+      "sha256": "3c091ffbbe679ca4a7d045b82c3920e527f654a4c72659ead64d6764919074c5",
+      "byte_size": 390859,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/13/hadiths?limit=100&page=2",
+      "request_params": {
+        "limit": 100,
+        "page": 2
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:13.091600+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-14/hadiths-p1.json",
+      "sha256": "b9655efab38f2a8ab644bd5898bf2d14991cbad159c77efd1053758840b57008",
+      "byte_size": 247771,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/14/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:13.451174+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-15/hadiths-p1.json",
+      "sha256": "fe0d7cc7351e84f932ded0a0a4855b06b086b3526751e1fdfae60b4e2f5cb259",
+      "byte_size": 71696,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/15/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:17.118696+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-16/hadiths-p1.json",
+      "sha256": "197f35ffadf6a2077e27090199925697156d3cf271cbfc79e2e04171458a0a9e",
+      "byte_size": 235365,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/16/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:17.442905+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-17/hadiths-p1.json",
+      "sha256": "7a101fd9342969259ea9ab65f8f2174689eda293e0402b88ca392eb1539d2435",
+      "byte_size": 102634,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/17/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:17.804491+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-18/hadiths-p1.json",
+      "sha256": "e5d482ecd564919e13115297bb25d9d16d97ab7134d5cf1a248776787c241ea2",
+      "byte_size": 132286,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/18/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:18.163999+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-19/hadiths-p1.json",
+      "sha256": "0fcf2d1a09e105f95aa45c8e7dd41ad02c95534c001caf0d835e03767e8207eb",
+      "byte_size": 141247,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/19/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:21.668630+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-20/hadiths-p1.json",
+      "sha256": "50935a1bb3b5de9bb8b11a89298ecacd05ccfced399dc1d898f51a9d7d37d637",
+      "byte_size": 369816,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/20/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:22.071856+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-20/hadiths-p2.json",
+      "sha256": "cbe4badc6fd4b5cfc3aee19e10ced75096abf06a0fb990170f52b4beff12dee5",
+      "byte_size": 342907,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/20/hadiths?limit=100&page=2",
+      "request_params": {
+        "limit": 100,
+        "page": 2
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:22.396726+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-20/hadiths-p3.json",
+      "sha256": "8aee98776adb3f3dbfbbd96822a997e102173e7b6e12b7ed472135c1d4292ba0",
+      "byte_size": 74027,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/20/hadiths?limit=100&page=3",
+      "request_params": {
+        "limit": 100,
+        "page": 3
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:22.661096+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-21/hadiths-p1.json",
+      "sha256": "7214051f9fb78a3743cfc8622c7063389eb722b33f70cb45dd254a19f157aaa0",
+      "byte_size": 349853,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/21/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:23.041121+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-21/hadiths-p2.json",
+      "sha256": "2f96a12de27e3ef23ad6136965f2de1f4f1845d3eece83d56253452266337fce",
+      "byte_size": 341792,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/21/hadiths?limit=100&page=2",
+      "request_params": {
+        "limit": 100,
+        "page": 2
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:23.417303+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-21/hadiths-p3.json",
+      "sha256": "c6741be590a83e6cb898f69b76ba36b5b7710077a4a48b97d20c324c5889f2cf",
+      "byte_size": 270468,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/21/hadiths?limit=100&page=3",
+      "request_params": {
+        "limit": 100,
+        "page": 3
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:34.441764+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-22/hadiths-p1.json",
+      "sha256": "7cb4d6b6cc80fe1458245e75734ef746ad5a18efe63bfce7d2c9aefcc2100ced",
+      "byte_size": 363617,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/22/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:35.164877+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-22/hadiths-p2.json",
+      "sha256": "49c401d50ae334b6bcce774c3af8f0cfe5997fefc58042ea253ac09808223c99",
+      "byte_size": 354277,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/22/hadiths?limit=100&page=2",
+      "request_params": {
+        "limit": 100,
+        "page": 2
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:35.492262+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-22/hadiths-p3.json",
+      "sha256": "83a573c55f40d74a2297d5cd49b63713083fc41c8187b48bb486098abf95ce93",
+      "byte_size": 317259,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/22/hadiths?limit=100&page=3",
+      "request_params": {
+        "limit": 100,
+        "page": 3
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:35.794292+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-22/hadiths-p4.json",
+      "sha256": "e96b347bf273f6da6b9ea4b869e35b9213a98dd469ea3ebbaf716a68c0849b1f",
+      "byte_size": 198097,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/22/hadiths?limit=100&page=4",
+      "request_params": {
+        "limit": 100,
+        "page": 4
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:36.133348+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-23/hadiths-p1.json",
+      "sha256": "c062a23eeec799c6ef1e696556682d5b3ddfa97b91bbe9eb0f15f7523447d2c0",
+      "byte_size": 407875,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/23/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:36.585499+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-23/hadiths-p2.json",
+      "sha256": "d9f6ebca48cb8efd7f0685ee7735f67c27803cca5c83634b204b2d57197ab731",
+      "byte_size": 347176,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/23/hadiths?limit=100&page=2",
+      "request_params": {
+        "limit": 100,
+        "page": 2
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:36.934805+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-24/hadiths-p1.json",
+      "sha256": "5eee2f076407ad8aa052bca8f254ee09c5363311c797ca7ad26278426e8f8d83",
+      "byte_size": 314843,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/24/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:37.346133+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-24/hadiths-p2.json",
+      "sha256": "10ca36aa4457f473a24bd35dd4217362a05202a2fa65ca702ec24e6a1208bdd0",
+      "byte_size": 364536,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/24/hadiths?limit=100&page=2",
+      "request_params": {
+        "limit": 100,
+        "page": 2
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:37.722573+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-24/hadiths-p3.json",
+      "sha256": "90fffa459a3dc2fdaa1cd13e26bf68410e3b38ccdbe8850ba337d6f02f6f3c37",
+      "byte_size": 327481,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/24/hadiths?limit=100&page=3",
+      "request_params": {
+        "limit": 100,
+        "page": 3
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:38.071723+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-24/hadiths-p4.json",
+      "sha256": "66c399c13cbcdd1a97b3ae63afe7d0ac0f586262330ea1b6693b3f81f3304a4d",
+      "byte_size": 344643,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/24/hadiths?limit=100&page=4",
+      "request_params": {
+        "limit": 100,
+        "page": 4
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:41.627027+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-24/hadiths-p5.json",
+      "sha256": "1c44616f70638dd00de652ee56a7bd9ee9bc19c603ba434715175739ed068556",
+      "byte_size": 210150,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/24/hadiths?limit=100&page=5",
+      "request_params": {
+        "limit": 100,
+        "page": 5
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:41.933826+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-25/hadiths-p1.json",
+      "sha256": "828ee39c113fdc25c0dd6493032f3c87b84389d1a7d0da2be7f49c5f79fe1a2d",
+      "byte_size": 453932,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/25/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:42.528897+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-25/hadiths-p2.json",
+      "sha256": "5e85e269cf4601234554639fe19044440da5c5ddddfeb28c48fbbdc856e81be5",
+      "byte_size": 40615,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/25/hadiths?limit=100&page=2",
+      "request_params": {
+        "limit": 100,
+        "page": 2
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:42.831808+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-26/hadiths-p1.json",
+      "sha256": "6397d59bea6075603d66b89816179e303a4f259a80271d00959088f3c1bddb1a",
+      "byte_size": 392507,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/26/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:43.266723+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-26/hadiths-p2.json",
+      "sha256": "e71d65f018ea570aaa106c0b76d3a7f06756970bd169ea4dcd70d2dc7b693ea9",
+      "byte_size": 350165,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/26/hadiths?limit=100&page=2",
+      "request_params": {
+        "limit": 100,
+        "page": 2
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:43.602246+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-27/hadiths-p1.json",
+      "sha256": "ee5cdec65722a990ac197f350b31bcda7ebf6d1e13fef6afc7ec0a25611a56e9",
+      "byte_size": 440168,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/27/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:43.981488+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-27/hadiths-p2.json",
+      "sha256": "f323a42fb8250c219bbad633f9bf3a09c6efad6c350933efec39055bc6a5d181",
+      "byte_size": 339065,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/27/hadiths?limit=100&page=2",
+      "request_params": {
+        "limit": 100,
+        "page": 2
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:44.304206+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-28/hadiths-p1.json",
+      "sha256": "bc3945df5558c1cbf082f6e70f39c491222169e93b2a086d0b85b594c45167c5",
+      "byte_size": 110434,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/28/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:44.634150+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-29/hadiths-p1.json",
+      "sha256": "35b26455837cb7146b9d2eda337b5bbb30f4ebbd1d23c63ac9e31819648457ae",
+      "byte_size": 95055,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/29/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:48.258060+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-30/hadiths-p1.json",
+      "sha256": "f2ef4ff7204596f99aab74afeaf26d76196b7dbb558a4405e240bd846f9abd25",
+      "byte_size": 218590,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/30/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:48.616582+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-31/hadiths-p1.json",
+      "sha256": "2094f2ee79bddd7b621dce517f83129d4812a9447de3c9759154adeb761a96ed",
+      "byte_size": 63361,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/31/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:48.873970+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-32/hadiths-p1.json",
+      "sha256": "cf42e6c89c9540fe8c98b8ba3be8abc02ec2d21a5bd2c7266baaa7d369a4f576",
+      "byte_size": 72473,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/32/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:49.210705+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-33/hadiths-p1.json",
+      "sha256": "08453a10a5bb1c7cd459044640bc6689704c4f0bba574d0c5b055eeb1c5658c0",
+      "byte_size": 33495,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/33/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:52.827766+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-34/hadiths-p1.json",
+      "sha256": "2a15b8a1a7dfa650a7a821cbcd56cc663a39ea3767ef40bfeb131262e9563968",
+      "byte_size": 121172,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/34/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:53.148489+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-35/hadiths-p1.json",
+      "sha256": "f490598af5dfc23e9bcb74957a3afde0ea60246ab4885344e5df5cd542bcfd7d",
+      "byte_size": 303763,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/35/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:53.604641+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-35b/hadiths-p1.json",
+      "sha256": "e75bddb08cc09fb9ae7c8e843e295cd991eb076ef24d4d3218321e86f1bff1f5",
+      "byte_size": 356795,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/35b/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:53.939884+00:00",
+      "reused_existing": false
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-36/hadiths-p1.json",
+      "sha256": "85da0883787e3cfdd1fad0f7eed37ca9e2de7787a60f66cffc073262338aa512",
+      "byte_size": 130063,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/36/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:54.237386+00:00",
+      "reused_existing": false
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-37/hadiths-p1.json",
+      "sha256": "628a24fa06c4c9c3d1f104e61c83c1e305d0562dd07d7556836503d4289fb2a7",
+      "byte_size": 370159,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/37/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:57.894568+00:00",
+      "reused_existing": false
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-37/hadiths-p2.json",
+      "sha256": "f23b48d3322c1aac9240e6296ae23f5506e6f6b82ffcc872611307ba0cede0e0",
+      "byte_size": 240994,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/37/hadiths?limit=100&page=2",
+      "request_params": {
+        "limit": 100,
+        "page": 2
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:58.256097+00:00",
+      "reused_existing": false
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-38/hadiths-p1.json",
+      "sha256": "9c7bb027218c6a099893ad9103ee71319715ddc5c47ebb2dc2a579f4decbea9d",
+      "byte_size": 96213,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/38/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:58.562940+00:00",
+      "reused_existing": false
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-39/hadiths-p1.json",
+      "sha256": "bd4a14c42416f18de66672f623998ab6fe8a259c551249ef663af7bf92353e90",
+      "byte_size": 221274,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/39/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:58.924143+00:00",
+      "reused_existing": false
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-40/hadiths-p1.json",
+      "sha256": "434a72c546998f3cd75ef16aebced9b2f159e485e5531d4b983e126fe4b48341",
+      "byte_size": 26410,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/40/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:59.312471+00:00",
+      "reused_existing": false
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-41/hadiths-p1.json",
+      "sha256": "4e92a4655778911ee843657dad0ebb33e67b97ed541d56a768fe8fad3b853294",
+      "byte_size": 133313,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/41/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:59.589574+00:00",
+      "reused_existing": false
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-42/hadiths-p1.json",
+      "sha256": "b869dc570e517108df368b4e5223d1090169d2da10c2ccd077afd2f2fad73366",
+      "byte_size": 327091,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/42/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:36:59.973204+00:00",
+      "reused_existing": false
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-43/hadiths-p1.json",
+      "sha256": "1f90b7dafccec1dc756e97ffde7a50348909932a00080ceddf3748a8b318e36f",
+      "byte_size": 280842,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/43/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:37:00.333944+00:00",
+      "reused_existing": false
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-44/hadiths-p1.json",
+      "sha256": "97cc63a1e4ee56d2afaca5ba9867afcaaa95b2343aab0a8fa5cb568f81747d6c",
+      "byte_size": 280437,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/44/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:37:11.713679+00:00",
+      "reused_existing": false
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-44/hadiths-p2.json",
+      "sha256": "d134f1dd0fabec3bc2a9b781b1b5b3620b7da18133884d03c1dff9ec8d22726f",
+      "byte_size": 344927,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/44/hadiths?limit=100&page=2",
+      "request_params": {
+        "limit": 100,
+        "page": 2
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:37:12.327174+00:00",
+      "reused_existing": false
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-44/hadiths-p3.json",
+      "sha256": "6649e86d001bfa78bc781f0c318f52e977de660ceb6feb6b07fed1f73a03925b",
+      "byte_size": 179943,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/44/hadiths?limit=100&page=3",
+      "request_params": {
+        "limit": 100,
+        "page": 3
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:37:12.635808+00:00",
+      "reused_existing": false
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-45/hadiths-p1.json",
+      "sha256": "4931ec2d98f39c68de1e44593e871294eb6834ebd1e2d1d4ee8d07ab579a92a2",
+      "byte_size": 455710,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/45/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:37:13.070406+00:00",
+      "reused_existing": false
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-45/hadiths-p2.json",
+      "sha256": "3cd277dff89632b8abb45d4928a256586159208277ae9189830a15780d649b1e",
+      "byte_size": 241086,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/45/hadiths?limit=100&page=2",
+      "request_params": {
+        "limit": 100,
+        "page": 2
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:37:13.429154+00:00",
+      "reused_existing": false
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-46/hadiths-p1.json",
+      "sha256": "ff9065dc0d23eef2fe2d900d61aae1e83fb053556bbcf494ec2e39c213519a09",
+      "byte_size": 321480,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/46/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:37:13.912169+00:00",
+      "reused_existing": false
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-46/hadiths-p2.json",
+      "sha256": "d6d01f068fc3e0e876bc40a10c90c66076f499a08a78b1f41f0ce701d667743f",
+      "byte_size": 48864,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/46/hadiths?limit=100&page=2",
+      "request_params": {
+        "limit": 100,
+        "page": 2
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:37:14.281164+00:00",
+      "reused_existing": false
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-47/hadiths-p1.json",
+      "sha256": "e7e92a4d8929e79aaedde5cfb69d4e294551877591e8f0be274e4f84482e262c",
+      "byte_size": 210344,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/47/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:37:14.732327+00:00",
+      "reused_existing": false
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-48/hadiths-p1.json",
+      "sha256": "3ef48f5e11834669153b8f2f1f2da4e4d1c8c87b941c04657f28411cb88c9844",
+      "byte_size": 282611,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/48/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:37:15.106188+00:00",
+      "reused_existing": false
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-48/hadiths-p2.json",
+      "sha256": "d193ec70a6f95b897c30a4f99fa7f8dba262435c85fedbebf8403f6220d1b77d",
+      "byte_size": 307791,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/48/hadiths?limit=100&page=2",
+      "request_params": {
+        "limit": 100,
+        "page": 2
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:37:15.459986+00:00",
+      "reused_existing": false
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-48/hadiths-p3.json",
+      "sha256": "f82ee90e107651a01046ee4636c7a1f0d60972f2bb613b0e68e1af156c1337b2",
+      "byte_size": 286741,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/48/hadiths?limit=100&page=3",
+      "request_params": {
+        "limit": 100,
+        "page": 3
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:37:15.836927+00:00",
+      "reused_existing": false
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-48/hadiths-p4.json",
+      "sha256": "7bd9d02eb3999f9adafa2216c165dd504eba5ae64dfe4820e9428fd0e2be5648",
+      "byte_size": 109884,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/48/hadiths?limit=100&page=4",
+      "request_params": {
+        "limit": 100,
+        "page": 4
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:37:16.135310+00:00",
+      "reused_existing": false
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-49/hadiths-p1.json",
+      "sha256": "9c73db144c8e9490ca3603ab272b9414845e3982ccaf03f0c501cb81f23c07e7",
+      "byte_size": 255404,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/49/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:37:16.584129+00:00",
+      "reused_existing": false
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-50/hadiths-p1.json",
+      "sha256": "4f29e7863d985c2775ac9e8abbea5e25b5f3fbf7d5b04639d324472cf68fa9bb",
+      "byte_size": 343235,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/50/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:37:17.084211+00:00",
+      "reused_existing": false
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-50/hadiths-p2.json",
+      "sha256": "464a78fff1028796cd224714e11a565b79b6641425a60922c4a92d6e8fe0eaed",
+      "byte_size": 46209,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/50/hadiths?limit=100&page=2",
+      "request_params": {
+        "limit": 100,
+        "page": 2
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:37:17.654844+00:00",
+      "reused_existing": false
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-51/hadiths-p1.json",
+      "sha256": "4213b7a6004682099159ad0483a1226ab666fbcb1b3552dc58dbc251d3b86c39",
+      "byte_size": 267880,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/51/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:37:21.278511+00:00",
+      "reused_existing": false
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-51/hadiths-p2.json",
+      "sha256": "382affee5c59565056bc631ed7ec28564dca36530f4a048150034b33437a5613",
+      "byte_size": 335182,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/51/hadiths?limit=100&page=2",
+      "request_params": {
+        "limit": 100,
+        "page": 2
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:37:21.652676+00:00",
+      "reused_existing": false
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/nasai/book-51/hadiths-p3.json",
+      "sha256": "55485b4572c4c77558fac3995d185e39979d32916c7e7eb48297ec4f49fead92",
+      "byte_size": 48440,
+      "endpoint": "https://api.sunnah.com/v1/collections/nasai/books/51/hadiths?limit=100&page=3",
+      "request_params": {
+        "limit": 100,
+        "page": 3
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:37:21.910806+00:00",
+      "reused_existing": false
+    }
+  ]
+}

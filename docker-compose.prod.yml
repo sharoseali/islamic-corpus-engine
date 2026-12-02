@@ -5,8 +5,8 @@
 #   scripts/release_restore.sh <bundle-dir>  # first time: data + models
 #
 # Only Caddy publishes ports. The API is reachable solely through Caddy at
-# /api/v1 (and from the frontend container); PostgreSQL is internal.
-# See docs/DEPLOYMENT.md.
+# /api/v1 (and from the frontend container); PostgreSQL and the language
+# model server (llm, for Ask Elaaj) are internal. See docs/DEPLOYMENT.md.
 
 name: elaaj
 
@@ -58,6 +58,8 @@ services:
       APP_ENV: ${APP_ENV:-production}
       HF_HOME: /app/corpus/cache/hf
       API_WORKERS: ${API_WORKERS:-1}
+      # Ask Elaaj talks to the model server over the compose network.
+      LLM_BASE_URL: ${LLM_BASE_URL:-http://llm:8080}
     # Must be able to write corpus/ on the host (manifests, Whisper cache).
     user: "${APP_UID:-1000}:${APP_GID:-1000}"
     volumes:
@@ -65,12 +67,48 @@ services:
     depends_on:
       db:
         condition: service_healthy
+      llm:
+        condition: service_started
     healthcheck:
       test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://127.0.0.1:8400/api/v1/health', timeout=5)"]
       interval: 15s
       timeout: 8s
       retries: 10
       start_period: 30s
+
+  # Open-source language model for Ask Elaaj (llama.cpp server, CPU).
+  # The GGUF file ships in the release bundle under corpus/cache/models/llm;
+  # nothing is downloaded. One slot: questions are answered one at a time.
+  llm:
+    image: ghcr.io/ggml-org/llama.cpp:server
+    restart: unless-stopped
+    command:
+      - -m
+      - /models/${LLM_FILE:-Qwen3-4B-Instruct-2507-Q4_K_M.gguf}
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8080"
+      - -c
+      - "${LLM_CONTEXT:-6144}"
+      - -t
+      - "${LLM_THREADS:-3}"
+      - -tb
+      - "${LLM_THREADS:-3}"
+      - -np
+      - "1"
+      - --cache-reuse
+      - "256"
+      - --jinja
+      - --no-warmup
+    volumes:
+      - ./corpus/cache/models/llm:/models:ro
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://127.0.0.1:8080/health >/dev/null 2>&1 || curl -sf http://127.0.0.1:8080/health >/dev/null"]
+      interval: 30s
+      timeout: 5s
+      retries: 10
+      start_period: 60s
 
   web:
     build:

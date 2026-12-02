@@ -135,6 +135,7 @@ class HadithMirrorImporter(BaseImporter):
             book = HadithBook(
                 collection_id=collection.id,
                 number=number,
+                source_number=str(number),
                 name=names_by_lang["en"].get(str(number)) or None,
                 name_arabic=names_by_lang["ar"].get(str(number)) or None,
                 name_urdu=names_by_lang["ur"].get(str(number)) or None,

@@ -44,8 +44,15 @@ The authentic corpus and the platform to read and search it are in place.
 - **Quranic morphology**: every one of the 77,432 words of the Quran with its
   root, lemma and stem (the Quranic Arabic Corpus, via QUL), aligned word by
   word to our text, plus 2,098 ayah themes in English.
-- **Sahih al-Bukhari** and **Sahih Muslim**, complete, in Arabic (with full
-  chains of narration), Urdu, and English, organized by book (kitab).
+- **The six canonical hadith collections (Sihah Sittah)**: Sahih al-Bukhari,
+  Sahih Muslim, Sunan an-Nasa'i, Sunan Abi Dawud, Jami at-Tirmidhi and Sunan
+  Ibn Majah, from the official sunnah.com API: Arabic with full chains of
+  narration, English, the grading of every hadith as published (Al-Albani,
+  Darussalam, or the Sahih status of the two Sahih collections), books
+  (kutub) and chapter headings (abwab). Urdu translations come from a pinned
+  public mirror and are attached to a hadith only after its Arabic text was
+  matched against the official Arabic; every text records which source it
+  came from and how it was matched.
 - **Tafsir Ibn Kathir**, complete for all 6,236 ayat, in Arabic, Urdu, and
   English, from the Quranic Universal Library (QUL).
 
@@ -63,7 +70,15 @@ The authentic corpus and the platform to read and search it are in place.
   matching words marked). The models are open source and run locally;
   nothing a model produces is ever shown as content: models only choose and
   order passages that exist verbatim in the corpus.
-- A read-only JSON API (FastAPI) serving the corpus and search.
+- **Ask Elaaj**: a question in Urdu, English or Arabic is answered from the
+  corpus alone. The passages that answer it are retrieved across all three
+  languages, reranked, and shown verbatim with reference and grading; an
+  open-source language model running on the server's CPU (llama.cpp) then
+  writes a short summary in which every sentence cites one of those
+  passages. Sentences without a valid citation, or with a quotation that is
+  not found word for word in the cited passage, are dropped before display;
+  when nothing in the corpus answers, Elaaj says so instead of answering.
+- A JSON API (FastAPI) serving the corpus, search and Ask.
 - A multilingual reading interface (Next.js) in English, Urdu, Arabic, and
   Turkish, with right-to-left support, light and dark themes tuned for long
   reading sessions, and scholarly typography.
@@ -123,18 +138,16 @@ database and models shipped as a release bundle:
 The corpus foundation is deliberately conservative and correct first. From
 here the plan is to widen the sources and then deepen the analysis.
 
-1. **Complete the six canonical collections (Sihah Sittah).** Add Sunan Abi
-   Dawud, Jami at-Tirmidhi, Sunan an-Nasa'i, and Sunan Ibn Majah, with their
-   gradings, once official access (sunnah.com) is available. The database and
-   interface are already designed to receive them.
+1. **Keep the six collections current.** A monthly refresh against the
+   sunnah.com API that reports differences instead of overwriting (as
+   sunnah.com asks), and a review of the few records the API cannot serve.
 2. **Add further authenticated works** from recognized scholars, including
    additional tafsir and hadith collections, each held to the same provenance
    and fidelity rules.
-3. **Deepen the content analysis.** With a broad, trustworthy corpus in place,
-   build the tools that help scholars locate the duas, sunan, and remedies
-   taught for a given problem, linking each recommendation back to its exact
-   authentic source and grading. This is where the platform's healing purpose
-   is realized, on a base that can be trusted.
+3. **Deepen Ask Elaaj.** Grow the evaluation set with scholars' questions,
+   add topic pages (illness, anxiety, debt, grief) built from the same
+   verified retrieval, and measure every change against the evaluation
+   before it ships.
 
 ## Sources and attribution
 
@@ -142,9 +155,14 @@ here the plan is to widen the sources and then deepen the analysis.
 - Tafsir Ibn Kathir (complete, three languages), the word-by-word
   morphology (Quranic Arabic Corpus) and the ayah themes: Quranic Universal
   Library (QUL) by Tarteel AI.
-- Sahih al-Bukhari and Sahih Muslim: interim mirror pending official
-  sunnah.com access, stored with provenance and slated for verification
-  against the official source.
+- Hadith texts, English translations, gradings, books and chapter headings
+  of the six collections: sunnah.com (api.sunnah.com), used with attribution
+  and cached in our database as sunnah.com recommends; the API key never
+  leaves the import machine.
+- Urdu hadith translations: fawazahmed0/hadith-api (pinned commit), attached
+  only where the Arabic matches the official text.
+- Ask Elaaj runs the open-source Qwen3 instruct model through llama.cpp on
+  the server's CPU; the model writes only summaries, never source text.
 
 All texts are presented with attribution and are stored unmodified. This
 project is strictly non-commercial.

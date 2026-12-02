@@ -13,7 +13,7 @@ ROOT=$(cd "$(dirname "$0")/.." && pwd)
 cd "$ROOT"
 OUT=${1:-release/$(date +%Y%m%d-%H%M)}
 DB_CONTAINER=${DB_CONTAINER:-ikc_postgres}
-MODELS=${MODELS:-"e5-large-fp32 bge-reranker-v2-m3-fp32 bge-reranker-v2-m3-int8 bge-reranker-v2-m3-fp16"}
+MODELS=${MODELS:-"e5-large-fp32 bge-reranker-v2-m3-fp32 bge-reranker-v2-m3-int8 bge-reranker-v2-m3-fp16 llm"}
 HF_HUB=${HF_HUB:-$HOME/.cache/huggingface/hub}
 
 # Database name and user from .env (never the password: pg_dump runs inside

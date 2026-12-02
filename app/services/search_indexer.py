@@ -18,13 +18,14 @@ from datetime import datetime, timezone
 from sqlalchemy import select, text
 from sqlalchemy.orm import Session
 
-from app.models.hadith import Hadith, HadithCollection, HadithText
+from app.models.hadith import Hadith, HadithBook, HadithChapter, HadithCollection, HadithText
 from app.models.quran import TranslationResource, Verse, VerseTranslation
 from app.models.search import SearchDocument, SearchIndexState
 from app.models.tafsir import TafsirEdition, TafsirEntry
 from app.services.text_normalize import normalize, search_tokens, ts_config
+from app.utils.hadith_numbers import display_number
 
-INDEXER_VERSION = "1.4.0"  # 1.2: in-place upsert (stable ids), Turkish; 1.3: vocabulary; 1.4: Uthmani spelling rules
+INDEXER_VERSION = "1.5.0"  # 1.2: in-place upsert (stable ids), Turkish; 1.3: vocabulary; 1.4: Uthmani spelling rules; 1.5: hadith chapter headings + gradings in ref
 BATCH = 2000
 
 
@@ -184,29 +185,53 @@ class SearchIndexer:
             }
 
     def _hadith_texts(self):
+        """One document per hadith text. The chapter heading (bab) of the
+        hadith is indexed with it at the highest weight, because headings
+        name the topic ("what to say in distress") in words the text itself
+        often lacks. The heading is never part of the displayed text; it
+        travels in `ref` together with the gradings and the book, so a
+        result can show them without another query."""
         rows = self.session.execute(
             select(
                 HadithText.id,
                 HadithText.language_code,
                 HadithText.text,
                 Hadith.hadith_number,
+                Hadith.grades,
                 HadithCollection.key,
                 HadithCollection.name,
+                HadithBook.number,
+                HadithChapter.title,
+                HadithChapter.title_arabic,
             )
             .join(Hadith, Hadith.id == HadithText.hadith_id)
             .join(HadithCollection, HadithCollection.id == Hadith.collection_id)
+            .outerjoin(HadithBook, HadithBook.id == Hadith.book_id)
+            .outerjoin(HadithChapter, HadithChapter.id == Hadith.chapter_id)
         )
-        for row_id, lang, body, number, coll_key, coll_name in rows:
+        for row_id, lang, body, number, grades, coll_key, coll_name, book_no, title_en, title_ar in rows:
+            shown = display_number(number)
+            # Heading in the text's own language; Urdu readers type Arabic
+            # terms, so the Arabic heading serves Urdu texts.
+            heading = title_en if lang in ("en", "tr") else title_ar
+            ref = {"collection": coll_key, "hadith_number": number}
+            if book_no is not None:
+                ref["book_number"] = book_no
+            if title_en or title_ar:
+                ref["chapter"] = {"title": title_en, "title_arabic": title_ar}
+            if grades:
+                ref["grades"] = grades
             yield {
                 "doc_type": "hadith_text",
                 "language_code": lang,
                 "collection_key": coll_key,
                 "source_row_id": row_id,
-                "citation": f"{coll_name} {number}",
-                "ref": json.dumps({"collection": coll_key, "hadith_number": number}),
+                "citation": f"{coll_name} {shown}",
+                "ref": json.dumps(ref, ensure_ascii=False),
                 "text_display": body,
                 "text_normalized": normalize(body, lang),
                 "tokens": search_tokens(body, lang),
+                "heading_tokens": search_tokens(heading, lang) if heading else "",
                 "ts_config": ts_config(lang),
             }
 
@@ -249,12 +274,14 @@ class SearchIndexer:
                  citation, ref, text_display, text_normalized, tsv)
             VALUES (:doc_type, :language_code, :collection_key, :source_row_id,
                     :citation, CAST(:ref AS jsonb), :text_display, :text_normalized,
-                    to_tsvector(CAST(:ts_config AS regconfig), :tokens))
+                    setweight(to_tsvector(CAST(:ts_config AS regconfig), :heading_tokens), 'A')
+                    || setweight(to_tsvector(CAST(:ts_config AS regconfig), :tokens), 'B'))
             """
         )
         batch: list[dict] = []
         n = 0
         for row in rows:
+            row.setdefault("heading_tokens", "")
             batch.append(row)
             if len(batch) >= BATCH:
                 self.session.execute(stmt, batch)

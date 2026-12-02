@@ -39,7 +39,7 @@ export default async function BooksPage({
           .map((b) => (
             <Link
               key={b.id}
-              href={`/${locale}/hadith/${collection}/${b.number}`}
+              href={`/${locale}/hadith/${collection}/${encodeURIComponent(b.source_number)}`}
               className="card"
               style={{
                 padding: "14px 18px",
@@ -62,7 +62,7 @@ export default async function BooksPage({
                   fontSize: 14,
                 }}
               >
-                {b.number}
+                {b.source_number === "0" ? "" : b.source_number}
               </span>
               <span
                 className={isArabicScript ? "font-arabic" : ""}

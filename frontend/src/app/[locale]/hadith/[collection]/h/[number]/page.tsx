@@ -40,17 +40,17 @@ export default async function HadithPermalink({
         </Link>
         {hadith.book_number != null && (
           <Link
-            href={`/${locale}/hadith/${collection}/${hadith.book_number}`}
+            href={`/${locale}/hadith/${collection}/${encodeURIComponent(hadith.book_source_number ?? String(hadith.book_number))}`}
             style={{ color: "var(--text-muted)", fontSize: 14 }}
           >
-            {dict.hadith.book} {hadith.book_number}
+            {dict.hadith.book} {hadith.book_source_number ?? hadith.book_number}
           </Link>
         )}
       </div>
 
       <div style={{ margin: "16px 0 22px" }}>
         <h1 style={{ fontSize: 26, fontWeight: 700, margin: 0 }}>
-          {collName} - {dict.hadith.number} {hadith.hadith_number}
+          {collName} · {dict.hadith.number} {hadith.hadith_number}
         </h1>
       </div>
 

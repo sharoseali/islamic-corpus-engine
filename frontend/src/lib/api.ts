@@ -73,9 +73,9 @@ export const api = {
 
   listCollections: () => get<HadithCollection[]>("/hadith/collections"),
   listBooks: (key: string) => get<HadithBook[]>(`/hadith/collections/${key}/books`),
-  listHadiths: (key: string, book: number, langs: string) =>
+  listHadiths: (key: string, book: string | number, langs: string) =>
     get<HadithListItem[]>(
-      `/hadith/collections/${key}/books/${book}/hadiths?langs=${langs}`,
+      `/hadith/collections/${key}/books/${encodeURIComponent(String(book))}/hadiths?langs=${langs}`,
     ),
   getHadith: (key: string, number: string, langs: string) =>
     get<HadithDetail>(

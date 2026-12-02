@@ -15,6 +15,7 @@ export function Header() {
 
   const nav = [
     { href: `/${locale}`, label: dict.nav.home, exact: true },
+    { href: `/${locale}/ask`, label: dict.nav.ask },
     { href: `/${locale}/quran`, label: dict.nav.quran },
     { href: `/${locale}/hadith`, label: dict.nav.hadith },
     { href: `/${locale}/tafsir`, label: dict.nav.tafsir },
