@@ -88,6 +88,10 @@ export type HadithListItem = {
 export type HadithDetail = HadithListItem & {
   collection_key: string;
   collection_name: string;
+  position?: number | null;
+  total?: number | null;
+  prev_number?: string | null;
+  next_number?: string | null;
 };
 
 export type SearchHit = {

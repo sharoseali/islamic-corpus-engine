@@ -55,3 +55,8 @@ class HadithListItemOut(BaseModel):
 class HadithDetailOut(HadithListItemOut):
     collection_key: str
     collection_name: str
+    # Reading order inside the collection, for previous/next navigation.
+    position: int | None = None
+    total: int | None = None
+    prev_number: str | None = None
+    next_number: str | None = None

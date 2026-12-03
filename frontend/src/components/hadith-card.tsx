@@ -113,7 +113,7 @@ export function HadithCard({
             <p
               dir={rtl ? "rtl" : "ltr"}
               lang={t.language_code}
-              className={t.language_code === "ar" ? "font-arabic" : t.language_code === "ur" ? "font-urdu" : ""}
+              className={`hadith-text ${t.language_code === "ar" ? "font-arabic" : t.language_code === "ur" ? "font-urdu" : ""}`}
               style={{
                 margin: 0,
                 whiteSpace: "pre-line",
