@@ -1,12 +1,4 @@
 import type { Metadata } from "next";
-import {
-  Inter,
-  Amiri,
-  Noto_Nastaliq_Urdu,
-  Noto_Naskh_Arabic,
-  Scheherazade_New,
-  EB_Garamond,
-} from "next/font/google";
 import localFont from "next/font/local";
 import { notFound } from "next/navigation";
 import "../globals.css";
@@ -17,7 +9,55 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { InlineScript } from "@/components/inline-script";
 
-const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
+// All typefaces are bundled in ../fonts (see its README): no request to
+// Google at build time, so CI and Docker builds never depend on it.
+const inter = localFont({
+  src: "../fonts/inter-latin-100-900-normal.woff2",
+  weight: "100 900",
+  variable: "--font-inter",
+  display: "swap",
+});
+// Scholarly display serif (Garamond) for Latin headings, like an academic press.
+const garamond = localFont({
+  src: [
+    { path: "../fonts/eb-garamond-latin-400-800-normal.woff2", weight: "400 800", style: "normal" },
+    { path: "../fonts/eb-garamond-latin-400-800-italic.woff2", weight: "400 800", style: "italic" },
+  ],
+  variable: "--font-serif",
+  display: "swap",
+});
+const amiri = localFont({
+  src: [
+    { path: "../fonts/amiri-arabic-400-normal.woff2", weight: "400", style: "normal" },
+    { path: "../fonts/amiri-arabic-700-normal.woff2", weight: "700", style: "normal" },
+  ],
+  variable: "--font-amiri",
+  display: "swap",
+});
+const nastaliq = localFont({
+  src: "../fonts/noto-nastaliq-urdu-arabic-400-700-normal.woff2",
+  weight: "400 700",
+  variable: "--font-nastaliq",
+  display: "swap",
+});
+// Clean, highly readable Naskh for Arabic UI chrome fallback.
+const naskh = localFont({
+  src: "../fonts/noto-naskh-arabic-arabic-400-700-normal.woff2",
+  weight: "400 700",
+  variable: "--font-naskh",
+  display: "swap",
+});
+// Amiri-style classical Naskh with full Urdu coverage, for Urdu text.
+const scheherazade = localFont({
+  src: [
+    { path: "../fonts/scheherazade-new-arabic-400-normal.woff2", weight: "400", style: "normal" },
+    { path: "../fonts/scheherazade-new-arabic-500-normal.woff2", weight: "500", style: "normal" },
+    { path: "../fonts/scheherazade-new-arabic-600-normal.woff2", weight: "600", style: "normal" },
+    { path: "../fonts/scheherazade-new-arabic-700-normal.woff2", weight: "700", style: "normal" },
+  ],
+  variable: "--font-scheherazade",
+  display: "swap",
+});
 // Arabic honorific ligatures (ﷺ, ﷻ, ﷽ and the rest of U+FDF0-FDFF) that
 // appear inside English translations. Inter has no such glyphs and the
 // browser's own fallback is not reliable (its substitute for Arial draws a
@@ -29,35 +69,6 @@ const honorifics = localFont({
   display: "swap",
   adjustFontFallback: false,
   declarations: [{ prop: "unicode-range", value: "U+FDF0-FDFF" }],
-});
-// Scholarly display serif (Garamond) for Latin headings, like an academic press.
-const garamond = EB_Garamond({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  style: ["normal", "italic"],
-  variable: "--font-serif",
-});
-const amiri = Amiri({
-  subsets: ["arabic"],
-  weight: ["400", "700"],
-  variable: "--font-amiri",
-});
-const nastaliq = Noto_Nastaliq_Urdu({
-  subsets: ["arabic"],
-  weight: ["400", "500", "700"],
-  variable: "--font-nastaliq",
-});
-// Clean, highly readable Naskh for Arabic UI chrome fallback.
-const naskh = Noto_Naskh_Arabic({
-  subsets: ["arabic"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-naskh",
-});
-// Amiri-style classical Naskh with full Urdu coverage, for Urdu text.
-const scheherazade = Scheherazade_New({
-  subsets: ["arabic"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-scheherazade",
 });
 
 export const metadata: Metadata = {
