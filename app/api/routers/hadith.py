@@ -147,6 +147,18 @@ def get_hadith(
             text(":wanted = ANY(string_to_array(replace(hadith_number, ' ', ''), ','))").bindparams(wanted=wanted),
         ).order_by(Hadith.position)
     )
+    if hadith is None and wanted.isdigit():
+        # Sahih Muslim numbers its variants "2209 a", "2209 b"; a bare
+        # "2209" (as on sunnah.com) resolves to the first variant.
+        hadith = db.scalar(
+            select(Hadith).where(
+                Hadith.collection_id == collection.id,
+                text(
+                    ":wanted = ANY(string_to_array("
+                    "regexp_replace(replace(hadith_number, ' ', ''), '([0-9])[a-z](,|$)', '\\1\\2', 'g'), ','))"
+                ).bindparams(wanted=wanted),
+            ).order_by(Hadith.position)
+        )
     if hadith is None:
         raise HTTPException(404, "Hadith not found")
     book = db.get(HadithBook, hadith.book_id) if hadith.book_id else None

@@ -7,6 +7,7 @@ import {
   Scheherazade_New,
   EB_Garamond,
 } from "next/font/google";
+import localFont from "next/font/local";
 import { notFound } from "next/navigation";
 import "../globals.css";
 import { DEFAULT_LOCALE, LOCALES, dir, isLocale } from "@/i18n/config";
@@ -17,6 +18,18 @@ import { Footer } from "@/components/footer";
 import { InlineScript } from "@/components/inline-script";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
+// Arabic honorific ligatures (ﷺ, ﷻ, ﷽ and the rest of U+FDF0-FDFF) that
+// appear inside English translations. Inter has no such glyphs and the
+// browser's own fallback is not reliable (its substitute for Arial draws a
+// box), so this 6 KB subset of Amiri, restricted to that range, sits first
+// in the Latin font stacks and is used for exactly these characters.
+const honorifics = localFont({
+  src: "../fonts/amiri-honorifics.woff2",
+  variable: "--font-honorifics",
+  display: "swap",
+  adjustFontFallback: false,
+  declarations: [{ prop: "unicode-range", value: "U+FDF0-FDFF" }],
+});
 // Scholarly display serif (Garamond) for Latin headings, like an academic press.
 const garamond = EB_Garamond({
   subsets: ["latin"],
@@ -81,7 +94,7 @@ export default async function LocaleLayout({
       dir={dir(locale)}
       data-scroll-behavior="smooth"
       suppressHydrationWarning
-      className={`${inter.variable} ${garamond.variable} ${amiri.variable} ${nastaliq.variable} ${naskh.variable} ${scheherazade.variable}`}
+      className={`${honorifics.variable} ${inter.variable} ${garamond.variable} ${amiri.variable} ${nastaliq.variable} ${naskh.variable} ${scheherazade.variable}`}
     >
       <head>
         <InlineScript html={THEME_INIT} />
