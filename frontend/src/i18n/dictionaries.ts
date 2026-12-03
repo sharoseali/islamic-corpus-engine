@@ -5,10 +5,46 @@ export type Dictionary = {
   tagline: string;
   nav: {
     home: string;
+    ask: string;
     quran: string;
     hadith: string;
     tafsir: string;
     search: string;
+  };
+  ask: {
+    title: string;
+    subtitle: string;
+    placeholder: string;
+    button: string;
+    mode_ask: string;
+    mode_search: string;
+    examples_title: string;
+    examples: string[];
+    retrieving: string;
+    composing: string;
+    queued: string;
+    evidence_title: string;
+    summary_title: string;
+    not_found_title: string;
+    not_found_body: string;
+    model_none_body: string;
+    evidence_only_note: string;
+    summary_withheld: string;
+    summary_note: string;
+    cited: string;
+    feedback_q: string;
+    feedback_yes: string;
+    feedback_no: string;
+    feedback_thanks: string;
+    open_search: string;
+    show_arabic: string;
+    hide_arabic: string;
+    open_ayah: string;
+    open_hadith: string;
+    read_tafsir: string;
+    disclaimer: string;
+    error: string;
+    ask_again: string;
   };
   search: {
     placeholder: string;
@@ -51,6 +87,12 @@ export type Dictionary = {
     isnad_note: string;
     sahih: string;
     sahih_note: string;
+    graded_by: string;
+    grade_unavailable: string;
+    chapter: string;
+    view_on_sunnah: string;
+    urdu_source_note: string;
+    official_source_note: string;
   };
   tafsir: {
     title: string;
@@ -148,7 +190,48 @@ export type Dictionary = {
 const en: Dictionary = {
   app_name: "Elaaj bi Dua",
   tagline: "An authenticated corpus of Quran, Hadith & Tafsir",
-  nav: { home: "Home", quran: "Quran", hadith: "Hadith", tafsir: "Tafsir", search: "Search" },
+  nav: { home: "Home", ask: "Ask", quran: "Quran", hadith: "Hadith", tafsir: "Tafsir", search: "Search" },
+  ask: {
+    title: "Ask Elaaj",
+    subtitle: "Ask in your own words. The answer is built only from the Quran, the six hadith collections and Tafsir Ibn Kathir held here, and every line of it points to the passage it rests on.",
+    placeholder: "Ask a question, for example: which dua is taught for times of distress?",
+    button: "Ask",
+    mode_ask: "Ask a question",
+    mode_search: "Search the texts",
+    examples_title: "Try asking",
+    examples: [
+      "Which dua did the Prophet ﷺ teach for anxiety and grief?",
+      "What does the Quran say about patience in hardship?",
+      "Is there a sunnah remedy for fever?",
+      "What should I say before sleeping?",
+      "How does the Quran describe the heart finding rest?",
+    ],
+    retrieving: "Looking through the corpus…",
+    composing: "Writing the answer from the passages…",
+    queued: "Another question is being answered; yours is next.",
+    evidence_title: "From the sources",
+    summary_title: "In short",
+    not_found_title: "Not found in our corpus",
+    not_found_body: "No passage in the texts held here answers this question, and Elaaj does not answer from anything else. Try other words, or search the texts directly.",
+    model_none_body: "The passages found touch on the subject but do not answer the question directly. They are shown so you can judge for yourself.",
+    evidence_only_note: "The written summary is unavailable at the moment; the passages found are shown.",
+    summary_withheld: "The model's summary did not pass the line-by-line check against the passages and was withheld. The passages themselves are shown.",
+    summary_note: "Written by an open-source language model from the passages shown, then checked line by line against them. The passages are the authority, not the summary.",
+    cited: "cited",
+    feedback_q: "Was this helpful?",
+    feedback_yes: "Yes",
+    feedback_no: "No",
+    feedback_thanks: "Thank you, this helps us improve.",
+    open_search: "Search the texts instead",
+    show_arabic: "Show Arabic",
+    hide_arabic: "Hide Arabic",
+    open_ayah: "Open in the Quran reader",
+    open_hadith: "Open hadith",
+    read_tafsir: "Read the tafsir",
+    disclaimer: "Elaaj is a reference tool, not a mufti or a physician. For rulings and for medical care, consult a qualified scholar or doctor.",
+    error: "The answer could not be completed. The passages found are shown.",
+    ask_again: "Ask another question",
+  },
   search: {
     placeholder: "Search the Quran, Hadith, and Tafsir…",
     button: "Search",
@@ -190,6 +273,12 @@ const en: Dictionary = {
     isnad_note: "Full chain of narration preserved as transmitted.",
     sahih: "Ṣaḥīḥ · authentic",
     sahih_note: "Graded authentic - from the two Ṣaḥīḥ collections.",
+    graded_by: "graded by",
+    grade_unavailable: "No grading given by the source",
+    chapter: "Chapter",
+    view_on_sunnah: "View on sunnah.com",
+    urdu_source_note: "Urdu translation from the interim mirror, matched to the official Arabic text.",
+    official_source_note: "Arabic text, translation and grading from sunnah.com.",
   },
   tafsir: {
     title: "Tafsir Ibn Kathir",
@@ -271,18 +360,18 @@ const en: Dictionary = {
   },
   home: {
     hero_title: "Guidance, rooted in authentic sources.",
-    hero_sub: "Elaaj bi Dua is built to help you find the duas, remedies, and guidance the Quran and Sunnah teach. It rests on a fully authenticated corpus of the Quran, Sahih al-Bukhari and Muslim, and Tafsir Ibn Kathir, preserved exactly as transmitted.",
+    hero_sub: "Elaaj bi Dua is built to help you find the duas, remedies, and guidance the Quran and Sunnah teach. It rests on a fully authenticated corpus of the Quran, the six canonical hadith collections with their gradings, and Tafsir Ibn Kathir, preserved exactly as transmitted.",
     card_quran: "The Noble Quran",
     card_quran_desc: "All 114 surahs with translations and aligned tafsir.",
-    card_hadith: "Sahih al-Bukhari & Muslim",
-    card_hadith_desc: "Both complete, with the full chain of narration for each hadith.",
+    card_hadith: "The Six Hadith Collections",
+    card_hadith_desc: "Bukhari, Muslim, Nasa'i, Abu Dawud, Tirmidhi and Ibn Majah, each hadith with its chain and grading.",
     card_tafsir: "Tafsir Ibn Kathir",
     card_tafsir_desc: "Classical commentary on every verse, in Arabic, Urdu and English.",
     authenticity_title: "Authenticated at every step",
     authenticity_desc: "Every verse, hadith, and commentary is preserved byte-for-byte from its source and checksummed - nothing altered.",
     ticker: [
       "The complete Quran, all 6,236 verses",
-      "Sahih al-Bukhari and Sahih Muslim",
+      "The six canonical hadith collections, graded",
       "Tafsir Ibn Kathir in Arabic, Urdu and English",
       "Every text preserved faithfully to its source",
       "Search the corpus across three languages",
@@ -293,7 +382,48 @@ const en: Dictionary = {
 const ur: Dictionary = {
   app_name: "علاج بالدعاء",
   tagline: "قرآن، حدیث اور تفسیر کا مستند ذخیرہ",
-  nav: { home: "ہوم", quran: "قرآن", hadith: "حدیث", tafsir: "تفسیر", search: "تلاش" },
+  nav: { home: "ہوم", ask: "سوال", quran: "قرآن", hadith: "حدیث", tafsir: "تفسیر", search: "تلاش" },
+  ask: {
+    title: "علاج سے پوچھیں",
+    subtitle: "اپنے لفظوں میں سوال کریں۔ جواب صرف قرآن، صحاحِ ستہ اور تفسیرِ ابنِ کثیر کے اُس ذخیرے سے بنتا ہے جو یہاں محفوظ ہے، اور اس کی ہر سطر اُس عبارت کی طرف اشارہ کرتی ہے جس پر وہ قائم ہے۔",
+    placeholder: "سوال لکھیں، مثلاً: پریشانی اور غم کے وقت کون سی دعا سکھائی گئی ہے؟",
+    button: "پوچھیں",
+    mode_ask: "سوال پوچھیں",
+    mode_search: "متن میں تلاش",
+    examples_title: "یہ پوچھ کر دیکھیں",
+    examples: [
+      "پریشانی اور غم کے لیے نبی ﷺ نے کون سی دعا سکھائی؟",
+      "مصیبت میں صبر کے بارے میں قرآن کیا کہتا ہے؟",
+      "بخار کا کوئی سنت علاج ہے؟",
+      "سونے سے پہلے کیا پڑھنا چاہیے؟",
+      "قرآن دل کے سکون کو کیسے بیان کرتا ہے؟",
+    ],
+    retrieving: "ذخیرے میں تلاش جاری ہے…",
+    composing: "عبارتوں سے جواب لکھا جا رہا ہے…",
+    queued: "ایک اور سوال کا جواب دیا جا رہا ہے؛ آپ کا سوال اگلا ہے۔",
+    evidence_title: "مآخذ سے",
+    summary_title: "خلاصہ",
+    not_found_title: "ہمارے ذخیرے میں نہیں ملا",
+    not_found_body: "یہاں محفوظ متون میں کوئی عبارت اس سوال کا جواب نہیں دیتی، اور علاج کسی اور چیز سے جواب نہیں دیتا۔ دوسرے الفاظ آزمائیں یا براہِ راست متن میں تلاش کریں۔",
+    model_none_body: "ملنے والی عبارتیں موضوع سے متعلق ہیں مگر سوال کا براہِ راست جواب نہیں دیتیں۔ انھیں دکھایا گیا ہے تاکہ آپ خود اندازہ کر سکیں۔",
+    evidence_only_note: "تحریری خلاصہ اس وقت دستیاب نہیں؛ ملنے والی عبارتیں دکھائی گئی ہیں۔",
+    summary_withheld: "ماڈل کا خلاصہ عبارتوں سے سطر بہ سطر جانچ میں پورا نہ اترا، اس لیے روک لیا گیا۔ عبارتیں خود دکھائی گئی ہیں۔",
+    summary_note: "یہ خلاصہ ایک اوپن سورس لینگویج ماڈل نے دکھائی گئی عبارتوں سے لکھا اور پھر سطر بہ سطر انھی سے جانچا گیا۔ سند عبارتیں ہیں، خلاصہ نہیں۔",
+    cited: "حوالہ دیا گیا",
+    feedback_q: "کیا یہ مفید رہا؟",
+    feedback_yes: "جی ہاں",
+    feedback_no: "نہیں",
+    feedback_thanks: "شکریہ، اس سے ہمیں بہتری میں مدد ملتی ہے۔",
+    open_search: "اس کے بجائے متن میں تلاش کریں",
+    show_arabic: "عربی دکھائیں",
+    hide_arabic: "عربی چھپائیں",
+    open_ayah: "قرآن ریڈر میں کھولیں",
+    open_hadith: "حدیث کھولیں",
+    read_tafsir: "تفسیر پڑھیں",
+    disclaimer: "علاج ایک حوالہ جاتی آلہ ہے، مفتی یا طبیب نہیں۔ فتوے اور علاج کے لیے مستند عالم یا ڈاکٹر سے رجوع کریں۔",
+    error: "جواب مکمل نہ ہو سکا۔ ملنے والی عبارتیں دکھائی گئی ہیں۔",
+    ask_again: "ایک اور سوال پوچھیں",
+  },
   search: {
     placeholder: "قرآن، حدیث اور تفسیر میں تلاش کریں…",
     button: "تلاش کریں",
@@ -335,6 +465,12 @@ const ur: Dictionary = {
     isnad_note: "سند بعینہٖ اسی طرح محفوظ ہے جس طرح منتقل ہوئی۔",
     sahih: "صحیح",
     sahih_note: "صحیحین سے ماخوذ، درجہ: صحیح۔",
+    graded_by: "حکم",
+    grade_unavailable: "ماخذ نے درجہ نہیں دیا",
+    chapter: "باب",
+    view_on_sunnah: "sunnah.com پر دیکھیں",
+    urdu_source_note: "اردو ترجمہ عبوری ماخذ سے، سرکاری عربی متن سے مطابقت کے بعد شامل کیا گیا۔",
+    official_source_note: "عربی متن، ترجمہ اور درجہ sunnah.com سے۔",
   },
   tafsir: {
     title: "تفسیرِ ابنِ کثیر",
@@ -416,18 +552,18 @@ const ur: Dictionary = {
   },
   home: {
     hero_title: "رہنمائی، مستند مآخذ سے۔",
-    hero_sub: "علاج بالدعاء اس لیے بنایا گیا ہے کہ آپ قرآن و سنت کی سکھائی ہوئی دعائیں، علاج اور رہنمائی تلاش کر سکیں۔ اس کی بنیاد قرآن، صحیح بخاری و مسلم اور تفسیرِ ابنِ کثیر کے مکمل مستند ذخیرے پر ہے، جو بعینہٖ اسی طرح محفوظ ہے جس طرح منتقل ہوا۔",
+    hero_sub: "علاج بالدعاء اس لیے بنایا گیا ہے کہ آپ قرآن و سنت کی سکھائی ہوئی دعائیں، علاج اور رہنمائی تلاش کر سکیں۔ اس کی بنیاد قرآن، صحاحِ ستہ (چھ مستند کتبِ حدیث) مع درجات اور تفسیرِ ابنِ کثیر کے مکمل مستند ذخیرے پر ہے، جو بعینہٖ اسی طرح محفوظ ہے جس طرح منتقل ہوا۔",
     card_quran: "قرآنِ مجید",
     card_quran_desc: "تمام ۱۱۴ سورتیں، ترجمے اور تفسیر کے ساتھ۔",
-    card_hadith: "صحیح بخاری و مسلم",
-    card_hadith_desc: "دونوں مکمل، ہر حدیث کی مکمل سند کے ساتھ۔",
+    card_hadith: "صحاحِ ستہ",
+    card_hadith_desc: "بخاری، مسلم، نسائی، ابو داود، ترمذی اور ابن ماجہ، ہر حدیث اپنی سند اور درجے کے ساتھ۔",
     card_tafsir: "تفسیرِ ابنِ کثیر",
     card_tafsir_desc: "ہر آیت کی کلاسیکی تفسیر، عربی، اردو اور انگریزی میں۔",
     authenticity_title: "ہر مرحلے پر مستند",
     authenticity_desc: "ہر آیت، حدیث اور تفسیر اپنے ماخذ سے حرف بہ حرف محفوظ اور تصدیق شدہ ہے؛ کسی چیز میں کوئی تبدیلی نہیں کی گئی۔",
     ticker: [
       "مکمل قرآن، تمام ۶۲۳۶ آیات",
-      "صحیح بخاری اور صحیح مسلم",
+      "صحاحِ ستہ، ہر حدیث کے درجے کے ساتھ",
       "تفسیرِ ابنِ کثیر عربی، اردو اور انگریزی میں",
       "ہر متن اپنے ماخذ سے بعینہٖ محفوظ",
       "تین زبانوں میں پورے ذخیرے میں تلاش",
@@ -438,7 +574,48 @@ const ur: Dictionary = {
 const ar: Dictionary = {
   app_name: "علاج بالدعاء",
   tagline: "مجموعة موثّقة من القرآن والحديث والتفسير",
-  nav: { home: "الرئيسية", quran: "القرآن", hadith: "الحديث", tafsir: "التفسير", search: "بحث" },
+  nav: { home: "الرئيسية", ask: "اسأل", quran: "القرآن", hadith: "الحديث", tafsir: "التفسير", search: "بحث" },
+  ask: {
+    title: "اسأل علاج",
+    subtitle: "اسأل بكلماتك. يُبنى الجواب فقط من القرآن والكتب الستة وتفسير ابن كثير المحفوظة هنا، وكل سطر فيه يشير إلى النص الذي يقوم عليه.",
+    placeholder: "اكتب سؤالك، مثلًا: ما الدعاء الذي يُقال عند الهم والحزن؟",
+    button: "اسأل",
+    mode_ask: "اسأل سؤالًا",
+    mode_search: "ابحث في النصوص",
+    examples_title: "جرّب أن تسأل",
+    examples: [
+      "ما الدعاء الذي علّمه النبي ﷺ عند الهم والحزن؟",
+      "ماذا يقول القرآن عن الصبر عند الشدة؟",
+      "هل في السنة علاج للحمّى؟",
+      "ماذا أقول قبل النوم؟",
+      "كيف يصف القرآن طمأنينة القلب؟",
+    ],
+    retrieving: "جارٍ البحث في المدونة…",
+    composing: "تُكتب الإجابة من النصوص…",
+    queued: "يُجاب الآن عن سؤال آخر؛ سؤالك هو التالي.",
+    evidence_title: "من المصادر",
+    summary_title: "خلاصة",
+    not_found_title: "غير موجود في مدونتنا",
+    not_found_body: "لا نص في المتون المحفوظة هنا يجيب عن هذا السؤال، وعلاج لا يجيب من غيرها. جرّب كلمات أخرى أو ابحث في النصوص مباشرة.",
+    model_none_body: "النصوص التي وُجدت تمسّ الموضوع لكنها لا تجيب عن السؤال مباشرة. تُعرض لتحكم بنفسك.",
+    evidence_only_note: "الخلاصة المكتوبة غير متاحة الآن؛ تُعرض النصوص التي وُجدت.",
+    summary_withheld: "لم تجتز خلاصة النموذج المراجعة سطرًا سطرًا على النصوص فحُجبت. تُعرض النصوص نفسها.",
+    summary_note: "كتب هذه الخلاصة نموذج لغوي مفتوح المصدر من النصوص المعروضة ثم رُوجعت سطرًا سطرًا عليها. الحجة في النصوص لا في الخلاصة.",
+    cited: "مُستشهد به",
+    feedback_q: "هل كان هذا مفيدًا؟",
+    feedback_yes: "نعم",
+    feedback_no: "لا",
+    feedback_thanks: "شكرًا، هذا يعيننا على التحسين.",
+    open_search: "ابحث في النصوص بدلًا من ذلك",
+    show_arabic: "إظهار النص العربي",
+    hide_arabic: "إخفاء النص العربي",
+    open_ayah: "افتح في قارئ القرآن",
+    open_hadith: "افتح الحديث",
+    read_tafsir: "اقرأ التفسير",
+    disclaimer: "علاج أداة مرجعية، لا مفتٍ ولا طبيب. للفتوى والعلاج استشر عالمًا مؤهلًا أو طبيبًا.",
+    error: "لم تكتمل الإجابة. تُعرض النصوص التي وُجدت.",
+    ask_again: "اسأل سؤالًا آخر",
+  },
   search: {
     placeholder: "ابحث في القرآن والحديث والتفسير…",
     button: "بحث",
@@ -480,6 +657,12 @@ const ar: Dictionary = {
     isnad_note: "السند محفوظ بالكامل كما ورد.",
     sahih: "صحيح",
     sahih_note: "من الصحيحين - درجته صحيح.",
+    graded_by: "حكم",
+    grade_unavailable: "لم يذكر المصدر درجة",
+    chapter: "باب",
+    view_on_sunnah: "عرض في sunnah.com",
+    urdu_source_note: "الترجمة الأردية من مصدر مؤقت، أُلحقت بعد مطابقتها بالنص العربي الرسمي.",
+    official_source_note: "النص العربي والترجمة والدرجة من sunnah.com.",
   },
   tafsir: {
     title: "تفسير ابن كثير",
@@ -561,18 +744,18 @@ const ar: Dictionary = {
   },
   home: {
     hero_title: "هدايةٌ من مصادرَ موثوقة.",
-    hero_sub: "صُمّم علاج بالدعاء ليعينك على إيجاد ما علّمه القرآن والسنة من أدعية وعلاج وهداية. ويقوم على مدوّنة موثّقة كاملة من القرآن وصحيح البخاري ومسلم وتفسير ابن كثير، محفوظة كما وردت تمامًا.",
+    hero_sub: "صُمّم علاج بالدعاء ليعينك على إيجاد ما علّمه القرآن والسنة من أدعية وعلاج وهداية. ويقوم على مدوّنة موثّقة كاملة من القرآن والكتب الستة بأحكامها وتفسير ابن كثير، محفوظة كما وردت تمامًا.",
     card_quran: "القرآن الكريم",
     card_quran_desc: "جميع السور الـ١١٤ مع الترجمات والتفسير.",
-    card_hadith: "صحيح البخاري ومسلم",
-    card_hadith_desc: "كلاهما كامل، مع السند الكامل لكل حديث.",
+    card_hadith: "الكتب الستة",
+    card_hadith_desc: "البخاري ومسلم والنسائي وأبو داود والترمذي وابن ماجه، كل حديث بسنده ودرجته.",
     card_tafsir: "تفسير ابن كثير",
     card_tafsir_desc: "تفسير كلاسيكي لكل آية، بالعربية والأردية والإنجليزية.",
     authenticity_title: "موثّق في كل خطوة",
     authenticity_desc: "كل آية وحديث وتفسير محفوظ حرفيًا من مصدره وموثّق - لم يُغيَّر شيء.",
     ticker: [
       "القرآن كامل، جميع الآيات الـ٦٢٣٦",
-      "صحيح البخاري وصحيح مسلم",
+      "الكتب الستة بأحكامها",
       "تفسير ابن كثير بالعربية والأردية والإنجليزية",
       "كل نص محفوظ بأمانة إلى مصدره",
       "بحث في المدونة بثلاث لغات",
@@ -583,7 +766,48 @@ const ar: Dictionary = {
 const tr: Dictionary = {
   app_name: "Elaaj bi Dua",
   tagline: "Kur'an, Hadis ve Tefsir'in doğrulanmış külliyatı",
-  nav: { home: "Ana Sayfa", quran: "Kur'an", hadith: "Hadis", tafsir: "Tefsir", search: "Ara" },
+  nav: { home: "Ana Sayfa", ask: "Sor", quran: "Kur'an", hadith: "Hadis", tafsir: "Tefsir", search: "Ara" },
+  ask: {
+    title: "Elaaj'a Sor",
+    subtitle: "Kendi sözcüklerinizle sorun. Cevap yalnızca burada tutulan Kur'an, Kütüb-i Sitte ve Tefsir İbn Kesir'den kurulur ve her satırı dayandığı pasajı gösterir.",
+    placeholder: "Bir soru yazın, örneğin: sıkıntı anında hangi dua öğretilmiştir?",
+    button: "Sor",
+    mode_ask: "Soru sor",
+    mode_search: "Metinlerde ara",
+    examples_title: "Şunları sormayı deneyin",
+    examples: [
+      "Peygamber ﷺ kaygı ve keder için hangi duayı öğretti?",
+      "Kur'an zorlukta sabır hakkında ne söyler?",
+      "Ateş için sünnette bir çare var mı?",
+      "Uyumadan önce ne söylemeliyim?",
+      "Kur'an kalbin huzur bulmasını nasıl anlatır?",
+    ],
+    retrieving: "Külliyat taranıyor…",
+    composing: "Cevap pasajlardan yazılıyor…",
+    queued: "Başka bir soru cevaplanıyor; sıradaki sizsiniz.",
+    evidence_title: "Kaynaklardan",
+    summary_title: "Özetle",
+    not_found_title: "Külliyatımızda bulunamadı",
+    not_found_body: "Burada tutulan metinlerde bu soruyu cevaplayan bir pasaj yok ve Elaaj başka hiçbir şeyden cevap vermez. Başka sözcükler deneyin veya metinlerde doğrudan arayın.",
+    model_none_body: "Bulunan pasajlar konuya değiniyor ancak soruyu doğrudan cevaplamıyor. Kendiniz değerlendirebilmeniz için gösteriliyor.",
+    evidence_only_note: "Yazılı özet şu anda kullanılamıyor; bulunan pasajlar gösteriliyor.",
+    summary_withheld: "Modelin özeti pasajlarla satır satır karşılaştırmayı geçemedi ve gösterilmedi. Pasajların kendisi gösteriliyor.",
+    summary_note: "Açık kaynaklı bir dil modeli tarafından gösterilen pasajlardan yazıldı, sonra satır satır onlarla karşılaştırıldı. Otorite özet değil, pasajlardır.",
+    cited: "atıf yapıldı",
+    feedback_q: "Yardımcı oldu mu?",
+    feedback_yes: "Evet",
+    feedback_no: "Hayır",
+    feedback_thanks: "Teşekkürler, bu iyileştirmemize yardımcı olur.",
+    open_search: "Bunun yerine metinlerde ara",
+    show_arabic: "Arapçayı göster",
+    hide_arabic: "Arapçayı gizle",
+    open_ayah: "Kur'an okuyucusunda aç",
+    open_hadith: "Hadisi aç",
+    read_tafsir: "Tefsiri oku",
+    disclaimer: "Elaaj bir başvuru aracıdır; müftü veya hekim değildir. Fetva ve tıbbi bakım için yetkin bir âlime veya doktora danışın.",
+    error: "Cevap tamamlanamadı. Bulunan pasajlar gösteriliyor.",
+    ask_again: "Başka bir soru sor",
+  },
   search: {
     placeholder: "Kur'an, Hadis ve Tefsir'de ara…",
     button: "Ara",
@@ -625,6 +849,12 @@ const tr: Dictionary = {
     isnad_note: "İsnad zinciri nakledildiği gibi korunmuştur.",
     sahih: "Sahih · sahih",
     sahih_note: "Sahihayn'dan - sahih derecesinde.",
+    graded_by: "hükmü veren",
+    grade_unavailable: "Kaynak derece vermemiş",
+    chapter: "Bab",
+    view_on_sunnah: "sunnah.com'da görüntüle",
+    urdu_source_note: "Urduca çeviri geçici kaynaktan; resmi Arapça metinle eşleştirildi.",
+    official_source_note: "Arapça metin, çeviri ve derece sunnah.com'dan.",
   },
   tafsir: {
     title: "Tefsir İbn Kesir",
@@ -706,18 +936,18 @@ const tr: Dictionary = {
   },
   home: {
     hero_title: "Rehberlik, güvenilir kaynaklardan.",
-    hero_sub: "Elaaj bi Dua, Kur'an ve Sünnet'in öğrettiği duaları, çareleri ve rehberliği bulmanıza yardımcı olmak için tasarlandı. Kur'an, Sahih-i Buhari ve Müslim ile Tefsir İbn Kesir'in eksiksiz, nakledildiği gibi korunmuş doğrulanmış külliyatına dayanır.",
+    hero_sub: "Elaaj bi Dua, Kur'an ve Sünnet'in öğrettiği duaları, çareleri ve rehberliği bulmanıza yardımcı olmak için tasarlandı. Kur'an, dereceleriyle Kütüb-i Sitte ve Tefsir İbn Kesir'in eksiksiz, nakledildiği gibi korunmuş doğrulanmış külliyatına dayanır.",
     card_quran: "Kur'an-ı Kerim",
     card_quran_desc: "114 surenin tamamı, meal ve tefsir ile.",
-    card_hadith: "Sahih-i Buhari ve Müslim",
-    card_hadith_desc: "İkisi de eksiksiz, her hadis için tam isnad ile.",
+    card_hadith: "Kütüb-i Sitte",
+    card_hadith_desc: "Buhari, Müslim, Nesai, Ebu Davud, Tirmizi ve İbn Mace; her hadis isnadı ve derecesiyle.",
     card_tafsir: "Tefsir İbn Kesir",
     card_tafsir_desc: "Her ayet için klasik tefsir; Arapça, Urduca ve İngilizce.",
     authenticity_title: "Her adımda doğrulanmış",
     authenticity_desc: "Her ayet, hadis ve tefsir kaynağından birebir korunur ve sağlaması yapılır - hiçbir şey değiştirilmez.",
     ticker: [
       "Kur'an'ın tamamı, 6.236 ayet",
-      "Sahih-i Buhari ve Sahih-i Müslim",
+      "Kütüb-i Sitte, dereceleriyle",
       "Tefsir İbn Kesir; Arapça, Urduca ve İngilizce",
       "Her metin kaynağına sadık korunur",
       "Külliyatta üç dilde arama",

@@ -1081,3 +1081,72 @@ mark.hl { background: color-mix(in srgb, var(--gold) 28%, transparent); color: i
 .theme-chip__text {
   font-size: 0.9rem;
 }
+
+/* ---------------------------------------------------------------- Ask --- */
+.link-button { background: none; border: 0; padding: 0; color: var(--accent); font: inherit; font-size: 12.5px; font-weight: 600; cursor: pointer; }
+.link-button:hover { text-decoration: underline; }
+.ask-link { color: var(--accent); font-size: 13px; font-weight: 600; }
+.ask-link--muted { color: var(--text-faint); font-weight: 500; }
+.ask-link:hover { text-decoration: underline; }
+
+.home-search { display: flex; flex-direction: column; gap: 12px; align-items: center; }
+.seg { display: inline-flex; padding: 3px; border: 1px solid var(--border); border-radius: 999px; background: color-mix(in srgb, var(--surface) 80%, transparent); gap: 2px; }
+.seg__item { border: 0; background: transparent; color: var(--text-muted); font: inherit; font-size: 13.5px; font-weight: 600; padding: 6px 16px; border-radius: 999px; cursor: pointer; transition: background 0.15s, color 0.15s; }
+.seg__item.is-active { background: var(--accent); color: #fff; }
+:root[data-theme="dark"] .seg__item.is-active { color: #0f1a13; }
+
+.ask-examples { margin-top: 14px; }
+.ask-examples__title { font-size: 12px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--text-faint); margin-bottom: 10px; }
+.ask-examples__chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.ask-chip { border: 1px solid var(--border); background: var(--surface); color: var(--text); border-radius: 999px; padding: 8px 14px; font: inherit; font-size: 14px; line-height: 1.5; cursor: pointer; transition: border-color 0.15s, background 0.15s; text-align: start; }
+.ask-chip:hover { border-color: var(--accent); background: var(--accent-soft); }
+.ask-chip--small { padding: 3px 11px; font-size: 12.5px; }
+
+.ask-asked { margin: 18px 0 6px; color: var(--text-muted); font-size: 14.5px; }
+.ask-asked__label { color: var(--text-faint); margin-inline-end: 6px; }
+.ask-status { margin: 18px 0; }
+
+.ask-panel { margin: 18px 0 0; padding: 20px 24px; border-radius: var(--radius); border: 1px solid var(--border); background: var(--surface); }
+.ask-panel--summary { border-inline-start: 3px solid var(--accent); }
+.ask-panel--empty { border-inline-start: 3px solid var(--gold); }
+.ask-panel--muted { background: var(--bg-elevated); color: var(--text-muted); }
+.ask-panel__title { margin: 0 0 10px; font-size: 13px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--text-faint); }
+.ask-panel__body { margin: 0 0 12px; font-size: 15.5px; line-height: 1.75; color: var(--text); }
+.ask-panel__foot { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--border); }
+.ask-panel__tools { margin-inline-start: auto; display: inline-flex; align-items: center; gap: 12px; }
+.ask-note { font-size: 12px; color: var(--text-faint); line-height: 1.6; max-width: 560px; }
+.ask-feedback { display: inline-flex; align-items: center; gap: 8px; font-size: 12.5px; color: var(--text-muted); }
+
+.ask-summary { font-size: 17px; line-height: 1.95; color: var(--text); }
+:root[lang="ur"] .ask-summary { font-size: 20px; line-height: 2.15; }
+:root[lang="ar"] .ask-summary { font-size: 19px; line-height: 2.05; }
+.ask-sentence { animation: ask-in 0.35s ease-out both; }
+@keyframes ask-in { from { opacity: 0; transform: translateY(3px); } to { opacity: 1; transform: none; } }
+.ask-marker { display: inline-grid; place-items: center; min-width: 20px; height: 20px; padding: 0 5px; margin: 0 2px; border-radius: 6px; border: 1px solid var(--accent); background: var(--accent-soft); color: var(--accent); font: inherit; font-size: 11.5px; font-weight: 700; line-height: 1; vertical-align: 0.35em; cursor: pointer; font-family: var(--font-sans); }
+.ask-marker:hover { background: var(--accent); color: #fff; }
+.ask-caret { display: inline-block; width: 2px; height: 1.1em; background: var(--accent); vertical-align: -0.2em; margin-inline-start: 3px; animation: ask-blink 1s steps(2) infinite; }
+@keyframes ask-blink { to { opacity: 0; } }
+
+.ask-section-title { margin: 30px 0 12px; font-size: 13px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--text-faint); }
+.ask-evidence__list { display: flex; flex-direction: column; gap: 14px; }
+.ask-card { padding: 18px 20px; transition: box-shadow 0.3s, border-color 0.3s; }
+.ask-card.is-cited { border-color: color-mix(in srgb, var(--accent) 45%, var(--border)); }
+.ask-card.is-flash { box-shadow: 0 0 0 3px color-mix(in srgb, var(--gold) 55%, transparent); border-color: var(--gold); }
+.ask-card__head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
+.ask-card__n { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 7px; background: var(--accent); color: #fff; font-size: 12.5px; font-weight: 700; font-family: var(--font-sans); }
+:root[data-theme="dark"] .ask-card__n { color: #0f1a13; }
+.ask-card__cite { font-size: 14px; font-weight: 700; color: var(--accent); }
+.ask-card__cite:hover { text-decoration: underline; }
+.ask-card__cited { margin-inline-start: auto; font-size: 12px; font-weight: 600; color: var(--accent); }
+.ask-card__chapter { margin: 0 0 10px; font-size: 14px; color: var(--text-muted); line-height: 1.8; }
+.ask-card__chapter.font-arabic { font-size: 17px; }
+.ask-card__arabic { margin: 0 0 12px; font-size: 23px; line-height: 2.1; color: var(--text); white-space: pre-line; }
+.ask-card__text { margin: 0 0 8px; color: var(--text); white-space: pre-line; }
+.ask-card__foot { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--border); }
+.ask-card__source { margin-inline-start: auto; font-size: 12px; color: var(--text-faint); }
+.ask-disclaimer { margin: 30px 0 0; font-size: 12.5px; color: var(--text-faint); line-height: 1.7; }
+@media (max-width: 640px) {
+  .ask-panel { padding: 16px 16px; }
+  .ask-card { padding: 16px 16px; }
+  .ask-card__arabic { font-size: 21px; }
+}

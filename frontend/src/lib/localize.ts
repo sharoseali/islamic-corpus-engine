@@ -15,6 +15,30 @@ export const COLLECTION_NAMES: Record<string, Record<Locale, string>> = {
     ar: "صحيح مسلم",
     tr: "Sahih-i Müslim",
   },
+  nasai: {
+    en: "Sunan an-Nasa'i",
+    ur: "سنن نسائی",
+    ar: "سنن النسائي",
+    tr: "Sünen-i Nesai",
+  },
+  abudawud: {
+    en: "Sunan Abi Dawud",
+    ur: "سنن ابو داود",
+    ar: "سنن أبي داود",
+    tr: "Sünen-i Ebu Davud",
+  },
+  tirmidhi: {
+    en: "Jami` at-Tirmidhi",
+    ur: "جامع ترمذی",
+    ar: "جامع الترمذي",
+    tr: "Sünen-i Tirmizi",
+  },
+  ibnmajah: {
+    en: "Sunan Ibn Majah",
+    ur: "سنن ابن ماجہ",
+    ar: "سنن ابن ماجه",
+    tr: "Sünen-i İbn Mace",
+  },
 };
 
 export function collectionName(key: string, locale: Locale): string {

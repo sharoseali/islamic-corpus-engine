@@ -42,7 +42,7 @@ credentials in `.env`, `QF_CLIENT_ID` and `QF_CLIENT_SECRET`):
 
 ```bash
 python -m app.pipelines.quran.importer        # Quran text + translations (quran.com)
-python -m app.pipelines.hadith.importer       # Sahih al-Bukhari, Sahih Muslim (pinned mirror)
+python -m app.pipelines.hadith.sunnah_importer  # six collections from sunnah.com (SUNNAH_API_KEY in .env)
 python -m app.pipelines.tafsir.qul_importer   # Tafsir Ibn Kathir ar/ur/en (QUL)
 python -m app.pipelines.quran.morphology      # roots/lemmas/stems (QUL files, see below)
 python -m app.pipelines.quran.themes          # ayah themes (QUL file, see below)
@@ -53,6 +53,23 @@ python -m app.services.embedding_indexer      # embeddings: 2 h on a GPU, 8 to 1
 Every importer archives the raw bytes under `corpus/original/` with
 checksums and writes a manifest under `corpus/manifests/`; re-running one
 is safe and idempotent.
+
+The hadith importer needs the sunnah.com API key (`SUNNAH_API_KEY` in
+`.env`; the key must never be committed or shipped). It honours the limits
+(5 requests per second, 5,000 per day; the six collections take about 800
+requests), fetches Arabic, English, gradings, books and chapter headings,
+and attaches Urdu from the pinned mirror where the Arabic texts match. One
+collection per run keeps a failure from rolling back the others:
+
+```bash
+for c in bukhari muslim nasai abudawud tirmidhi ibnmajah; do
+  python -m app.pipelines.hadith.sunnah_importer --collections $c
+done
+```
+
+Each run's manifest (`corpus/manifests/sunnah_com/`) records the Urdu
+alignment counts, a cross-check of the mirror texts against the official
+ones, and any records the API could not serve.
 
 ## 1. Database
 
@@ -172,6 +189,39 @@ against ("shaytaan", "patiense", "seytan") in a few milliseconds. The API
 takes `mode=keyword|semantic|hybrid` (default hybrid) and
 `rerank=true|false` on `/api/v1/search`; without embeddings it falls back
 to keyword results.
+
+## Ask Elaaj (grounded answers, open source)
+
+Ask needs the model server beside the API. The model is a GGUF file under
+`corpus/cache/models/llm/` (not committed; the release bundle carries it).
+To fetch it once:
+
+```bash
+mkdir -p corpus/cache/models/llm
+curl -L -o corpus/cache/models/llm/Qwen3-4B-Instruct-2507-Q4_K_M.gguf \
+  https://huggingface.co/unsloth/Qwen3-4B-Instruct-2507-GGUF/resolve/main/Qwen3-4B-Instruct-2507-Q4_K_M.gguf
+docker compose --profile ask up -d        # llama.cpp server on 127.0.0.1:8480
+```
+
+Then set `LLM_BASE_URL=http://127.0.0.1:8480` in `.env` and restart the
+API. Without `LLM_BASE_URL` the Ask page still works: it shows the
+passages found and says that the written summary is unavailable.
+
+Tools:
+
+```bash
+python scripts/ask_cli.py "غم کے وقت کون سی دعا پڑھیں" --lang ur   # one question, with timings
+python scripts/ask_eval.py                 # retrieval and gating over tests/ask_eval.json
+python scripts/ask_eval.py --model         # also runs the model and reports decisions and latency
+python scripts/ask_eval.py --verify        # prints the expected passages, to check the gold set
+```
+
+Settings: `ASK_MIN_SCORE` (reranker floor; nothing below it counts as
+evidence), `ASK_EVIDENCE` (passages shown), `ASK_MODEL_PASSAGES` and
+`ASK_PASSAGE_CHARS` (what the model reads), `LLM_MAX_TOKENS`,
+`LLM_TIMEOUT_S`. Every question is logged in `metadata.ask_log` with the
+retrieved units, the decision and the timings; the thumbs on the page write
+`feedback` there.
 
 ### GPU (optional)
 

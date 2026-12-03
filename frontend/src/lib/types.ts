@@ -47,21 +47,41 @@ export type HadithCollection = {
 export type HadithBook = {
   id: number;
   number: number;
+  // Verbatim source identifier ("1", "35b", "introduction"); used in URLs.
+  source_number: string;
   name: string | null;
   name_arabic: string | null;
   name_urdu: string | null;
   hadith_count: number;
 };
 
-export type HadithText = { language_code: string; text: string };
+export type HadithText = {
+  language_code: string;
+  text: string;
+  urn?: number | null;
+  // "number" | "text" when attached from a second source (Urdu from the
+  // mirror); absent for texts of the source of record.
+  alignment?: string | null;
+};
+
+export type HadithGrade = { grade: string; graded_by?: string | null; lang?: string };
+
+export type HadithChapter = {
+  number: number | null;
+  title: string | null;
+  title_arabic: string | null;
+};
 
 export type HadithListItem = {
   id: number;
   hadith_number: string;
   arabic_number: string | null;
   book_number: number | null;
+  book_source_number?: string | null;
   book_name: string | null;
-  grades: unknown[] | null;
+  grades: HadithGrade[] | null;
+  chapter?: HadithChapter | null;
+  sunnah_url?: string | null;
   texts: HadithText[];
 };
 

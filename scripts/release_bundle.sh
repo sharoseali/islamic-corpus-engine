@@ -6,14 +6,18 @@
 #   scripts/release_bundle.sh [output-dir]      # default release/<date>
 #
 # Environment: DB_CONTAINER (default ikc_postgres), MODELS (space-separated
-# model directories under corpus/cache/models to include).
+# model directories under corpus/cache/models to include; MODELS="" writes
+# no models.tar, for a data-only bundle when the server already has the
+# models or downloads them with scripts/fetch_llm_models.sh), WHISPER=0
+# (skip whisper.tar).
 set -euo pipefail
 
 ROOT=$(cd "$(dirname "$0")/.." && pwd)
 cd "$ROOT"
 OUT=${1:-release/$(date +%Y%m%d-%H%M)}
 DB_CONTAINER=${DB_CONTAINER:-ikc_postgres}
-MODELS=${MODELS:-"e5-large-fp32 bge-reranker-v2-m3-fp32 bge-reranker-v2-m3-int8 bge-reranker-v2-m3-fp16"}
+MODELS=${MODELS-"e5-large-fp32 bge-reranker-v2-m3-fp32 bge-reranker-v2-m3-int8 bge-reranker-v2-m3-fp16 llm"}
+WHISPER=${WHISPER:-1}
 HF_HUB=${HF_HUB:-$HOME/.cache/huggingface/hub}
 
 # Database name and user from .env (never the password: pg_dump runs inside
@@ -36,10 +40,16 @@ present=()
 for m in $MODELS; do
   if [ -d "corpus/cache/models/$m" ]; then present+=("$m"); else echo "  skip $m (not present)"; fi
 done
-tar -C corpus/cache/models -cf "$OUT/models.tar" "${present[@]}"
+if [ ${#present[@]} -gt 0 ]; then
+  tar -C corpus/cache/models -cf "$OUT/models.tar" "${present[@]}"
+else
+  echo "  none selected (data-only bundle)"
+fi
 
 echo "[3/5] whisper model"
-if ls -d "$HF_HUB"/models--Systran--faster-whisper-* >/dev/null 2>&1; then
+if [ "$WHISPER" = "0" ]; then
+  echo "  skipped (WHISPER=0)"
+elif ls -d "$HF_HUB"/models--Systran--faster-whisper-* >/dev/null 2>&1; then
   # -h follows the cache's symlinks so the copy is self-contained.
   tar -C "$(dirname "$HF_HUB")" -chf "$OUT/whisper.tar" \
     $(cd "$(dirname "$HF_HUB")" && ls -d hub/models--Systran--faster-whisper-*)
@@ -58,7 +68,7 @@ echo "[5/5] manifest and checksums"
   echo "embedding_state=$(docker exec "$DB_CONTAINER" psql -U "$POSTGRES_USER" -d "$POSTGRES_DB" -Atc 'select model_name||'"'"' chunks='"'"'||chunk_count from search.embedding_state' 2>/dev/null | head -1)"
   echo "models=${present[*]}"
 } > "$OUT/MANIFEST.txt"
-(cd "$OUT" && sha256sum db.dump models.tar original.tar $(ls whisper.tar 2>/dev/null) MANIFEST.txt > SHA256SUMS)
+(cd "$OUT" && sha256sum db.dump $(ls models.tar whisper.tar 2>/dev/null) original.tar MANIFEST.txt > SHA256SUMS)
 
 du -sh "$OUT"/*
 echo "done: $OUT"

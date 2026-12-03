@@ -85,6 +85,40 @@ class Settings(BaseSettings):
     # own nvidia-*-cu12 packages.
     EMBEDDING_CUDA_LIB_DIR: str = ""
 
+    # --- Ask Elaaj (grounded answers; open-source model via llama.cpp) ---
+    # Base URL of the llama.cpp server (OpenAI-compatible API). Empty: the
+    # Ask surface shows evidence only, without the written summary.
+    LLM_BASE_URL: str = ""
+    LLM_MODEL: str = "Qwen3-4B-Instruct-2507-Q4_K_M"
+    LLM_TIMEOUT_S: float = 180.0
+    LLM_MAX_TOKENS: int = 200
+    # Retrieval depth: fused candidates fetched per kind of text, units
+    # reranked, units shown to the reader, units given to the model,
+    # characters per passage.
+    ASK_CANDIDATES_HADITH: int = 30
+    ASK_CANDIDATES_QURAN: int = 16
+    ASK_CANDIDATES_TAFSIR: int = 12
+    ASK_RERANK_CANDIDATES: int = 20
+    # Text the reranker scores: "question" (the passage in the question's
+    # language when held, else English) or "en".
+    ASK_RERANK_LANG: str = "question"
+    ASK_EVIDENCE: int = 6
+    ASK_MODEL_PASSAGES: int = 3
+    ASK_PASSAGE_CHARS: int = 500
+    # Ayat added from the verse-centric Quran search, characters of each
+    # passage the reranker reads, and how many tafsir passages may be shown.
+    ASK_VERSE_CANDIDATES: int = 6
+    ASK_RERANK_CHARS: int = 450
+    ASK_MAX_TAFSIR: int = 2
+    # Reranker score below which a unit does not count as evidence (the
+    # cross-encoder returns logits; on the evaluation set the best passage
+    # of an answerable question scored above -2 and the best passage of an
+    # unanswerable one below -4). A unit more than ASK_SCORE_MARGIN below
+    # the best one is dropped as well, so a strong answer is not padded
+    # with weak passages.
+    ASK_MIN_SCORE: float = -2.5
+    ASK_SCORE_MARGIN: float = 4.5
+
     @computed_field  # type: ignore[prop-decorator]
     @property
     def database_url(self) -> str:

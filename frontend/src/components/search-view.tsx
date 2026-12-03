@@ -13,6 +13,8 @@ import { highlightLang, highlightText, highlightPositions } from "@/lib/highligh
 import type { Chapter, QuranSearchResponse, SearchHit, SearchResponse, VerseHit } from "@/lib/types";
 import { Container } from "./ui";
 import { CopyButton } from "./copy-button";
+import { GradeBadge } from "./grade-badge";
+import { gradesFor } from "@/lib/hadith";
 
 type Scope = "all" | "quran" | "hadith" | "tafsir";
 type Dict = ReturnType<typeof useI18n>["dict"];
@@ -26,8 +28,6 @@ const TYPES: Record<Scope, string | undefined> = {
 };
 const PAGE = 20;
 const QURAN_PAGE = 50;
-// Collections whose every hadith is graded sahih by the compiler.
-const SAHIH_COLLECTIONS = new Set(["bukhari", "muslim"]);
 
 const AUTO_LABEL: Record<Locale, string> = { en: "Auto", ur: "خودکار", ar: "تلقائي", tr: "Otomatik" };
 const LANG_CHIPS = ["ar", "ur", "en", "tr"];
@@ -440,7 +440,7 @@ function hrefFor(hit: SearchHit, locale: Locale, query: string): string {
     return `/${locale}/tafsir/${surahOf(vk)}?ayah=${ayah}&${hl}#${verseAnchor(vk)}`;
   }
   const coll = String(hit.ref?.collection ?? "");
-  const num = String(hit.ref?.hadith_number ?? "");
+  const num = String(hit.ref?.hadith_number ?? "").split(",")[0].replace(/\s+/g, "");
   return `/${locale}/hadith/${coll}/h/${encodeURIComponent(num)}?${hl}`;
 }
 
@@ -457,7 +457,7 @@ function citationFor(hit: SearchHit, locale: Locale, dict: Dict, chapter?: Chapt
     return `${dict.tafsir.title} ${range}${surah ? ` · ${surah}` : ""}`;
   }
   const coll = String(hit.ref?.collection ?? "");
-  const num = String(hit.ref?.hadith_number ?? "");
+  const num = String(hit.ref?.hadith_number ?? "").replace(/\s+/g, "");
   return `${collectionName(coll, locale)} · ${dict.hadith.number} ${num}`;
 }
 
@@ -485,9 +485,12 @@ function ResultCard({
       <div className="result-card__head">
         <span className="result-card__cite">{citation}</span>
         <span className={`badge badge--${hit.doc_type}`}>{labelFor(hit.doc_type, dict)}</span>
-        {hit.doc_type === "hadith_text" && SAHIH_COLLECTIONS.has(hit.collection_key) && (
-          <span className="badge badge--sahih">{dict.results.sahih_collection}</span>
-        )}
+        {hit.doc_type === "hadith_text" &&
+          gradesFor(hit.ref?.grades, locale)
+            .slice(0, 1)
+            .map((g) => (
+              <GradeBadge key={g.grade} grade={g.grade} gradedBy={g.graded_by} tone={g.tone} gradedByLabel={dict.hadith.graded_by} compact />
+            ))}
         <span className="result-card__tools">
           <span className={`match-label${hit.match === "fulltext" ? "" : " match-label--soft"}`}>
             {hit.match === "fuzzy"

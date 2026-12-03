@@ -34,9 +34,13 @@ jobs:
       - name: Byte-compile all modules (syntax check)
         run: python -m compileall -q app scripts
 
+      # Unit tests that need no database (grounding filter, number helpers).
+      - name: Unit tests
+        run: python -m pytest -q tests
+        env:
+          POSTGRES_PASSWORD: unused-in-unit-tests
+
       # TODO: add `ruff check .` once a linter config is added to the repo.
-      # TODO: add `pytest` once tests are written (spin up a postgres service
-      #       container here when integration tests need the database).
 
   frontend:
     name: Frontend (Next.js type-check)

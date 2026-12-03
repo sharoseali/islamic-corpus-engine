@@ -1,0 +1,3346 @@
+{
+  "run_id": 23,
+  "source": "sunnah_com",
+  "importer": "hadith.sunnah",
+  "importer_version": "1.0.0",
+  "status": "succeeded",
+  "started_at": "2026-12-02T20:30:09.180914+00:00",
+  "finished_at": "2026-12-02T20:34:18.486974+00:00",
+  "stats": {
+    "snapshot": "2026-12-02",
+    "mirror_commit": "df57907be35291c91ad6a6691180e22ca9920784",
+    "collections": {
+      "bukhari": {
+        "counts": {
+          "books": 97,
+          "chapters": 3871,
+          "missing_en": 1,
+          "unavailable_records": 6,
+          "hadiths": 7271,
+          "graded": 7271,
+          "api_total_available": 7277,
+          "urdu_empty_in_mirror": 305,
+          "texts_inserted": {
+            "ar": 7271,
+            "en": 7270,
+            "ur": 6966
+          }
+        },
+        "urdu_alignment": {
+          "by_number": 7241,
+          "grouped_numbers": 289,
+          "by_text": 30,
+          "mirror_entries_used_twice_or_more": 0,
+          "mirror_entries_total": 7589
+        },
+        "crosscheck": {
+          "arabic": {
+            "same": 6999,
+            "differs": 272
+          },
+          "english": {
+            "same": 3902,
+            "differs": 3368
+          },
+          "examples": [
+            {
+              "hadith": "4",
+              "mirror": "4",
+              "arabic_similarity": 0.896
+            },
+            {
+              "hadith": "5",
+              "mirror": "5",
+              "arabic_similarity": 0.878
+            },
+            {
+              "hadith": "11",
+              "mirror": "11",
+              "english_similarity": 0.853
+            },
+            {
+              "hadith": "17",
+              "mirror": "17",
+              "english_similarity": 0.889
+            },
+            {
+              "hadith": "24",
+              "mirror": "24",
+              "english_similarity": 0.892
+            },
+            {
+              "hadith": "28",
+              "mirror": "28",
+              "english_similarity": 0.892
+            },
+            {
+              "hadith": "32",
+              "mirror": "32",
+              "arabic_similarity": 0.791
+            },
+            {
+              "hadith": "62",
+              "mirror": "62",
+              "english_similarity": 0.891
+            },
+            {
+              "hadith": "65",
+              "mirror": "65",
+              "english_similarity": 0.875
+            },
+            {
+              "hadith": "68",
+              "mirror": "68",
+              "english_similarity": 0.895
+            },
+            {
+              "hadith": "69",
+              "mirror": "69",
+              "english_similarity": 0.844
+            },
+            {
+              "hadith": "75",
+              "mirror": "75",
+              "english_similarity": 0.773
+            },
+            {
+              "hadith": "77",
+              "mirror": "77",
+              "english_similarity": 0.857
+            },
+            {
+              "hadith": "80",
+              "mirror": "80",
+              "english_similarity": 0.891
+            },
+            {
+              "hadith": "81",
+              "mirror": "81",
+              "english_similarity": 0.882
+            },
+            {
+              "hadith": "82",
+              "mirror": "82",
+              "english_similarity": 0.841
+            },
+            {
+              "hadith": "84",
+              "mirror": "84",
+              "english_similarity": 0.884
+            },
+            {
+              "hadith": "85",
+              "mirror": "85",
+              "english_similarity": 0.849
+            },
+            {
+              "hadith": "94",
+              "mirror": "94",
+              "english_similarity": 0.853
+            },
+            {
+              "hadith": "95",
+              "mirror": "95",
+              "english_similarity": 0.889
+            },
+            {
+              "hadith": "99",
+              "mirror": "99",
+              "english_similarity": 0.873
+            },
+            {
+              "hadith": "105",
+              "mirror": "105",
+              "english_similarity": 0.894
+            },
+            {
+              "hadith": "106",
+              "mirror": "106",
+              "english_similarity": 0.84
+            },
+            {
+              "hadith": "107",
+              "mirror": "107",
+              "english_similarity": 0.797
+            },
+            {
+              "hadith": "108",
+              "mirror": "108",
+              "english_similarity": 0.892
+            },
+            {
+              "hadith": "109",
+              "mirror": "109",
+              "english_similarity": 0.857
+            },
+            {
+              "hadith": "113",
+              "mirror": "113",
+              "english_similarity": 0.853
+            },
+            {
+              "hadith": "115",
+              "mirror": "115",
+              "english_similarity": 0.878
+            },
+            {
+              "hadith": "120",
+              "mirror": "120",
+              "english_similarity": 0.886
+            },
+            {
+              "hadith": "123",
+              "mirror": "123",
+              "english_similarity": 0.869
+            },
+            {
+              "hadith": "127",
+              "mirror": "127",
+              "arabic_similarity": 0.571,
+              "english_similarity": 0.167
+            },
+            {
+              "hadith": "132",
+              "mirror": "132",
+              "english_similarity": 0.861
+            },
+            {
+              "hadith": "133",
+              "mirror": "133",
+              "english_similarity": 0.857
+            },
+            {
+              "hadith": "135",
+              "mirror": "135",
+              "english_similarity": 0.884
+            },
+            {
+              "hadith": "136",
+              "mirror": "136",
+              "english_similarity": 0.852
+            },
+            {
+              "hadith": "137",
+              "mirror": "137",
+              "english_similarity": 0.85
+            },
+            {
+              "hadith": "142",
+              "mirror": "142",
+              "english_similarity": 0.884
+            },
+            {
+              "hadith": "143",
+              "mirror": "143",
+              "english_similarity": 0.872
+            },
+            {
+              "hadith": "144",
+              "mirror": "144",
+              "english_similarity": 0.868
+            },
+            {
+              "hadith": "145",
+              "mirror": "145",
+              "english_similarity": 0.864
+            }
+          ]
+        }
+      }
+    },
+    "replaced": {
+      "bukhari": {
+        "previous_source": "fawazahmed0_hadith_api",
+        "hadiths_removed": 7589,
+        "texts_removed": 22179
+      }
+    },
+    "api_requests": 288,
+    "unavailable_records": {
+      "bukhari": [
+        {
+          "book": "89",
+          "record": 1
+        },
+        {
+          "book": "96",
+          "record": 1
+        },
+        {
+          "book": "96",
+          "record": 2
+        },
+        {
+          "book": "96",
+          "record": 3
+        },
+        {
+          "book": "96",
+          "record": 4
+        },
+        {
+          "book": "96",
+          "record": 5
+        }
+      ]
+    }
+  },
+  "artifacts": [
+    {
+      "relative_path": "hadith/fawazahmed0/ara-bukhari.min.json",
+      "sha256": "f887d8724f75fb6e1d5d29342a173af5346ad9b933173c85e6e3cb570063ea33",
+      "byte_size": 9409647,
+      "endpoint": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@df57907be35291c91ad6a6691180e22ca9920784/editions/ara-bukhari.min.json",
+      "request_params": null,
+      "http_status": 200,
+      "fetched_at": "2026-07-17T18:25:47.541750+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/fawazahmed0/urd-bukhari.min.json",
+      "sha256": "e9edbb3119ce1fc8a7422132c263ee76ddf4de3d448152de5868e2ce72d2e449",
+      "byte_size": 9584861,
+      "endpoint": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@df57907be35291c91ad6a6691180e22ca9920784/editions/urd-bukhari.min.json",
+      "request_params": null,
+      "http_status": 200,
+      "fetched_at": "2026-07-17T18:25:52.208871+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/fawazahmed0/eng-bukhari.min.json",
+      "sha256": "60f8dfcf2cb8bcd2c8e281be68d912ee153e0fc4d02ad317d33c532d3814a04f",
+      "byte_size": 4821289,
+      "endpoint": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@df57907be35291c91ad6a6691180e22ca9920784/editions/eng-bukhari.min.json",
+      "request_params": null,
+      "http_status": 200,
+      "fetched_at": "2026-07-17T18:25:55.474895+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/collection.json",
+      "sha256": "0a3af10efd26ef8434a6efc1341c7fb81a5dc20ca67f345bc59194b73fe11cdd",
+      "byte_size": 1133,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari",
+      "request_params": null,
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:14.538494+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/books.json",
+      "sha256": "8c29e3d53ba77155bfccceaf1d6fdda540047dc5a65c786582fffd593d912496",
+      "byte_size": 23985,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:15.033070+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-1/hadiths-p1.json",
+      "sha256": "475a8cdc150bc1ca5c746b484141abf0b75334d17152d473221d3199a85fc1f2",
+      "byte_size": 92199,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/1/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:15.857862+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-2/hadiths-p1.json",
+      "sha256": "8cc931b005a5da7593f9dd47f9fb67df2ed9a93c3857432bf94f0e819dd16595",
+      "byte_size": 209282,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/2/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:16.381133+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-3/hadiths-p1.json",
+      "sha256": "0249f92a0ac3305bde547045464dfd706a383147efd4b9322d4f9f0e03d27cb5",
+      "byte_size": 363351,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/3/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:17.009710+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-4/hadiths-p1.json",
+      "sha256": "82bbf9f12c79ae50b13ff1b919e383a736804d46b9ecf54a6333801429894003",
+      "byte_size": 363310,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/4/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:17.354079+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-4/hadiths-p2.json",
+      "sha256": "dfffe16686b158580698c8b4eb05960d6e3865a5d78d8b951df8fb22ef265e93",
+      "byte_size": 46925,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/4/hadiths?limit=100&page=2",
+      "request_params": {
+        "limit": 100,
+        "page": 2
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:17.707145+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-5/hadiths-p1.json",
+      "sha256": "6bab9c6375a712827ec454b1d521674799d56406705d5d9126afb6ceab9cdea2",
+      "byte_size": 155712,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/5/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:18.010939+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-6/hadiths-p1.json",
+      "sha256": "8515f627271452b41f1dd35bd5ac9001e08fb7174bc49216bd978431c6ec9b13",
+      "byte_size": 137445,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/6/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:18.422987+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-7/hadiths-p1.json",
+      "sha256": "fc07cb585ff03accfb28c7dc3874fa1c53f8ccb0bc3acfebb864f994ae3b208f",
+      "byte_size": 91682,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/7/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:18.720677+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-8/hadiths-p1.json",
+      "sha256": "538edbe1a6130d5f0dd4cf27944a1ee844007bc3efc0f0d5e2a0c0238fc6e793",
+      "byte_size": 403553,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/8/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:19.132892+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-8/hadiths-p2.json",
+      "sha256": "535ce0df7875b4fb796e3c483ffdf16d91b757a2b06dbeac0c28f263aeb0ffba",
+      "byte_size": 266858,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/8/hadiths?limit=100&page=2",
+      "request_params": {
+        "limit": 100,
+        "page": 2
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:19.422809+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-9/hadiths-p1.json",
+      "sha256": "c781772203795f1e78627bedb67fd669b8f1685eccbf56b15f2acf2050033761",
+      "byte_size": 299521,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/9/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:19.856087+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-10/hadiths-p1.json",
+      "sha256": "fa680d909894cacecb67ec93b9fd205449577beb153144d0e2ee54e50c802516",
+      "byte_size": 393546,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/10/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:20.204797+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-10/hadiths-p2.json",
+      "sha256": "ef6ff3666c68994842a1559e2b0398539134ffe8ef07981e5dcff56205af3320",
+      "byte_size": 372378,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/10/hadiths?limit=100&page=2",
+      "request_params": {
+        "limit": 100,
+        "page": 2
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:20.525651+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-10/hadiths-p3.json",
+      "sha256": "8e5966cc678117f2bfec6bffcf45730c5ffd85066d58a3a60e6633053f1e2257",
+      "byte_size": 283559,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/10/hadiths?limit=100&page=3",
+      "request_params": {
+        "limit": 100,
+        "page": 3
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:20.878382+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-11/hadiths-p1.json",
+      "sha256": "8639388ee4467aaa77b2a9d933402768a30c2631dde6c6de2d2f30fb383903de",
+      "byte_size": 245074,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/11/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:21.307338+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-12/hadiths-p1.json",
+      "sha256": "cc4e09cffc21964ae82e2e2743ddb9748fc762009167aed302813e8ee7bc723d",
+      "byte_size": 27495,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/12/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:21.591091+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-13/hadiths-p1.json",
+      "sha256": "2ce658b5cc88008ccdc93a306001fe7787e254a6cbf3d4a55ece7630df78f572",
+      "byte_size": 159206,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/13/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:22.005763+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-14/hadiths-p1.json",
+      "sha256": "806bbfc21d70c76cae67f17e6238233bba8f889c2211250e1dbff6bae881a258",
+      "byte_size": 46564,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/14/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:22.280153+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-15/hadiths-p1.json",
+      "sha256": "71277a53943484fc08c25803aa9730e8976d9c3301cb97fae272d0327d69bf90",
+      "byte_size": 152235,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/15/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:22.642179+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-16/hadiths-p1.json",
+      "sha256": "9f104d34f47277c8e7ccc60412f5fdf4882146e1b06be0770ad8c2f558244423",
+      "byte_size": 129637,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/16/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:26.279784+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-17/hadiths-p1.json",
+      "sha256": "a1fc750848b139f903aef4122612c10d65a93e9a2304cd853318531e9b86616c",
+      "byte_size": 38970,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/17/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:26.590237+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-18/hadiths-p1.json",
+      "sha256": "5928a5e0d874bdb53d9049824c385425185f69c4a57522c7b829c89dce1d2783",
+      "byte_size": 126529,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/18/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:26.964255+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-19/hadiths-p1.json",
+      "sha256": "d22b3a37bbb5d3bf1154a2731b8f7f424b961b04992160b878166621f857bed6",
+      "byte_size": 248428,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/19/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:30.606971+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-20/hadiths-p1.json",
+      "sha256": "20e04a847abe51954ef8b2e60286e3b38478bb84a3283d0c179687698de5341e",
+      "byte_size": 28638,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/20/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:30.892519+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-21/hadiths-p1.json",
+      "sha256": "e5fcde80ab883fd3bfd74766e0cf663d8562a5a13fd190c9e764e9948fdbf9f6",
+      "byte_size": 117111,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/21/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:31.320856+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-22/hadiths-p1.json",
+      "sha256": "a34d47d9b7aefc9bb8f7a1e1e60f4588beef4f32fe5e474ee7e76a58df35c520",
+      "byte_size": 69644,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/22/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:31.624370+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-23/hadiths-p1.json",
+      "sha256": "7b99716366853070892f0c6fe4b4b879fb3684ee841d4c86c47c0658610e91d1",
+      "byte_size": 403055,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/23/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:32.013639+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-23/hadiths-p2.json",
+      "sha256": "4dd0565e4a2fb195f0495666f44db609064994d735270e751e751b68c4e41d41",
+      "byte_size": 238806,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/23/hadiths?limit=100&page=2",
+      "request_params": {
+        "limit": 100,
+        "page": 2
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:32.352549+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-24/hadiths-p1.json",
+      "sha256": "42dda4c7ea244a40000c04f2cddf81b87be65bfb9f2ce07ebae2a0f5a3a4a0eb",
+      "byte_size": 464222,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/24/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:36.150550+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-24/hadiths-p2.json",
+      "sha256": "3c8849811da7b1c041ab8b3661b7eb2dc3d7cf8d9f4217028bd7e5b2efe868bb",
+      "byte_size": 37119,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/24/hadiths?limit=100&page=2",
+      "request_params": {
+        "limit": 100,
+        "page": 2
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:36.411682+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-25/hadiths-p1.json",
+      "sha256": "dc69c630bc96696d5d1bf8ac7e7604b01f4928ad293a9140b32fdaea472cfc49",
+      "byte_size": 392310,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/25/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:36.781531+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-25/hadiths-p2.json",
+      "sha256": "df37bb0389c12964c27adb603131e373bd530f831f8a40b1172a0196c8fad880",
+      "byte_size": 415459,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/25/hadiths?limit=100&page=2",
+      "request_params": {
+        "limit": 100,
+        "page": 2
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:37.136507+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-25/hadiths-p3.json",
+      "sha256": "b07d87a81cad7560113e6d581944263c0d797a51e880f20ad599a7b98a5bb79c",
+      "byte_size": 183827,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/25/hadiths?limit=100&page=3",
+      "request_params": {
+        "limit": 100,
+        "page": 3
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:40.743305+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-26/hadiths-p1.json",
+      "sha256": "29ba32c7f7095002094c026cc8194e06f617a63c7fee2f9cf219cecb4c5fe0ae",
+      "byte_size": 135509,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/26/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:41.151433+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-27/hadiths-p1.json",
+      "sha256": "c5b2c8016e665161da5eda332eb13968e8067eafab86b28f8ed66b2b2502ea33",
+      "byte_size": 56115,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/27/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:41.482888+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-28/hadiths-p1.json",
+      "sha256": "07efd2b73948cabda45a4161af3687af91b9774a8af8a60f5f56279f2767adbf",
+      "byte_size": 187179,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/28/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:41.817653+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-29/hadiths-p1.json",
+      "sha256": "aaba08ae73c550522c4e699b98c67c64aa517742d2690583ef92d3ec7e9fa891",
+      "byte_size": 84767,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/29/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:42.173726+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-30/hadiths-p1.json",
+      "sha256": "bbbb306cbd963f7c77c5ad1872755eafaab88891c010357a84e7d0e92bb4f2ca",
+      "byte_size": 387834,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/30/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:45.806173+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-30/hadiths-p2.json",
+      "sha256": "557fd314b459438028c0e342ae484fcc5651c4dd2161ed1ddef3bccd5df1f479",
+      "byte_size": 34791,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/30/hadiths?limit=100&page=2",
+      "request_params": {
+        "limit": 100,
+        "page": 2
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:46.046648+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-31/hadiths-p1.json",
+      "sha256": "4fb7480bf7a361a60f45469303ba06721e4836f311050a69ac6d89cea3b0e8eb",
+      "byte_size": 25016,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/31/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:46.406185+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-32/hadiths-p1.json",
+      "sha256": "0e4c69b0f97e51f9ad78fe4c2bbc6cdad9e8449f26f4af1a5582a95b84d2b6c8",
+      "byte_size": 41766,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/32/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:46.742562+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-33/hadiths-p1.json",
+      "sha256": "21bda9d7726e9624801a2dcb58546ea0bbaafa2af660da6ac6f278d3fe14df33",
+      "byte_size": 90333,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/33/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:47.103440+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-34/hadiths-p1.json",
+      "sha256": "d0deeb62f27507e55f56719231c239146de9d08b645ede64ab0e2cc554b198a3",
+      "byte_size": 392339,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/34/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:50.800353+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-34/hadiths-p2.json",
+      "sha256": "8c443533bb076e70c24d73036e42de1565cbff3b9ab31ca795b30654d2c5535e",
+      "byte_size": 302606,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/34/hadiths?limit=100&page=2",
+      "request_params": {
+        "limit": 100,
+        "page": 2
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:51.093016+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-35/hadiths-p1.json",
+      "sha256": "f192769f08f8c48754e208102f590167f9d245d06a8698600c43ded63f7d2e4d",
+      "byte_size": 53518,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/35/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:51.484830+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-36/hadiths-p1.json",
+      "sha256": "d65d2367d2ac22fca5b81e3017e3344f09573da99992e0984113b98f60d5ad68",
+      "byte_size": 11924,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/36/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:51.797182+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-37/hadiths-p1.json",
+      "sha256": "09d94c22aa4bf4ab953d9eb6ad25a0214cba1d843971ef2e83b0057ca11e296e",
+      "byte_size": 115009,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/37/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:55.382648+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-38/hadiths-p1.json",
+      "sha256": "7836aaf2c76613232fb5798b0a75bc4563de0e5732e53a9cf036eaf82ccf452d",
+      "byte_size": 11514,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/38/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:55.685109+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-39/hadiths-p1.json",
+      "sha256": "19babd606f69bcd78841f20ac1aa40a44238332f34a69ca7136bc74973c7624f",
+      "byte_size": 71086,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/39/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:56.099250+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-40/hadiths-p1.json",
+      "sha256": "69a75c21488f33d930e5484b4424d88e4b3a5a425c27cd08fa79abf57dc88d97",
+      "byte_size": 105069,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/40/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:56.362657+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-41/hadiths-p1.json",
+      "sha256": "51d574568b92a7f97f3d9a1bff22d70f3215fc4bc8b00ca95b419b4c8e7ee033",
+      "byte_size": 126273,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/41/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:30:56.715020+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-42/hadiths-p1.json",
+      "sha256": "168e3aedaaf190315472737c7d6cbc6f5257de39b24ee182210f8cb977e8a840",
+      "byte_size": 132318,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/42/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:00.368138+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-43/hadiths-p1.json",
+      "sha256": "c7d257c66b0c5aef0792fb760ce9b149ced80aba0ed37bedd42ea15b8e0dd808",
+      "byte_size": 96879,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/43/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:00.708071+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-44/hadiths-p1.json",
+      "sha256": "c1e7ca56c4f431c3af5c0095393c4104e18a7bfdf664674438d40e52d1c10b41",
+      "byte_size": 70720,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/44/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:01.035031+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-45/hadiths-p1.json",
+      "sha256": "5ce32d9c484ccc12f7193b7b616d1a7d7738409acf2c3393e133a21cf1adaf4b",
+      "byte_size": 73917,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/45/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:01.371719+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-46/hadiths-p1.json",
+      "sha256": "82e2fbfc251e0e9c93131b6ea5e1a609248ac738773c4d072582359caa21a5cf",
+      "byte_size": 192644,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/46/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:01.735960+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-47/hadiths-p1.json",
+      "sha256": "f8abd19640b7a283457895d9b9747f33ccd54486c2935209bb948d0efacac10b",
+      "byte_size": 104231,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/47/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:02.080918+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-48/hadiths-p1.json",
+      "sha256": "0003bc6705f4b87240052b2a0009b7af16524cb690d23a54f3eef4a43820a315",
+      "byte_size": 30824,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/48/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:02.406819+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-49/hadiths-p1.json",
+      "sha256": "fa64a38bd665f2f6e92569ad6287981bf6ee2d85b973f2e03e3bb5ac87afad58",
+      "byte_size": 158351,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/49/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:05.965153+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-50/hadiths-p1.json",
+      "sha256": "9b5ec5508f00e890745d8f13b356ac89310c2c504630966c2e55f55743ab6daf",
+      "byte_size": 37120,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/50/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:06.336251+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-51/hadiths-p1.json",
+      "sha256": "e125c0088f1169b1506b3dd55c89c930704bb3a51706f556f14fa3d8427e998b",
+      "byte_size": 280496,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/51/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:06.748504+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-52/hadiths-p1.json",
+      "sha256": "7558d6b1086faa2f298e1c99f8754efe1e88d703b529db86cb7dd4a3d80382ef",
+      "byte_size": 278476,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/52/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:07.072456+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-53/hadiths-p1.json",
+      "sha256": "ffb9d111722252bcdecf676a6e2c2b704717605a3dc901217f0001dfda5e4b86",
+      "byte_size": 120267,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/53/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:07.377785+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-54/hadiths-p1.json",
+      "sha256": "75687dc5e8fe8e09bfb5e5112aee0c3cd5b418d04dafd55f0417453ef7de3c7d",
+      "byte_size": 215618,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/54/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:10.987864+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-55/hadiths-p1.json",
+      "sha256": "3c1d047a28fc303b02c9fc5c07ff34869b400298d2d37cd1d7ee5dd94ea0d513",
+      "byte_size": 204261,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/55/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:11.337616+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-56/hadiths-p1.json",
+      "sha256": "be961bf9bb9e7ee8759f11d28e633b67d5fb78d9550505ef9b2b60f862208af8",
+      "byte_size": 395107,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/56/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:11.930044+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-56/hadiths-p2.json",
+      "sha256": "7a655b5f64fafdbe2144f693671c6315aad721f5d71f49566b15662e158adc47",
+      "byte_size": 450505,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/56/hadiths?limit=100&page=2",
+      "request_params": {
+        "limit": 100,
+        "page": 2
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:12.256670+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-56/hadiths-p3.json",
+      "sha256": "3864bf168407ba6176618069ef30df9a261b18e7d3ea8f57442208cb065f35b2",
+      "byte_size": 429182,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/56/hadiths?limit=100&page=3",
+      "request_params": {
+        "limit": 100,
+        "page": 3
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:15.791905+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-57/hadiths-p1.json",
+      "sha256": "d624048c31d7d016f8ee5e45f3f77171fcccb4c824fbb7876256c59129d733c1",
+      "byte_size": 390721,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/57/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:16.283399+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-58/hadiths-p1.json",
+      "sha256": "14e9d3c5f6f2532a72fdab60eff58d6fdc2d7705aee523ee74b2e2690449061a",
+      "byte_size": 172435,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/58/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:16.581306+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-59/hadiths-p1.json",
+      "sha256": "dd38cdfcf4505b051851d9c0f0bd65eea9de60af3463ce7406fc6c1cedfada44",
+      "byte_size": 399431,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/59/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:16.960990+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-59/hadiths-p2.json",
+      "sha256": "7830ec9def29a110e2f0d5f5f520016b4b4bf64ef9e1c064a808d7e768727419",
+      "byte_size": 113409,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/59/hadiths?limit=100&page=2",
+      "request_params": {
+        "limit": 100,
+        "page": 2
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:17.297556+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-60/hadiths-p1.json",
+      "sha256": "05ac250448cbbe6c3d5d5aac1836d26511cd5231220b1ae78027968414706a8a",
+      "byte_size": 582995,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/60/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:17.969433+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-60/hadiths-p2.json",
+      "sha256": "0b1331f199b3e4510a0c67efaeaad4748837bda10fefb2c34d3bb8be52040f55",
+      "byte_size": 267239,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/60/hadiths?limit=100&page=2",
+      "request_params": {
+        "limit": 100,
+        "page": 2
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:21.510571+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-61/hadiths-p1.json",
+      "sha256": "c747f17fdc5307a1612739e974beb553f1c1eefb9ec3c858670df7413b36f310",
+      "byte_size": 408912,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/61/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:21.938358+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-61/hadiths-p2.json",
+      "sha256": "e2a2ae18b0815c7b7479b01ca9707f70f31c3ed3b1c0b7f1ed04c375949172ec",
+      "byte_size": 248581,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/61/hadiths?limit=100&page=2",
+      "request_params": {
+        "limit": 100,
+        "page": 2
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:22.224829+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-62/hadiths-p1.json",
+      "sha256": "e0c27891101f82aceaae9514174eb5986d9109cb88fd37e21cd473c0594528d6",
+      "byte_size": 536106,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/62/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:22.789549+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-62/hadiths-p2.json",
+      "sha256": "fdb2c62bcc223f94fd38977b564fe7f97621f60e6ca9d534a77e6bc964c1c48e",
+      "byte_size": 66333,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/62/hadiths?limit=100&page=2",
+      "request_params": {
+        "limit": 100,
+        "page": 2
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:23.029183+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-63/hadiths-p1.json",
+      "sha256": "b03d9d46093331a23f709c730e15e00422147ea65686281da3c68b59c1493b84",
+      "byte_size": 449555,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/63/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:23.465193+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-63/hadiths-p2.json",
+      "sha256": "af36b1b75f7dd91bc6008536d63b17cbf29227e78d84adc72cdd58165b2c8068",
+      "byte_size": 442458,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/63/hadiths?limit=100&page=2",
+      "request_params": {
+        "limit": 100,
+        "page": 2
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:23.780498+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-64/hadiths-p1.json",
+      "sha256": "99ac81d4f904547b763615c2b043e16ed8586d54bd543ad16816060b6b9362c6",
+      "byte_size": 516267,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/64/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:27.460453+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-64/hadiths-p2.json",
+      "sha256": "17859a157c996e439cb5786c724cf0d6e440cbd1f059055a6821a2747554fcd1",
+      "byte_size": 568854,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/64/hadiths?limit=100&page=2",
+      "request_params": {
+        "limit": 100,
+        "page": 2
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:27.959727+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-64/hadiths-p3.json",
+      "sha256": "bfd9f83bf83d1d45c29b18db36adf2bce92068cfa8906fd1ba3ac81cb4c1789c",
+      "byte_size": 444133,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/64/hadiths?limit=100&page=3",
+      "request_params": {
+        "limit": 100,
+        "page": 3
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:28.281710+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-64/hadiths-p4.json",
+      "sha256": "aee47fc709c4a59f5179534acaa5eacfcea1c45b4d6eca822546430c35eebfb3",
+      "byte_size": 569627,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/64/hadiths?limit=100&page=4",
+      "request_params": {
+        "limit": 100,
+        "page": 4
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:29.031716+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-64/hadiths-p5.json",
+      "sha256": "6ade0330d9ae93492ff6ee071214022a5ca5111e8d3b4e8cf2e143a661672297",
+      "byte_size": 481067,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/64/hadiths?limit=100&page=5",
+      "request_params": {
+        "limit": 100,
+        "page": 5
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:29.319660+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-65/hadiths-p1.json",
+      "sha256": "b1d06da411238a9652099febe3091f4981ba30a458ef0088dd0ffdb675bdf8e3",
+      "byte_size": 549988,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/65/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:33.200075+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-65/hadiths-p2.json",
+      "sha256": "18415e4a497ac5b99784a156216ed8f734069aec2509ee229e6bbf0a37010b71",
+      "byte_size": 509469,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/65/hadiths?limit=100&page=2",
+      "request_params": {
+        "limit": 100,
+        "page": 2
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:33.586383+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-65/hadiths-p3.json",
+      "sha256": "97fa88e34d3e9106118f5ca2abd154f5d93bac3f51447e0ada9504e414930450",
+      "byte_size": 725637,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/65/hadiths?limit=100&page=3",
+      "request_params": {
+        "limit": 100,
+        "page": 3
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:34.174510+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-65/hadiths-p4.json",
+      "sha256": "22fbdf8957f67911b8118eda7b64e92c5fac7e168f9ddb5d7fa52fe2396e969d",
+      "byte_size": 470340,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/65/hadiths?limit=100&page=4",
+      "request_params": {
+        "limit": 100,
+        "page": 4
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:34.544579+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-65/hadiths-p5.json",
+      "sha256": "9d11a60e9e0d93692070abf70d1000a93a8441d4e01cc0bfc9f825c6d67aaa3d",
+      "byte_size": 499204,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/65/hadiths?limit=100&page=5",
+      "request_params": {
+        "limit": 100,
+        "page": 5
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:34.854690+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-66/hadiths-p1.json",
+      "sha256": "803d3f8e9206c857d48d5630ab7d3a31a44668128c67f87ce7bcd0aeb5441095",
+      "byte_size": 355375,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/66/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:38.719005+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-67/hadiths-p1.json",
+      "sha256": "3da73c87b8e2badc6a0e14fee0e4fb7330ad7c223bcc7f1f44ddafcec903eeb0",
+      "byte_size": 435224,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/67/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:39.060043+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-67/hadiths-p2.json",
+      "sha256": "20947b82aed7600ece403763b2fbf53d30989f5f34f6c65d4b3fc7322a867284",
+      "byte_size": 364241,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/67/hadiths?limit=100&page=2",
+      "request_params": {
+        "limit": 100,
+        "page": 2
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:39.465979+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-68/hadiths-p1.json",
+      "sha256": "d5cb2b67a969a365ff29cac18ed6bfb2605bf02d7d2b03a2973751126b28aa9e",
+      "byte_size": 400046,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/68/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:39.875829+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-69/hadiths-p1.json",
+      "sha256": "8f1dd035d889a312681c9d7879516f86fe8db5087e40d1aa4f404a4ecb9e1951",
+      "byte_size": 107242,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/69/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:40.175119+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-70/hadiths-p1.json",
+      "sha256": "1d918ac713de197f59687ddc20aecac3770b5babc0014803b880f293d0b7c9a2",
+      "byte_size": 352836,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/70/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:40.712122+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-71/hadiths-p1.json",
+      "sha256": "7c76c6eff98c307b3e5f617018814a30831c7268a880e7084f5354be4fb3f14d",
+      "byte_size": 34216,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/71/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:40.999611+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-72/hadiths-p1.json",
+      "sha256": "f610efcf8dce7a7ee4580e4061ee499ec7f485210f5e7a98836459907ab32b37",
+      "byte_size": 257302,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/72/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:44.640268+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-73/hadiths-p1.json",
+      "sha256": "26d22ff847a80c51ee95323258346c8709fea10b75c6eee884cf9b1529147942",
+      "byte_size": 114763,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/73/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:44.950299+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-74/hadiths-p1.json",
+      "sha256": "b2a17f4915275dec724a1d060f375e0c838aee6571fffe17a0ed8a0b807f2098",
+      "byte_size": 224073,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/74/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:45.316658+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-75/hadiths-p1.json",
+      "sha256": "d2880fac17428c5125127f4cd3010c2f281e52fa4559464e4faf247b92c62883",
+      "byte_size": 160079,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/75/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:45.665540+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-76/hadiths-p1.json",
+      "sha256": "9cb63bfa1734d4c78e36c403f2a1c5e12cf1ef38c92f8cc56b8443f123e7521d",
+      "byte_size": 376409,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/76/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:49.281067+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-77/hadiths-p1.json",
+      "sha256": "3d72876d491133905ac5b91bef4cba5464fa3f841eb26e3a0418d10a984d5e86",
+      "byte_size": 374567,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/77/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:49.784946+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-77/hadiths-p2.json",
+      "sha256": "549f1f4f3285e7ccac5316d0122171370c01a270efde1ace87f1d891e1c3ff52",
+      "byte_size": 250910,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/77/hadiths?limit=100&page=2",
+      "request_params": {
+        "limit": 100,
+        "page": 2
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:50.073606+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-78/hadiths-p1.json",
+      "sha256": "a7df022ff16fe7298218d76090c0acef5da0e4964b4648514ed78b7ee154e61d",
+      "byte_size": 377423,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/78/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:50.488353+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-78/hadiths-p2.json",
+      "sha256": "e6648571b136388b9dcf94a6362d1723b1c39f10ddbb5c3b5853ed9070a67ebb",
+      "byte_size": 441477,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/78/hadiths?limit=100&page=2",
+      "request_params": {
+        "limit": 100,
+        "page": 2
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:50.815835+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-78/hadiths-p3.json",
+      "sha256": "53bf35a73c203c675941ab3c236b5b06ab3b774e9d844f3d8a4f6bf439ad4885",
+      "byte_size": 186102,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/78/hadiths?limit=100&page=3",
+      "request_params": {
+        "limit": 100,
+        "page": 3
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:54.396805+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-79/hadiths-p1.json",
+      "sha256": "57ac2e30c689ba65d6e437ca50c1ff117babb69aa370e07ce79c1f80f6e85756",
+      "byte_size": 326249,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/79/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:54.855473+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-80/hadiths-p1.json",
+      "sha256": "a3d4edfe9b794fdd7047dcb9905a7ae4f7c31e1d75223ab56c37cde6ff137ff7",
+      "byte_size": 408451,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/80/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:55.222151+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-80/hadiths-p2.json",
+      "sha256": "bb7a7585cb2ff8ae12ce8ef14337b4ac546e8327cf6183f7b744236cf95bc0ef",
+      "byte_size": 29295,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/80/hadiths?limit=100&page=2",
+      "request_params": {
+        "limit": 100,
+        "page": 2
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:55.499316+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-81/hadiths-p1.json",
+      "sha256": "19f81d97fe77371afd7e4a7aa0aecf004c8606f069b92b0c6a0fbfe85b246053",
+      "byte_size": 404995,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/81/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:55.919532+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-81/hadiths-p2.json",
+      "sha256": "c3632f31dc659774c9b33e597e4c05f2d1db123f4248248eabc1e059de7e6759",
+      "byte_size": 319218,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/81/hadiths?limit=100&page=2",
+      "request_params": {
+        "limit": 100,
+        "page": 2
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:56.314780+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-82/hadiths-p1.json",
+      "sha256": "06c02d9e5cf622525499e94a9149060b2481109fa00ed257dfe1a236c454dd66",
+      "byte_size": 108028,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/82/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:56.671898+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-83/hadiths-p1.json",
+      "sha256": "e7573c36ad296173e9173acf7b3421667f1be970ee8a8f058dcc2d832875a6ee",
+      "byte_size": 356807,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/83/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:57.043104+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-84/hadiths-p1.json",
+      "sha256": "616eda217ca8e8965319a8bd2a484050c980ab4cabaad12aa3ffdc7bde5aa067",
+      "byte_size": 75987,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/84/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:57.338716+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-85/hadiths-p1.json",
+      "sha256": "5c77b69d9aa98a3a0082fd482e3152e7e911f20a55f8280c7c58dcc6feb2f326",
+      "byte_size": 181941,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/85/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:57.749698+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-86/hadiths-p1.json",
+      "sha256": "92623520ea6db848cc4471705c04c1b1f4b03d391ded033cb8b31b0261c802a1",
+      "byte_size": 374996,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/86/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:31:58.108672+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-87/hadiths-p1.json",
+      "sha256": "adf7fe4abf5203e8077fcf6d88b90d42d716cf65c5bb9370975c445d6c1c856e",
+      "byte_size": 233487,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/87/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:32:01.699361+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-88/hadiths-p1.json",
+      "sha256": "153765573bb2232c76ae02e9b8ce149015925a4b0a0ed799e716e460563db3b2",
+      "byte_size": 115694,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/88/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:32:05.256635+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-89/record-2.json",
+      "sha256": "b0dc9ce505d0a99c3ccbd117c5880e3abafd124fb29607e638e477cf6954de2e",
+      "byte_size": 3871,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/89/hadiths?limit=1&page=2",
+      "request_params": {
+        "limit": 1,
+        "page": 2
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:32:10.739473+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-89/record-3.json",
+      "sha256": "7a1a224e66ce94ba0f6ee573cf504ea89d6847857c7cc820a3246037f55c3089",
+      "byte_size": 2737,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/89/hadiths?limit=1&page=3",
+      "request_params": {
+        "limit": 1,
+        "page": 3
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:32:11.056338+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-89/record-4.json",
+      "sha256": "c3fbe6c3231d43290b0f68aa8a7231ad4791ea2b1bf7abf1be260ceabffbf384",
+      "byte_size": 5819,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/89/hadiths?limit=1&page=4",
+      "request_params": {
+        "limit": 1,
+        "page": 4
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:32:11.460542+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-89/record-5.json",
+      "sha256": "2ad7251fbc68c6fef7ec422529655c86d5bc14e48611538304a06e264232488e",
+      "byte_size": 6352,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/89/hadiths?limit=1&page=5",
+      "request_params": {
+        "limit": 1,
+        "page": 5
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:32:11.748320+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-89/record-6.json",
+      "sha256": "ec86a704d746fee171e3f70d45d985b3e8d6a988554f650a6ee00cb9c26b39e0",
+      "byte_size": 2873,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/89/hadiths?limit=1&page=6",
+      "request_params": {
+        "limit": 1,
+        "page": 6
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:32:12.172168+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-89/record-7.json",
+      "sha256": "b2f78d177db70b51984a89367e2eeab5d17be7c98d44e47fcb06fb584f123633",
+      "byte_size": 2912,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/89/hadiths?limit=1&page=7",
+      "request_params": {
+        "limit": 1,
+        "page": 7
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:32:12.422649+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-89/record-8.json",
+      "sha256": "0c4117106d0e554a7874f0bc7327b4c7f72bbdf52b234576673959d8f8bd49a3",
+      "byte_size": 3575,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/89/hadiths?limit=1&page=8",
+      "request_params": {
+        "limit": 1,
+        "page": 8
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:32:12.755799+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-89/record-9.json",
+      "sha256": "44ccdadcabaee012783132c7213146ed511e0d43ac94e2345ca0a60633b00253",
+      "byte_size": 4710,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/89/hadiths?limit=1&page=9",
+      "request_params": {
+        "limit": 1,
+        "page": 9
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:32:13.099046+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-89/record-10.json",
+      "sha256": "204641cd6a9a2c8a631c393713f2674f48e05b002099245af8fefa77f255e431",
+      "byte_size": 4706,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/89/hadiths?limit=1&page=10",
+      "request_params": {
+        "limit": 1,
+        "page": 10
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:32:16.787926+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-89/record-11.json",
+      "sha256": "f031d6172d4e6150d1b0e8953a57d3128781ee933e8e85a9758b4a7a1125bb4f",
+      "byte_size": 4390,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/89/hadiths?limit=1&page=11",
+      "request_params": {
+        "limit": 1,
+        "page": 11
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:32:17.096908+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-89/record-12.json",
+      "sha256": "bb5bc0740cd61d70133c4e9ffa12166d27eaac75ae29b95c4050570a42638611",
+      "byte_size": 3199,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/89/hadiths?limit=1&page=12",
+      "request_params": {
+        "limit": 1,
+        "page": 12
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:32:17.508064+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-89/record-13.json",
+      "sha256": "791730b1aeafda6e1db7b4b493eee67ef5244ae7e19f6997fa2c9aee17dc3f06",
+      "byte_size": 3980,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/89/hadiths?limit=1&page=13",
+      "request_params": {
+        "limit": 1,
+        "page": 13
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:32:21.047101+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-90/hadiths-p1.json",
+      "sha256": "fb5247422fd836506c0978e62aec8874d6d7ea2d46cd122a0be968c7d220d962",
+      "byte_size": 130352,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/90/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:32:21.408854+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-91/hadiths-p1.json",
+      "sha256": "663516a8a45a5cac2897911df99158e2609f27d42861c1c502d46c6182d04c59",
+      "byte_size": 311114,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/91/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:32:21.817732+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-92/hadiths-p1.json",
+      "sha256": "9ec07f10c1597dd2fa78803234dbaef5f0f970f731820351eea2c73efdf80cf9",
+      "byte_size": 332862,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/92/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:32:22.169111+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-93/hadiths-p1.json",
+      "sha256": "0a33045ce934a4e77b698eb7d481691d050eab7b9f214c309750ff5b2d917e3f",
+      "byte_size": 384957,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/93/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:32:22.549556+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-94/hadiths-p1.json",
+      "sha256": "adc7c56fe96bc9652e3bf571f0cbd1d4baeadfa96baae3ddbf599690ec72befa",
+      "byte_size": 78748,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/94/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:32:22.834955+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-95/hadiths-p1.json",
+      "sha256": "58c59b36e7334a40e93af2c2ba954693883f398c57fa713017d7eaddd17a35fe",
+      "byte_size": 96158,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/95/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:32:23.179045+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-6.json",
+      "sha256": "3b52c6b2aba7e680e0b32808c365ca7c6503a4771a95526d78f8f47f606ff771",
+      "byte_size": 4288,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=6",
+      "request_params": {
+        "limit": 1,
+        "page": 6
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:32:45.895104+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-7.json",
+      "sha256": "ae4a41254772818e4d96a463cb4b9d6633553014d03d56c58e342b821ceb2ea4",
+      "byte_size": 3484,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=7",
+      "request_params": {
+        "limit": 1,
+        "page": 7
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:32:46.271559+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-8.json",
+      "sha256": "1a5d4a7585e3fe94fd4031f2ce9f9eca033233ddf261bfe6e3c609003649591c",
+      "byte_size": 3726,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=8",
+      "request_params": {
+        "limit": 1,
+        "page": 8
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:32:46.582222+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-9.json",
+      "sha256": "f886707316e2b41c954a43740b2a546bcef2dc75ecdc74ac7b715df1b4f17b12",
+      "byte_size": 3065,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=9",
+      "request_params": {
+        "limit": 1,
+        "page": 9
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:32:46.920313+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-10.json",
+      "sha256": "113d13d1760a8caa2cf1b1fee4bbe6df2cca72e210cd1740a76778a40ccd7e16",
+      "byte_size": 2999,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=10",
+      "request_params": {
+        "limit": 1,
+        "page": 10
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:32:47.254961+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-11.json",
+      "sha256": "95d6401075b383378e3b444f95acefa1aacecb285867f051846639d610f4e069",
+      "byte_size": 2320,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=11",
+      "request_params": {
+        "limit": 1,
+        "page": 11
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:32:47.620157+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-12.json",
+      "sha256": "300c762869fcc2aae8559df213013071e4ab3a7e845214c414ff4da712e5df37",
+      "byte_size": 3080,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=12",
+      "request_params": {
+        "limit": 1,
+        "page": 12
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:32:47.942753+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-13.json",
+      "sha256": "f321bfecb9b871015e0b4a3b639f906640f637a245260e3db112a262fd061b00",
+      "byte_size": 9540,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=13",
+      "request_params": {
+        "limit": 1,
+        "page": 13
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:32:48.320770+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-14.json",
+      "sha256": "030558cc1a3b9ef5e81d55a7c824774a15d040e46e6077ca14f690375b3a997a",
+      "byte_size": 2511,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=14",
+      "request_params": {
+        "limit": 1,
+        "page": 14
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:32:48.676362+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-15.json",
+      "sha256": "73d04857261eab79019cda7c82f8afc48a7bf1894ac113b83194b66484408c6e",
+      "byte_size": 5239,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=15",
+      "request_params": {
+        "limit": 1,
+        "page": 15
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:32:49.034677+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-16.json",
+      "sha256": "374d892216879bcf0541cd38bc29dcdaecfb1ffbf0bfdf44a2cd70c93f4cee2d",
+      "byte_size": 7592,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=16",
+      "request_params": {
+        "limit": 1,
+        "page": 16
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:32:49.306937+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-17.json",
+      "sha256": "e44612b033a4151a7b038420abc7bb7e99049658e8e3d1d0d973c407d4dc0ad0",
+      "byte_size": 8294,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=17",
+      "request_params": {
+        "limit": 1,
+        "page": 17
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:32:49.637087+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-18.json",
+      "sha256": "6edfd179f07ddae80162ba2d3794a4fe36c2df75aa5db87140851bdf8d2da4ab",
+      "byte_size": 7904,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=18",
+      "request_params": {
+        "limit": 1,
+        "page": 18
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:32:50.059168+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-19.json",
+      "sha256": "0ceb1b41d495dab9445a14cb66ea7203168da930ae209063bfd422ff3e7bfcb1",
+      "byte_size": 3246,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=19",
+      "request_params": {
+        "limit": 1,
+        "page": 19
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:32:50.366455+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-20.json",
+      "sha256": "78cb2c088bbdf46814ca6f860560a448c6fce04a5c8975321c8b5b6834893d58",
+      "byte_size": 2894,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=20",
+      "request_params": {
+        "limit": 1,
+        "page": 20
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:32:50.673984+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-21.json",
+      "sha256": "a0601d78abef73666b9055a4cb8adad92fee9c2a3b97ca7072a9adc0b0e2cde0",
+      "byte_size": 5831,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=21",
+      "request_params": {
+        "limit": 1,
+        "page": 21
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:32:51.089348+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-22.json",
+      "sha256": "d3420598270f57f1791cd7c662932f0a2bfc7a3e5cf667a6ed18b55a9989c640",
+      "byte_size": 4792,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=22",
+      "request_params": {
+        "limit": 1,
+        "page": 22
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:32:51.391220+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-23.json",
+      "sha256": "b191017876e30d0d16a7db99f9acc5e687bb8747b4ff69e64dbccd976bac86c2",
+      "byte_size": 5867,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=23",
+      "request_params": {
+        "limit": 1,
+        "page": 23
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:32:54.929723+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-24.json",
+      "sha256": "fbe794ad8b63b7561645fbc3f64a2921b51ab9bc4c9373465a94c5bd4d05105f",
+      "byte_size": 1969,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=24",
+      "request_params": {
+        "limit": 1,
+        "page": 24
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:32:58.559309+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-25.json",
+      "sha256": "fea03f4e04a448cfbb54e1865ea91f377c65576c8567439d33a16d9a0086537b",
+      "byte_size": 9924,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=25",
+      "request_params": {
+        "limit": 1,
+        "page": 25
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:32:58.887919+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-26.json",
+      "sha256": "bf0ef9d10411aaabee1360ffbe4560f020fafa1e0f174755406f7c075deff7d2",
+      "byte_size": 2965,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=26",
+      "request_params": {
+        "limit": 1,
+        "page": 26
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:32:59.174403+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-27.json",
+      "sha256": "73f66cf7c205018d2b1ffe63be1257ced853c3f5a96f9bf7dfbb86ce3cf5184b",
+      "byte_size": 2809,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=27",
+      "request_params": {
+        "limit": 1,
+        "page": 27
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:32:59.492365+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-28.json",
+      "sha256": "d3d7d9b7726357d21ea084f34c113740589fecbe0794f9be679b0a4c8c232add",
+      "byte_size": 5611,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=28",
+      "request_params": {
+        "limit": 1,
+        "page": 28
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:32:59.841381+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-29.json",
+      "sha256": "c5e8c7a20e4f03ec167c74ca0b0a380916d133ddb20a83126aed9e606ff97760",
+      "byte_size": 3260,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=29",
+      "request_params": {
+        "limit": 1,
+        "page": 29
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:03.620542+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-30.json",
+      "sha256": "7847e501100ea6e1dd61ba5708fe5cfabcb887a5677c75566a1d1496ff82ef3e",
+      "byte_size": 4805,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=30",
+      "request_params": {
+        "limit": 1,
+        "page": 30
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:03.986965+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-31.json",
+      "sha256": "43ab1cd4d74f4231b202dc185a6466a4d73f50a5a97a22b31cc23a0d44e6ab15",
+      "byte_size": 8101,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=31",
+      "request_params": {
+        "limit": 1,
+        "page": 31
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:04.293284+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-32.json",
+      "sha256": "53fd0c8951cdd29a825af874d9edfba16ac7708b6a521a65f812a541ddc6d172",
+      "byte_size": 3843,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=32",
+      "request_params": {
+        "limit": 1,
+        "page": 32
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:04.703676+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-33.json",
+      "sha256": "0e3fda167317403ce46110ba2cbb020bda5f99165d51c55c77809d13978ec4ca",
+      "byte_size": 6897,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=33",
+      "request_params": {
+        "limit": 1,
+        "page": 33
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:04.962572+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-34.json",
+      "sha256": "3c84eaf23aaaad42fa041aa64ef32f7eab0d357e596d019fdff66bc9d8636bc3",
+      "byte_size": 6328,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=34",
+      "request_params": {
+        "limit": 1,
+        "page": 34
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:05.298422+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-35.json",
+      "sha256": "11c62342961d62fab4c09ae840c217e3080f7517c7d6dbaae840ae26867668ba",
+      "byte_size": 9222,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=35",
+      "request_params": {
+        "limit": 1,
+        "page": 35
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:05.650160+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-36.json",
+      "sha256": "47a0516a369cdc8f777e0a2fe7d8688c7a224f592e774a0ff11038133891a6c5",
+      "byte_size": 25614,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=36",
+      "request_params": {
+        "limit": 1,
+        "page": 36
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:06.237463+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-37.json",
+      "sha256": "4b4b82707e81ad3eb86d53d184579133a57e6e3300e688641010dc7cdce6d4a4",
+      "byte_size": 3366,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=37",
+      "request_params": {
+        "limit": 1,
+        "page": 37
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:06.467187+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-38.json",
+      "sha256": "bc82617e9fcb37938e5d5e2da36fcb4080e054cc82fa71aa0332272fa6550742",
+      "byte_size": 6199,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=38",
+      "request_params": {
+        "limit": 1,
+        "page": 38
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:06.853432+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-39.json",
+      "sha256": "7bcf825185c1a0c282bfe76c1115dd337f70231ebf5dd4708b69ee076fdcc811",
+      "byte_size": 5348,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=39",
+      "request_params": {
+        "limit": 1,
+        "page": 39
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:07.160712+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-40.json",
+      "sha256": "3d9eb43de8b2d5800568bae1be42ae7e7e0f7cc8a3e7d04c579f10a475ebb8e1",
+      "byte_size": 4781,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=40",
+      "request_params": {
+        "limit": 1,
+        "page": 40
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:07.570452+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-41.json",
+      "sha256": "6436ca32938f4459e8d09feac7c9ce336aca51f236b792f6dd976f3d9ee05392",
+      "byte_size": 6540,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=41",
+      "request_params": {
+        "limit": 1,
+        "page": 41
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:07.885892+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-42.json",
+      "sha256": "7883122c44eb3737493cd177b8f86e65a05c8537b1d4cb4e95ed7d67cddc1fd2",
+      "byte_size": 2981,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=42",
+      "request_params": {
+        "limit": 1,
+        "page": 42
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:08.183804+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-43.json",
+      "sha256": "4273930e8e4fcbb3896d59f518bd5aa3de547755be57a4d1236981a1a431e1d3",
+      "byte_size": 4167,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=43",
+      "request_params": {
+        "limit": 1,
+        "page": 43
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:11.870609+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-44.json",
+      "sha256": "37bc5a8a869f5c57c4300564b66cb3573c6f308193d95d6b6b4f2fc99ca9fc88",
+      "byte_size": 4300,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=44",
+      "request_params": {
+        "limit": 1,
+        "page": 44
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:12.177405+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-45.json",
+      "sha256": "b65fc941ab9abf37b6a1aa1f50f83f9e7c68d3ce2f5785825c22259d51e12f8b",
+      "byte_size": 5617,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=45",
+      "request_params": {
+        "limit": 1,
+        "page": 45
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:12.439615+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-46.json",
+      "sha256": "9e7dc809034498a791157691c88b71c5cda1d1c845a954541242c56d4743be3d",
+      "byte_size": 4074,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=46",
+      "request_params": {
+        "limit": 1,
+        "page": 46
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:12.896627+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-47.json",
+      "sha256": "d0631f0cf549b5edb99aa4c82dcf24ba598f588d926bc3ce78fbf6f1fa55ae35",
+      "byte_size": 3239,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=47",
+      "request_params": {
+        "limit": 1,
+        "page": 47
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:13.204403+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-48.json",
+      "sha256": "08fbb99d73a783fa8d7c128a78323ac48c1187d6305b364094f5ff68a866969b",
+      "byte_size": 5715,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=48",
+      "request_params": {
+        "limit": 1,
+        "page": 48
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:16.690496+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-49.json",
+      "sha256": "78bec9e558ebe630487e8185c6439a97a1a245358b1512d7dc1670cd95480e8d",
+      "byte_size": 3458,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=49",
+      "request_params": {
+        "limit": 1,
+        "page": 49
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:17.094391+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-50.json",
+      "sha256": "4679322c8496ed5ae7f762e86195522fff6150e526f500d85d2b92e67ecc03f9",
+      "byte_size": 3737,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=50",
+      "request_params": {
+        "limit": 1,
+        "page": 50
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:20.648583+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-51.json",
+      "sha256": "af11cefd23fd8474abd32abe049e6addf928bc1f1b266e90aecf7094aabfcdec",
+      "byte_size": 3120,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=51",
+      "request_params": {
+        "limit": 1,
+        "page": 51
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:20.984148+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-52.json",
+      "sha256": "35f011afdac0a07074de3dd6011848312e16b71ff6c6120caab45ed83acc1b9b",
+      "byte_size": 5206,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=52",
+      "request_params": {
+        "limit": 1,
+        "page": 52
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:21.298578+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-53.json",
+      "sha256": "734abe08d952348c5c109c4a42b0829ba61e80102ec3588c0edb14adbd813a97",
+      "byte_size": 9135,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=53",
+      "request_params": {
+        "limit": 1,
+        "page": 53
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:21.605299+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-54.json",
+      "sha256": "bf9d5256029058c468827bda72f85cfd30d33eb5ede5aad43272eb2886174c1a",
+      "byte_size": 4205,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=54",
+      "request_params": {
+        "limit": 1,
+        "page": 54
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:21.943060+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-55.json",
+      "sha256": "481a877bbe24e2ebd32163a47f3e76ce30bff2bd0f5753f436184cd5b06e531d",
+      "byte_size": 4661,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=55",
+      "request_params": {
+        "limit": 1,
+        "page": 55
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:22.322112+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-56.json",
+      "sha256": "6c119294a6d70f9cca25ffae9ebb0be9c5f953690a5517f144af148f9a19c28f",
+      "byte_size": 2101,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=56",
+      "request_params": {
+        "limit": 1,
+        "page": 56
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:22.623305+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-57.json",
+      "sha256": "810cc84b6e8086325639c7cb89a2724dcb83d03404c08a6cdbb66af1bf64e9e7",
+      "byte_size": 4578,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=57",
+      "request_params": {
+        "limit": 1,
+        "page": 57
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:26.168623+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-58.json",
+      "sha256": "f2e7592d01cf21528f3b63ed956e95f16db8a5482061e06cb0461f3a31c29dc9",
+      "byte_size": 3383,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=58",
+      "request_params": {
+        "limit": 1,
+        "page": 58
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:26.508067+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-59.json",
+      "sha256": "162312599dff47414b8b177bafa76bcb9314f9a0bff5b3d7294e57f9d7eea46d",
+      "byte_size": 2757,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=59",
+      "request_params": {
+        "limit": 1,
+        "page": 59
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:26.924922+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-60.json",
+      "sha256": "376b0b2ebce94ea72eba5d07fd884037e7cf98b73d2c3263946690d842d2fdad",
+      "byte_size": 2787,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=60",
+      "request_params": {
+        "limit": 1,
+        "page": 60
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:27.190000+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-61.json",
+      "sha256": "5680457d98e154fc471708d0d0edceada8d56ba8d51d3eaae6a67ad0d87b0af8",
+      "byte_size": 2913,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=61",
+      "request_params": {
+        "limit": 1,
+        "page": 61
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:30.770500+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-62.json",
+      "sha256": "4f90c9e863e842c423a68f695452cc726363ad1abfee1e924dd9c5229a9044c9",
+      "byte_size": 3281,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=62",
+      "request_params": {
+        "limit": 1,
+        "page": 62
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:31.103706+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-63.json",
+      "sha256": "4ae9ac45d11cb5cd12686a077a1ba58ca64bb9873c14f1be80443eef45eeef09",
+      "byte_size": 2190,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=63",
+      "request_params": {
+        "limit": 1,
+        "page": 63
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:31.540442+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-64.json",
+      "sha256": "6f1defebaedc2045781af237971b1834157f063fb198b88512c109015d07b717",
+      "byte_size": 2904,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=64",
+      "request_params": {
+        "limit": 1,
+        "page": 64
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:31.839932+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-65.json",
+      "sha256": "97a41f7f2ef9f347b8372683ca1db47948fd4136d8ac7a1e3497a9360b33eead",
+      "byte_size": 3808,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=65",
+      "request_params": {
+        "limit": 1,
+        "page": 65
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:35.423984+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-66.json",
+      "sha256": "6063c6eac04dbe9885d15b42ccf0a4d9f76fe0202137c6baa758c4aa9ee0e82e",
+      "byte_size": 2625,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=66",
+      "request_params": {
+        "limit": 1,
+        "page": 66
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:35.673083+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-67.json",
+      "sha256": "e100dddac9caf43a62fa06922d7cbab1105b289d1b1487644798ce30b2464621",
+      "byte_size": 2102,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=67",
+      "request_params": {
+        "limit": 1,
+        "page": 67
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:36.011681+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-68.json",
+      "sha256": "758ed1d1adaf494c5bd0252ddd380a26881d37a9832ccc95be264a36823cd45b",
+      "byte_size": 2592,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=68",
+      "request_params": {
+        "limit": 1,
+        "page": 68
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:39.622911+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-69.json",
+      "sha256": "1410675d361ded9dcb4d1c96a83a97a0bf875b4757b4b68c383acd5c6423985f",
+      "byte_size": 2636,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=69",
+      "request_params": {
+        "limit": 1,
+        "page": 69
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:39.913557+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-70.json",
+      "sha256": "2c1efc5325c445b15df24f37afb2bad79ca15653787d11ae0252f65dfaf84ef2",
+      "byte_size": 3724,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=70",
+      "request_params": {
+        "limit": 1,
+        "page": 70
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:40.259433+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-71.json",
+      "sha256": "02d8b97bb0273af42f0ed7c06e229cd9eb04063cbf71bae4986d9d1d57e38499",
+      "byte_size": 3612,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=71",
+      "request_params": {
+        "limit": 1,
+        "page": 71
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:40.596854+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-72.json",
+      "sha256": "3b7a6db9b39188870bc20afec275c544bc5eeb674e71c74e18c0181e6b3d099c",
+      "byte_size": 3859,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=72",
+      "request_params": {
+        "limit": 1,
+        "page": 72
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:40.942618+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-73.json",
+      "sha256": "533a1066966a781e4bc17d94bd72ea15cc618d8af2f3e1aa8e22887039f3d247",
+      "byte_size": 2768,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=73",
+      "request_params": {
+        "limit": 1,
+        "page": 73
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:41.284122+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-74.json",
+      "sha256": "c5432aafaee328b11f8c53edc54ceeccc64a13818aa2a9caa20b882016f380ba",
+      "byte_size": 4042,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=74",
+      "request_params": {
+        "limit": 1,
+        "page": 74
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:41.669565+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-75.json",
+      "sha256": "53770739b2115229f69ecab92cb7ae5fd05944d6cd80169ae356f655cde16b0d",
+      "byte_size": 6840,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=75",
+      "request_params": {
+        "limit": 1,
+        "page": 75
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:41.962322+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-76.json",
+      "sha256": "b8abc26a223d27b7e5249e7d72cd3232d14a39aa80ac1da6f49b8ca165185db6",
+      "byte_size": 6696,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=76",
+      "request_params": {
+        "limit": 1,
+        "page": 76
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:45.503782+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-77.json",
+      "sha256": "eeb7b83f4fd644f7545de90d3e618372744cecbf0002ea01528cfa7f07805318",
+      "byte_size": 6079,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=77",
+      "request_params": {
+        "limit": 1,
+        "page": 77
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:45.869841+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-78.json",
+      "sha256": "b0f28306ee8304d6b9379a0620e25d517ff728a3ec04e5b90a00a294107eba99",
+      "byte_size": 5897,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=78",
+      "request_params": {
+        "limit": 1,
+        "page": 78
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:46.191719+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-79.json",
+      "sha256": "91920063c78ff55ab034d6b21d59cabd4dc3d22741ede0f4c0f57893e71f0b3f",
+      "byte_size": 5394,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=79",
+      "request_params": {
+        "limit": 1,
+        "page": 79
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:46.585441+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-80.json",
+      "sha256": "8bf6291809777c513736925002117a66df8b644a07f9606c64d7aa03e692513c",
+      "byte_size": 5805,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=80",
+      "request_params": {
+        "limit": 1,
+        "page": 80
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:46.874492+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-81.json",
+      "sha256": "07bf2e362e93b2232634a77feab50ebde7658b443b114ce78eae95defb611352",
+      "byte_size": 6361,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=81",
+      "request_params": {
+        "limit": 1,
+        "page": 81
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:47.206879+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-82.json",
+      "sha256": "cba44eaa34bee3c502a2e797ded70b057faa49b6f5a7429829e342e4be14096b",
+      "byte_size": 3756,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=82",
+      "request_params": {
+        "limit": 1,
+        "page": 82
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:47.666841+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-83.json",
+      "sha256": "380200974edd6506f5016aa8886f19fd6acee1bedd3ae11aee17295cc28ed0e0",
+      "byte_size": 9007,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=83",
+      "request_params": {
+        "limit": 1,
+        "page": 83
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:47.917121+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-84.json",
+      "sha256": "c2542e62281bb9e606083513276604d8e56fbd07bd4dcf90dbb22bb814098100",
+      "byte_size": 6455,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=84",
+      "request_params": {
+        "limit": 1,
+        "page": 84
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:48.258971+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-85.json",
+      "sha256": "7898748807388cd850f23014500dcf6780b83be116902f28e3c3e4f8508d71a5",
+      "byte_size": 4124,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=85",
+      "request_params": {
+        "limit": 1,
+        "page": 85
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:48.632149+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-86.json",
+      "sha256": "076f93c3880bf9a698dfde09bcdb4a6e05dba8eedfc1c950cef86f6b90f0fae8",
+      "byte_size": 6385,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=86",
+      "request_params": {
+        "limit": 1,
+        "page": 86
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:48.926552+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-87.json",
+      "sha256": "d952f17e6920f90db0d6f133e2d2131112aa5f59a771cdc80885889804543c12",
+      "byte_size": 4123,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=87",
+      "request_params": {
+        "limit": 1,
+        "page": 87
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:49.255286+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-88.json",
+      "sha256": "ab05fd8f6d31e9e56baffa8c447838677806d28e0d057fb6082ad1188fc936d3",
+      "byte_size": 3302,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=88",
+      "request_params": {
+        "limit": 1,
+        "page": 88
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:52.934652+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-89.json",
+      "sha256": "746a6e3f455254ea9e58f375b083d8fa1b2ae2e36d918758554ccff9d2b89051",
+      "byte_size": 4184,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=89",
+      "request_params": {
+        "limit": 1,
+        "page": 89
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:56.487848+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-90.json",
+      "sha256": "3e6d6021e7d7370463e7f38bbcdcb0552d68f4f1877020377e3ae282dc461703",
+      "byte_size": 5309,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=90",
+      "request_params": {
+        "limit": 1,
+        "page": 90
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:56.811295+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-91.json",
+      "sha256": "5c73a1c80ffab0a51b4df4aeb36cbf667eaa47f805c483993848ac0790046b17",
+      "byte_size": 2969,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=91",
+      "request_params": {
+        "limit": 1,
+        "page": 91
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:33:57.246978+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-92.json",
+      "sha256": "f942689c9ae525d672142fa492805cdc448581e66c2f09592c7ef3acf9e25486",
+      "byte_size": 3204,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=92",
+      "request_params": {
+        "limit": 1,
+        "page": 92
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:34:00.783360+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-93.json",
+      "sha256": "24c4f1b51423608fedbb2e0c14d22d756c9444c61bf24518a3f915416d25547b",
+      "byte_size": 6917,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=93",
+      "request_params": {
+        "limit": 1,
+        "page": 93
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:34:01.132738+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-94.json",
+      "sha256": "8534aab0bb03ae87b20fefd9c9440827cacbe5881c8b3b16b6a1af25c2052898",
+      "byte_size": 9006,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=94",
+      "request_params": {
+        "limit": 1,
+        "page": 94
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:34:01.445312+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-95.json",
+      "sha256": "338bf59d696b73bddb4d642af4a69e5eda1e0b9a9edade1456fd147b39c61d68",
+      "byte_size": 3054,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=95",
+      "request_params": {
+        "limit": 1,
+        "page": 95
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:34:01.796419+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-96.json",
+      "sha256": "73786d4f49870aaca168c31f031cdb71ec4e861fe9c0268cdca3a48442e9044a",
+      "byte_size": 7855,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=96",
+      "request_params": {
+        "limit": 1,
+        "page": 96
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:34:02.141496+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-96/record-97.json",
+      "sha256": "4078c2b083aeeb3b056d6193182dea96112515a12da7ab3c2c81e34696bb713c",
+      "byte_size": 4937,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/96/hadiths?limit=1&page=97",
+      "request_params": {
+        "limit": 1,
+        "page": 97
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:34:12.525901+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-97/hadiths-p1.json",
+      "sha256": "9f6c656634f49526a677dbf8e8b3a1e6426784dfe17f06a5b033521fbd35cea5",
+      "byte_size": 520698,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/97/hadiths?limit=100&page=1",
+      "request_params": {
+        "limit": 100,
+        "page": 1
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:34:14.094817+00:00",
+      "reused_existing": true
+    },
+    {
+      "relative_path": "hadith/sunnah/2026-12-02/bukhari/book-97/hadiths-p2.json",
+      "sha256": "b90b38fda55edc54b1f8cedc3bf051eab3452854e33f019d56cd247bd80f16ec",
+      "byte_size": 446569,
+      "endpoint": "https://api.sunnah.com/v1/collections/bukhari/books/97/hadiths?limit=100&page=2",
+      "request_params": {
+        "limit": 100,
+        "page": 2
+      },
+      "http_status": 200,
+      "fetched_at": "2026-12-02T20:34:14.709769+00:00",
+      "reused_existing": true
+    }
+  ]
+}
