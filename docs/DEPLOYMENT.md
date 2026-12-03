@@ -128,6 +128,15 @@ The bundle contains `db.dump` (PostgreSQL custom format, compressed),
 `SHA256SUMS`. `MODELS="e5-large-fp32 bge-reranker-v2-m3-fp32"` before the
 command limits the models to what the server will use.
 
+For a later data update the server already has the models, so build a
+data-only bundle (about 2 GB instead of 13 GB) and let the server fetch
+any new language model itself, with its checksum verified:
+
+```bash
+MODELS="" WHISPER=0 scripts/release_bundle.sh release/<date>   # PC: db.dump + original.tar
+scripts/fetch_llm_models.sh                                     # server: GGUF files from Hugging Face
+```
+
 On the server:
 
 ```bash
@@ -207,6 +216,8 @@ docker compose -f docker-compose.prod.yml exec -T db pg_dump -U ice_admin -d isl
 - The release bundle carries every file in `corpus/cache/models/llm`;
   move the models you do not deploy out of that directory before running
   `scripts/release_bundle.sh`, or the bundle grows by 2.5 GB per model.
+  Cheaper: `MODELS=""` for the bundle and `scripts/fetch_llm_models.sh`
+  on the server, which downloads the pinned files directly.
 - The `llm` container answers `GET /health` on its internal port; the API
   falls back to evidence-only answers when it is down and says so on the
   page. `docker compose -f docker-compose.prod.yml logs -f llm` shows the

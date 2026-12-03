@@ -28,7 +28,9 @@ cat "$BUNDLE/MANIFEST.txt"
 
 echo "[2/5] models and corpus archives"
 mkdir -p corpus/cache/models corpus/cache/hf
-tar -xf "$BUNDLE/models.tar" -C corpus/cache/models
+# A data-only bundle (MODELS="" at build time) has no models.tar: the
+# models already on the server stay as they are.
+[ -f "$BUNDLE/models.tar" ] && tar -xf "$BUNDLE/models.tar" -C corpus/cache/models
 [ -f "$BUNDLE/whisper.tar" ] && tar -xf "$BUNDLE/whisper.tar" -C corpus/cache/hf
 tar -xf "$BUNDLE/original.tar" -C corpus
 
