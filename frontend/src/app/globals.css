@@ -25,7 +25,10 @@
   --shadow: 0 1px 2px rgba(60, 48, 24, 0.05), 0 6px 24px rgba(60, 48, 24, 0.06);
   --radius: 12px;
 
-  --font-sans: var(--font-inter), system-ui, sans-serif;
+  /* The honorifics face covers only U+FDF0-FDFF (ﷺ and relatives), so it
+     is consulted for exactly those characters and Inter draws the rest;
+     see layout.tsx. Amiri follows for any other Arabic inside Latin text. */
+  --font-sans: var(--font-honorifics), var(--font-inter), var(--font-amiri), system-ui, sans-serif;
   --font-serif: var(--font-serif), "EB Garamond", Georgia, serif;
   --font-arabic: var(--font-amiri), "Times New Roman", serif;
   --font-naskh: var(--font-naskh), "Noto Naskh Arabic", serif;
@@ -64,11 +67,11 @@
 :root[lang="tr"] h1,
 :root[lang="tr"] h2,
 :root[lang="tr"] h3 {
-  font-family: var(--font-serif);
+  font-family: var(--font-honorifics), var(--font-serif);
   letter-spacing: -0.005em;
 }
 .font-serif {
-  font-family: var(--font-serif);
+  font-family: var(--font-honorifics), var(--font-serif);
 }
 
 :root[data-theme="dark"] {
@@ -629,6 +632,42 @@ a {
   font-size: 20px;
   line-height: 2.2;
 }
+/* Blocks produced by lib/tafsir.ts from the source's plain text. */
+.tafsir-prose p { margin: 0 0 1.05em; }
+.tafsir-prose .tafsir-lead {
+  color: var(--text-muted);
+  padding-inline-start: 16px;
+  border-inline-start: 3px solid var(--accent);
+  margin-bottom: 1.4em;
+}
+.tafsir-prose h3.tafsir-heading {
+  font-family: var(--font-honorifics), var(--font-serif);
+  font-size: 1.3em;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--accent);
+  margin: 1.5em 0 0.6em;
+}
+.tafsir-prose.font-urdu h3.tafsir-heading { font-family: inherit; font-size: 1.12em; line-height: 1.9; }
+.tafsir-prose .tafsir-quote {
+  font-family: var(--font-arabic);
+  font-size: 1.5em;
+  line-height: 2.1;
+  text-align: center;
+  color: var(--text);
+  background: color-mix(in srgb, var(--accent-soft) 55%, transparent);
+  border-radius: 12px;
+  padding: 12px 20px;
+  margin: 0.4em 0 1.1em;
+}
+.tafsir-prose.font-urdu .tafsir-quote { font-size: 1.25em; }
+.tafsir-prose .tafsir-ayah-inline { font-size: 1.12em; color: var(--accent); }
+.tafsir-prose .tafsir-note { color: var(--text-faint); font-size: 0.82em; }
+.tafsir-prose .tafsir-sep { text-align: center; color: var(--gold); letter-spacing: 0.4em; margin: 1.2em 0; }
+.tafsir-prose .tafsir-pageref { color: var(--text-faint); font-size: 0.78em; text-align: center; margin: 0.6em 0 1em; }
+@media (max-width: 560px) {
+  .tafsir-prose .tafsir-quote { font-size: 1.3em; padding: 10px 14px; }
+}
 
 /* ---------- Search field: on-screen keyboard + voice input ---------- */
 .search-field { width: 100%; }
@@ -814,6 +853,19 @@ a {
 .site-nav { min-width: 0; overflow-x: auto; scrollbar-width: none; }
 .site-nav::-webkit-scrollbar { display: none; }
 .site-nav a { white-space: nowrap; }
+@media (max-width: 760px) {
+  /* A soft fade at the trailing edge shows that more links are off screen
+     instead of a hard cut through a word. */
+  .site-nav {
+    mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent);
+    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent);
+    padding-inline-end: 24px;
+  }
+  [dir="rtl"] .site-nav {
+    mask-image: linear-gradient(to left, #000 calc(100% - 28px), transparent);
+    -webkit-mask-image: linear-gradient(to left, #000 calc(100% - 28px), transparent);
+  }
+}
 @media (max-width: 520px) {
   .site-brand-name { display: none; }
 }

@@ -3,9 +3,14 @@ import type { HadithGrade } from "./types";
 
 // sunnah.com bodies are light HTML (<p>, <b>, line breaks). The database
 // keeps them exactly as served; this turns them into readable paragraphs
-// for display without ever changing what is stored.
+// for display without ever changing what is stored. Raw line breaks inside
+// the HTML are hard-wrapped source lines (HTML renders them as spaces), so
+// only <br> and closing block tags start a new line. A translator's
+// footnote ("*That means a wicked snake.") keeps its own line.
 export function hadithPlainText(html: string): string {
   return html
+    .replace(/\s*\r?\n\s*(?=\*)/g, "<br>")
+    .replace(/\r?\n/g, " ")
     .replace(/<\s*br\s*\/?>/gi, "\n")
     .replace(/<\/\s*(p|div|li|h\d)\s*>/gi, "\n")
     .replace(/<[^>]+>/g, "")
