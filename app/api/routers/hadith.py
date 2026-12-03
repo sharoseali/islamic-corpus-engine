@@ -164,10 +164,28 @@ def get_hadith(
     book = db.get(HadithBook, hadith.book_id) if hadith.book_id else None
     wanted = [x.strip() for x in langs.split(",") if x.strip()]
     item = _hadith_item(db, hadith, book, wanted)
+    # Neighbours in the source's own order, for the reader's previous/next.
+    prev_number = db.scalar(
+        select(Hadith.hadith_number)
+        .where(Hadith.collection_id == collection.id, Hadith.position < hadith.position)
+        .order_by(Hadith.position.desc())
+        .limit(1)
+    )
+    next_number = db.scalar(
+        select(Hadith.hadith_number)
+        .where(Hadith.collection_id == collection.id, Hadith.position > hadith.position)
+        .order_by(Hadith.position.asc())
+        .limit(1)
+    )
+    total = db.scalar(select(func.count()).select_from(Hadith).where(Hadith.collection_id == collection.id))
     return HadithDetailOut(
         **item.model_dump(),
         collection_key=collection.key,
         collection_name=collection.name,
+        position=hadith.position,
+        total=total,
+        prev_number=display_number(prev_number) if prev_number else None,
+        next_number=display_number(next_number) if next_number else None,
     )
 
 

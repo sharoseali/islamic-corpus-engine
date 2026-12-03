@@ -32,7 +32,7 @@ export default async function HadithListPage({
   const isArabicScript = locale === "ar" || locale === "ur";
 
   return (
-    <Container narrow className="fade-in" style={{ paddingBottom: 60 }}>
+    <Container className="fade-in" style={{ maxWidth: 1080, paddingBottom: 60 }}>
       <div style={{ marginTop: 28 }}>
         <Link
           href={`/${locale}/hadith/${collection}`}
