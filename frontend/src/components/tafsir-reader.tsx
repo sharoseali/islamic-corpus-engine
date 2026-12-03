@@ -5,6 +5,7 @@ import { useI18n } from "./providers";
 import { api } from "@/lib/api";
 import { verseAnchor } from "@/lib/localize";
 import { highlightHtml, highlightLang } from "@/lib/highlight";
+import { tafsirHtml } from "@/lib/tafsir";
 import type { Chapter, ResourceInfo, VerseDetail } from "@/lib/types";
 import { CopyButton } from "./copy-button";
 import { ElaajLoader } from "./elaaj-loader";
@@ -285,7 +286,8 @@ export function TafsirReader({
           {groups.map((g) => {
             const chap = g.fromKey.split(":")[0];
             const label = g.fromNum === g.toNum ? `${chap}:${g.fromNum}` : `${chap}:${g.fromNum}-${g.toNum}`;
-            const html = hlLang ? highlightHtml(g.html, hl, hlLang) : g.html;
+            const formatted = tafsirHtml(g.html, lang);
+            const html = hlLang ? highlightHtml(formatted, hl, hlLang) : formatted;
             return (
               <section key={g.fromKey} id={verseAnchor(g.fromKey)} className="tafsir-section">
                 <div className="tafsir-ayah">
