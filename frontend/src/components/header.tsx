@@ -5,6 +5,7 @@ import { usePathname, useRouter } from "next/navigation";
 import { useState } from "react";
 import { useI18n, useTheme } from "./providers";
 import { LOCALES, LOCALE_NAMES, type Locale } from "@/i18n/config";
+import { ChevronDown } from "./icons";
 
 export function Header() {
   const { locale, dict } = useI18n();
@@ -116,7 +117,7 @@ export function Header() {
               <span style={{ fontSize: 14, fontWeight: 600 }}>
                 {LOCALE_NAMES[locale]}
               </span>
-              <span aria-hidden style={{ fontSize: 10, opacity: 0.6 }}>▼</span>
+              <ChevronDown size={14} style={{ opacity: 0.7 }} />
             </button>
             {langOpen && (
               <div

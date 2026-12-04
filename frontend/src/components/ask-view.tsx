@@ -13,6 +13,7 @@ import { askStream, sendFeedback, type AskEvent, type Evidence } from "@/lib/ask
 import { gradesFor, hadithPlainText } from "@/lib/hadith";
 import { collectionName, surahOf, verseAnchor } from "@/lib/localize";
 import type { Locale } from "@/i18n/config";
+import { ArrowForward, Check, ExternalLink } from "./icons";
 
 type Stage = "idle" | "retrieving" | "composing" | "queued" | "done";
 type Sentence = { text: string; cites: number[] };
@@ -173,7 +174,7 @@ export function AskView() {
           <h2 className="ask-panel__title">{t.not_found_title}</h2>
           <p className="ask-panel__body">{t.not_found_body}</p>
           <Link href={`/${locale}/search?q=${encodeURIComponent(asked)}`} className="ask-link">
-            {t.open_search} →
+            {t.open_search} <ArrowForward size={16} />
           </Link>
         </section>
       )}
@@ -307,7 +308,7 @@ function EvidenceCard({ ev, locale, dict, flash }: { ev: Evidence; locale: Local
         {grades.slice(0, 1).map((g) => (
           <GradeBadge key={g.grade} grade={g.grade} gradedBy={g.graded_by} tone={g.tone} gradedByLabel={dict.hadith.graded_by} compact />
         ))}
-        {cited && <span className="ask-card__cited">✓ {t.cited}</span>}
+        {cited && <span className="ask-card__cited"><Check size={14} /> {t.cited}</span>}
       </header>
 
       {chapterTitle && (
@@ -349,11 +350,11 @@ function EvidenceCard({ ev, locale, dict, flash }: { ev: Evidence; locale: Local
           </button>
         )}
         <Link href={href} className="ask-link">
-          {ev.kind === "quran" ? t.open_ayah : ev.kind === "hadith" ? t.open_hadith : t.read_tafsir} →
+          {ev.kind === "quran" ? t.open_ayah : ev.kind === "hadith" ? t.open_hadith : t.read_tafsir} <ArrowForward size={16} />
         </Link>
         {ev.kind === "hadith" && ev.ref.sunnah_url && (
           <a href={ev.ref.sunnah_url} target="_blank" rel="noopener noreferrer" className="ask-link ask-link--muted">
-            sunnah.com ↗
+            sunnah.com <ExternalLink size={14} />
           </a>
         )}
         {ev.kind === "quran" && ev.ref.translations?.[readerLang] && (

@@ -15,6 +15,7 @@ import { Container } from "./ui";
 import { CopyButton } from "./copy-button";
 import { GradeBadge } from "./grade-badge";
 import { gradesFor } from "@/lib/hadith";
+import { ArrowForward } from "./icons";
 
 type Scope = "all" | "quran" | "hadith" | "tafsir";
 type Dict = ReturnType<typeof useI18n>["dict"];
@@ -521,7 +522,7 @@ function ResultCard({
       >
         {hl ? highlightText(shown, query, hl) : shown}
       </p>
-      <div className="result-card__more">{dict.common.view} →</div>
+      <div className="result-card__more">{dict.common.view} <ArrowForward size={15} /></div>
     </Link>
   );
 }

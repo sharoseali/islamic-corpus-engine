@@ -280,7 +280,7 @@ const en: Dictionary = {
     view_on_sunnah: "View on sunnah.com",
     urdu_source_note: "Urdu translation from the interim mirror, matched to the official Arabic text.",
     official_source_note: "Arabic text, translation and grading from sunnah.com.",
-    swipe_hint: "Swipe, use the arrows, or press the ← → keys",
+    swipe_hint: "Swipe, use the arrows, or the keyboard's arrow keys",
   },
   tafsir: {
     title: "Tafsir Ibn Kathir",
@@ -473,7 +473,7 @@ const ur: Dictionary = {
     view_on_sunnah: "sunnah.com پر دیکھیں",
     urdu_source_note: "اردو ترجمہ عبوری ماخذ سے، سرکاری عربی متن سے مطابقت کے بعد شامل کیا گیا۔",
     official_source_note: "عربی متن، ترجمہ اور درجہ sunnah.com سے۔",
-    swipe_hint: "سوائپ کریں، تیر دبائیں، یا کی بورڈ کی ← → کلیدیں استعمال کریں",
+    swipe_hint: "سوائپ کریں، تیر دبائیں، یا کی بورڈ کی ایرو کلیدیں استعمال کریں",
   },
   tafsir: {
     title: "تفسیرِ ابنِ کثیر",
@@ -666,7 +666,7 @@ const ar: Dictionary = {
     view_on_sunnah: "عرض في sunnah.com",
     urdu_source_note: "الترجمة الأردية من مصدر مؤقت، أُلحقت بعد مطابقتها بالنص العربي الرسمي.",
     official_source_note: "النص العربي والترجمة والدرجة من sunnah.com.",
-    swipe_hint: "اسحب، أو استخدم الأسهم، أو مفاتيح ← → في لوحة المفاتيح",
+    swipe_hint: "اسحب، أو استخدم الأسهم، أو مفاتيح الأسهم في لوحة المفاتيح",
   },
   tafsir: {
     title: "تفسير ابن كثير",
@@ -859,7 +859,7 @@ const tr: Dictionary = {
     view_on_sunnah: "sunnah.com'da görüntüle",
     urdu_source_note: "Urduca çeviri geçici kaynaktan; resmi Arapça metinle eşleştirildi.",
     official_source_note: "Arapça metin, çeviri ve derece sunnah.com'dan.",
-    swipe_hint: "Kaydırın, okları kullanın veya ← → tuşlarına basın",
+    swipe_hint: "Kaydırın, okları kullanın veya klavyenin ok tuşlarına basın",
   },
   tafsir: {
     title: "Tefsir İbn Kesir",

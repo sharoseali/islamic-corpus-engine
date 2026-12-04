@@ -9,6 +9,7 @@ import { GradeBadge } from "./grade-badge";
 import { highlightLang, highlightText } from "@/lib/highlight";
 import { gradesFor, hadithPlainText } from "@/lib/hadith";
 import { useI18n } from "./providers";
+import { ExternalLink } from "./icons";
 
 const LANG_LABEL: Record<string, string> = { ar: "العربية", ur: "اردو", en: "English" };
 
@@ -152,7 +153,7 @@ export function HadithCard({
           )}
           {hadith.sunnah_url && (
             <a href={hadith.sunnah_url} target="_blank" rel="noopener noreferrer" style={{ color: "var(--accent)", fontWeight: 600 }}>
-              {dict.hadith.view_on_sunnah} ↗
+              {dict.hadith.view_on_sunnah} <ExternalLink size={14} />
             </a>
           )}
         </span>
