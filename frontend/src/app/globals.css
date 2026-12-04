@@ -112,7 +112,11 @@ body {
   text-rendering: optimizeLegibility;
   transition: background-color 0.3s ease, color 0.3s ease;
   min-height: 100vh;
+  /* Footer sits at the bottom of short pages instead of floating mid-screen. */
+  display: flex;
+  flex-direction: column;
 }
+main { flex: 1 0 auto; }
 
 ::selection {
   background: var(--accent-soft);
@@ -1204,14 +1208,30 @@ mark.hl { background: color-mix(in srgb, var(--gold) 28%, transparent); color: i
 }
 
 /* ---------- Hadith reader: one hadith per page, turned like a book ---------- */
-.hadith-card .hadith-text { text-align: justify; text-justify: inter-word; hyphens: auto; }
-.hadith-card .hadith-text[lang="en"] { text-align: justify; }
+.hadith-card { padding: 22px 24px; }
+.hadith-card .hadith-text { text-align: justify; text-justify: inter-word; hyphens: auto; font-size: 15.5px; line-height: 1.75; }
+.hadith-card .hadith-text[lang="ar"] { font-size: 21px; line-height: 2.1; }
+.hadith-card .hadith-text[lang="ur"] { font-size: 20px; line-height: 2.1; }
+/* Single-hadith reading view: book-sized type and generous margins. */
+.hadith-card--reading { padding: 32px 40px 24px; }
+.hadith-card--reading .hadith-text { font-size: 17.5px; line-height: 1.85; }
+.hadith-card--reading .hadith-text[lang="ar"] { font-size: 26px; line-height: 2.15; }
+.hadith-card--reading .hadith-text[lang="ur"] { font-size: 23px; line-height: 2.2; }
+@media (max-width: 700px) {
+  .hadith-card--reading { padding: 22px 20px 18px; }
+  .hadith-card--reading .hadith-text { font-size: 16.5px; }
+  .hadith-card--reading .hadith-text[lang="ar"] { font-size: 23px; }
+  .hadith-card--reading .hadith-text[lang="ur"] { font-size: 21px; }
+}
 .hreader { margin-top: 26px; }
+/* The reading page centres its block in the window on tall screens. */
+main:has(> .hreader-page) { display: flex; flex-direction: column; }
+.hreader-page { flex: 1 0 auto; display: flex; flex-direction: column; justify-content: center; width: 100%; }
 .hreader__crumbs { display: flex; flex-wrap: wrap; gap: 10px; font-size: 14px; color: var(--text-muted); }
 .hreader__crumbs a { color: var(--text-muted); }
 .hreader__crumbs a:hover { color: var(--accent); }
 .hreader__title { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin: 14px 0 20px; flex-wrap: wrap; }
-.hreader__title h1 { font-size: 26px; font-weight: 700; margin: 0; }
+.hreader__title h1 { font-size: 28px; font-weight: 700; margin: 0; }
 .hreader__counter { font-size: 13px; font-weight: 600; color: var(--text-faint); letter-spacing: 0.03em; font-variant-numeric: tabular-nums; }
 .hreader__stage { position: relative; display: grid; grid-template-columns: 56px minmax(0, 1fr) 56px; align-items: center; gap: 14px; }
 .hreader__slide { min-width: 0; }

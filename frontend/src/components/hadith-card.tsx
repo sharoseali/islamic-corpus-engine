@@ -19,6 +19,7 @@ export function HadithCard({
   collectionKey,
   dict,
   highlight,
+  reading,
 }: {
   hadith: HadithListItem;
   collectionName: string;
@@ -26,6 +27,8 @@ export function HadithCard({
   dict: Dictionary;
   // Query to highlight (set when arriving from a search result).
   highlight?: string;
+  // Single-hadith reading view: larger type and padding (see .hadith-card--reading).
+  reading?: boolean;
 }) {
   const { locale } = useI18n();
   const grades = gradesFor(hadith.grades, locale as Locale);
@@ -38,7 +41,7 @@ export function HadithCard({
   const [showArabic, setShowArabic] = useState(true);
 
   return (
-    <div className="card hadith-card" style={{ padding: "22px 24px" }}>
+    <div className={`card hadith-card${reading ? " hadith-card--reading" : ""}`}>
       <div style={{ display: "flex", alignItems: "center", gap: 8, marginBottom: 12, flexWrap: "wrap" }}>
         <span
           style={{
@@ -78,7 +81,7 @@ export function HadithCard({
           className={chapterRtl ? "font-arabic" : undefined}
           style={{
             margin: "0 0 16px",
-            fontSize: chapterRtl ? 17 : 13.5,
+            fontSize: chapterRtl ? (reading ? 19 : 17) : reading ? 15 : 13.5,
             lineHeight: 1.8,
             color: "var(--text-muted)",
           }}
@@ -115,13 +118,7 @@ export function HadithCard({
               dir={rtl ? "rtl" : "ltr"}
               lang={t.language_code}
               className={`hadith-text ${t.language_code === "ar" ? "font-arabic" : t.language_code === "ur" ? "font-urdu" : ""}`}
-              style={{
-                margin: 0,
-                whiteSpace: "pre-line",
-                fontSize: t.language_code === "ar" ? 21 : t.language_code === "ur" ? 20 : 15.5,
-                lineHeight: t.language_code === "ar" ? 2.1 : t.language_code === "ur" ? 2.1 : 1.75,
-                color: "var(--text)",
-              }}
+              style={{ margin: 0, whiteSpace: "pre-line", color: "var(--text)" }}
             >
               {hlLang ? highlightText(plain, highlight!, hlLang) : plain}
             </p>

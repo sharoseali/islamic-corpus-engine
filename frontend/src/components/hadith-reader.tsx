@@ -171,6 +171,7 @@ export function HadithReader({
           className={`hreader__slide${enter ? ` is-enter-${enter}` : ""}${busy ? " is-busy" : ""}`}
         >
           <HadithCard
+            reading
             hadith={hadith}
             collectionName={collectionName}
             collectionKey={collection}

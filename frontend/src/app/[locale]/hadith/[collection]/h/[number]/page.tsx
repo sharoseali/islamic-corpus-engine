@@ -26,7 +26,7 @@ export default async function HadithPermalink({
   const collName = collectionName(collection, locale as Locale);
 
   return (
-    <Container className="fade-in" style={{ maxWidth: 1080, paddingBottom: 60 }}>
+    <Container className="fade-in hreader-page" style={{ maxWidth: 1120, paddingBottom: 40 }}>
       <HadithReader
         initial={hadith}
         locale={locale as Locale}
