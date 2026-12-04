@@ -7,6 +7,7 @@ import type { Dictionary } from "@/i18n/dictionaries";
 import type { Locale } from "@/i18n/config";
 import { api, hadithLangsFor } from "@/lib/api";
 import { HadithCard } from "./hadith-card";
+import { ChevronLeft, ChevronRight } from "./icons";
 
 // One hadith at a time, in the collection's own order, turned like the
 // pages of a book: side arrows on wide screens, a bar on phones, the
@@ -125,8 +126,8 @@ export function HadithReader({
 
   const hasPrev = !!hadith.prev_number;
   const hasNext = !!hadith.next_number;
-  const prevArrow = rtl ? "→" : "←";
-  const nextArrow = rtl ? "←" : "→";
+  const PrevIcon = rtl ? ChevronRight : ChevronLeft;
+  const NextIcon = rtl ? ChevronLeft : ChevronRight;
   const counter =
     hadith.position != null && hadith.total != null ? `${hadith.position.toLocaleString(locale)} / ${hadith.total.toLocaleString(locale)}` : null;
 
@@ -162,7 +163,7 @@ export function HadithReader({
           aria-label={dict.reader.previous}
           title={dict.reader.previous}
         >
-          {prevArrow}
+          <PrevIcon size={26} />
         </button>
 
         <div
@@ -186,17 +187,17 @@ export function HadithReader({
           aria-label={dict.reader.next}
           title={dict.reader.next}
         >
-          {nextArrow}
+          <NextIcon size={26} />
         </button>
       </div>
 
       <div className="hreader__bar">
         <button type="button" className="hreader__btn" onClick={() => void go("prev")} disabled={!hasPrev || busy}>
-          {prevArrow} {dict.reader.previous}
+          <PrevIcon size={18} /> {dict.reader.previous}
         </button>
         <span className="hreader__hint">{dict.hadith.swipe_hint}</span>
         <button type="button" className="hreader__btn hreader__btn--primary" onClick={() => void go("next")} disabled={!hasNext || busy}>
-          {dict.reader.next} {nextArrow}
+          {dict.reader.next} <NextIcon size={18} />
         </button>
       </div>
     </div>

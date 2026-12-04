@@ -9,6 +9,7 @@ import { verseAnchor } from "@/lib/localize";
 import type { ResourceInfo, VerseDetail } from "@/lib/types";
 import { CopyButton } from "./copy-button";
 import { ElaajLoader } from "./elaaj-loader";
+import { ChevronDown, ChevronUp } from "./icons";
 
 const stripHtml = (s: string) =>
   s.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
@@ -232,7 +233,7 @@ export function QuranReader({
                   }}
                 >
                   {dict.quran.tafsir} - Ibn Kathir{" "}
-                  {openVerse === v.id ? "▲" : "▼"}
+                  {openVerse === v.id ? <ChevronUp size={15} /> : <ChevronDown size={15} />}
                 </button>
                 {openVerse === v.id && (
                   <div className="fade-in" style={{ marginTop: 12, paddingTop: 14, borderTop: "1px solid var(--border)" }}>

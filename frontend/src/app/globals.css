@@ -1255,3 +1255,8 @@ mark.hl { background: color-mix(in srgb, var(--gold) 28%, transparent); color: i
 @media (prefers-reduced-motion: reduce) {
   .hreader__slide.is-enter-right, .hreader__slide.is-enter-left { animation: none; }
 }
+
+/* ---------- Inline icons ---------- */
+.icon { display: inline-block; vertical-align: -0.18em; flex: none; }
+[dir="rtl"] .icon--mirror { transform: scaleX(-1); }
+.icon-text { display: inline-flex; align-items: center; gap: 6px; }

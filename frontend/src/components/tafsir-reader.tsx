@@ -9,6 +9,7 @@ import { tafsirHtml } from "@/lib/tafsir";
 import type { Chapter, ResourceInfo, VerseDetail } from "@/lib/types";
 import { CopyButton } from "./copy-button";
 import { ElaajLoader } from "./elaaj-loader";
+import { ArrowUp, Close } from "./icons";
 
 const stripHtml = (s: string) =>
   s.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
@@ -275,7 +276,7 @@ export function TafsirReader({
       {hl && (
         <div className="reader-hl-note">
           <span>{fill(dict.reader.highlighted_from_search, { q: hl })}</span>
-          <button type="button" className="chip" onClick={() => setHl(undefined)}>✕</button>
+          <button type="button" className="chip" onClick={() => setHl(undefined)} aria-label={dict.input_tools.close}><Close size={14} /></button>
         </div>
       )}
 
@@ -325,7 +326,7 @@ export function TafsirReader({
         aria-label={dict.reader.back_to_top}
         title={dict.reader.back_to_top}
       >
-        ↑
+        <ArrowUp size={20} />
       </button>
     </div>
   );

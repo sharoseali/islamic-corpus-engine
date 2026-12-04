@@ -6,6 +6,7 @@ import { api, hadithLangsFor } from "@/lib/api";
 import { bookName, collectionName } from "@/lib/localize";
 import { Container } from "@/components/ui";
 import { HadithCard } from "@/components/hadith-card";
+import { ArrowBack } from "@/components/icons";
 
 export default async function HadithListPage({
   params,
@@ -38,7 +39,7 @@ export default async function HadithListPage({
           href={`/${locale}/hadith/${collection}`}
           style={{ color: "var(--text-muted)", fontSize: 14 }}
         >
-          ← {collName}
+          <ArrowBack size={15} /> {collName}
         </Link>
       </div>
       <div style={{ margin: "12px 0 24px" }}>

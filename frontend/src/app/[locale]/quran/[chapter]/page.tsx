@@ -5,6 +5,7 @@ import { getDictionary } from "@/i18n/dictionaries";
 import { api } from "@/lib/api";
 import { Container } from "@/components/ui";
 import { QuranReader } from "@/components/quran-reader";
+import { ArrowBack } from "@/components/icons";
 
 export default async function ChapterPage({
   params,
@@ -30,7 +31,7 @@ export default async function ChapterPage({
           href={`/${locale}/quran`}
           style={{ color: "var(--text-muted)", fontSize: 14 }}
         >
-          ← {dict.quran.surahs}
+          <ArrowBack size={15} /> {dict.quran.surahs}
         </Link>
       </div>
       <div style={{ textAlign: "center", margin: "8px 0 24px" }}>

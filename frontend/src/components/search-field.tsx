@@ -6,6 +6,7 @@ import { useI18n } from "./providers";
 import { ElaajLoader } from "./elaaj-loader";
 import { API_BASE } from "@/lib/api";
 import type { Locale } from "@/i18n/config";
+import { Close } from "./icons";
 
 // Search input with an on-screen Urdu/Arabic keyboard and voice input, for
 // users who have no Urdu or Arabic keyboard installed.
@@ -422,7 +423,7 @@ export function SearchField({
                 ))}
               </div>
               <button type="button" className="search-field__chip" onClick={() => setKbOpen(false)}>
-                {t.close} ✕
+                {t.close} <Close size={14} />
               </button>
             </div>
 

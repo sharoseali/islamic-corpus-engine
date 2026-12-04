@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { Check, Copy } from "./icons";
 
 type Font = "arabic" | "urdu" | "plain";
 
@@ -89,9 +90,7 @@ export function CopyButton({
         transition: "all 0.15s",
       }}
     >
-      <span aria-hidden style={{ fontSize: 13 }}>
-        {copied ? "✓" : "⧉"}
-      </span>
+      {copied ? <Check size={14} /> : <Copy size={14} />}
     </button>
   );
 }

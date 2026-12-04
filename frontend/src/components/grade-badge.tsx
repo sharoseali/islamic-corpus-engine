@@ -1,4 +1,5 @@
 import type { GradeTone } from "@/lib/hadith";
+import { Check } from "./icons";
 
 const TONE_STYLE: Record<GradeTone, { bg: string; fg: string; border: string }> = {
   authentic: { bg: "var(--accent-soft)", fg: "var(--accent)", border: "var(--accent)" },
@@ -43,7 +44,7 @@ export function GradeBadge({
         lineHeight: 1.5,
       }}
     >
-      {tone === "authentic" && <span aria-hidden>✓</span>}
+      {tone === "authentic" && <Check size={12} strokeWidth={2.5} />}
       <span className={rtl ? "font-arabic" : undefined} style={rtl ? { fontSize: compact ? 13 : 14.5 } : undefined}>
         {grade}
       </span>

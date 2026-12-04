@@ -5,6 +5,7 @@ import { getDictionary } from "@/i18n/dictionaries";
 import { api } from "@/lib/api";
 import { bookName, collectionName } from "@/lib/localize";
 import { Container, PageTitle } from "@/components/ui";
+import { ArrowBack } from "@/components/icons";
 
 export default async function BooksPage({
   params,
@@ -29,7 +30,7 @@ export default async function BooksPage({
     <Container className="fade-in">
       <div style={{ marginTop: 28 }}>
         <Link href={`/${locale}/hadith`} style={{ color: "var(--text-muted)", fontSize: 14 }}>
-          ← {dict.hadith.collections}
+          <ArrowBack size={15} /> {dict.hadith.collections}
         </Link>
       </div>
       <PageTitle title={collectionName(collection, locale)} subtitle={`${dict.hadith.books}`} />

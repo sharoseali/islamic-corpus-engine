@@ -5,6 +5,7 @@ import { getDictionary } from "@/i18n/dictionaries";
 import { api } from "@/lib/api";
 import { Container } from "@/components/ui";
 import { TafsirReader } from "@/components/tafsir-reader";
+import { ArrowBack } from "@/components/icons";
 
 export default async function TafsirChapterPage({
   params,
@@ -29,7 +30,7 @@ export default async function TafsirChapterPage({
     <Container narrow className="fade-in" style={{ paddingBottom: 60 }}>
       <div style={{ margin: "28px 0 4px" }}>
         <Link href={`/${locale}/tafsir`} style={{ color: "var(--text-muted)", fontSize: 14 }}>
-          ← {dict.tafsir.title}
+          <ArrowBack size={15} /> {dict.tafsir.title}
         </Link>
       </div>
 
